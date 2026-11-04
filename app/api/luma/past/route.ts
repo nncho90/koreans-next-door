@@ -10,6 +10,9 @@ export type PastEvent = {
   coverUrl?: string;
   url: string;
   location?: string;
+  /** Full LOCATION line from the feed: venue name, then street address. */
+  address?: string;
+  cancelled?: boolean;
 };
 
 export async function GET() {

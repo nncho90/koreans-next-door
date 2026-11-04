@@ -1,0 +1,268 @@
+{
+  "pillar": "money",
+  "slug": "pension-refund",
+  "metaTitle": "National Pension refund when leaving Korea: who gets it",
+  "description": "Which nationalities and visas get the Korean National Pension lump-sum refund, what you get back, the 2026 9.5% rate, airport payout and deadlines.",
+  "h1": "Can you get your Korean National Pension back when you leave Korea?",
+  "answer": "Yes, if your nationality is on the NPS list (24 social security agreement countries and 26 reciprocity countries as of May 2026) or you were enrolled on an E-9, H-2 or industrial-trainee E-8 visa. You get back both your share and your employer's share (9.5% of pay in 2026) plus interest. Claim it within five years.",
+  "lastVerified": "2026-11-04",
+  "koreanTerms": [
+    {
+      "en": "National Pension",
+      "ko": "국민연금"
+    },
+    {
+      "en": "National Pension Service (NPS)",
+      "ko": "국민연금공단"
+    },
+    {
+      "en": "Lump-sum refund",
+      "ko": "반환일시금"
+    },
+    {
+      "en": "Social security agreement",
+      "ko": "사회보장협정"
+    },
+    {
+      "en": "Reciprocity (equivalence) country",
+      "ko": "상응성 인정 대상국"
+    },
+    {
+      "en": "Loss of workplace enrollment (employer report)",
+      "ko": "사업장가입자 상실신고"
+    },
+    {
+      "en": "Airport payment service",
+      "ko": "공항지급서비스"
+    },
+    {
+      "en": "Alien Registration Card",
+      "ko": "외국인등록증"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Who can get the refund",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Under Article 126 of the National Pension Act (국민연금법), a foreign contributor can claim a lump-sum refund (반환일시금) in only three situations:"
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Korea has a social security agreement with your country that covers refunds.",
+            "Your country pays Korean citizens an equivalent lump sum when they leave (reciprocity, called 상응성).",
+            "You were enrolled while holding E-9 (non-professional employment), H-2 (working visit), or the old E-8 industrial trainee status (연수취업). This applies whatever your nationality."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "The E-8 **seasonal worker** visa (계절근로), created on December 24, 2019, is not covered. Seasonal workers from non-listed countries cannot get the refund."
+        }
+      ]
+    },
+    {
+      "heading": "Country list (NPS, as of May 2026)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Basis",
+            "Countries",
+            "Minimum enrollment"
+          ],
+          "rows": [
+            [
+              "Social security agreement (24)",
+              "Germany, USA, Canada (incl. Quebec), Czechia, Hungary, Australia, France, Belgium, Bulgaria, Poland, Slovakia, Romania, Austria, India, Türkiye, Switzerland, Brazil, Peru, Luxembourg, Slovenia, Croatia, Uruguay, Philippines, Argentina",
+              "None stated"
+            ],
+            [
+              "Reciprocity",
+              "Belize",
+              "6 months"
+            ],
+            [
+              "Reciprocity",
+              "Grenada, Jordan, St. Vincent and the Grenadines, Zimbabwe, Cameroon, Thailand, Bhutan, Laos",
+              "1 year"
+            ],
+            [
+              "Reciprocity",
+              "Ghana, Sri Lanka, Bermuda, Malaysia, El Salvador, Indonesia, Kenya, Kazakhstan, Hong Kong, Trinidad and Tobago, Sudan, Colombia, Vanuatu, Tunisia, Uganda, Cambodia, Solomon Islands",
+              "None"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The names above are copied from the NPS table (as of May 2026), which groups reciprocity countries by minimum enrollment period. If your country is not here (for example the UK, Ireland, New Zealand, Japan, China or Vietnam), you generally cannot get a refund unless you were on E-9 or H-2. Some of Korea's agreements only stop you paying into two systems at once and do not cover refunds. Check the [official NPS page](https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0084M0.do) before you plan around it, since the list changes."
+        }
+      ]
+    },
+    {
+      "heading": "How much you get",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The refund is everything paid in for you: your contribution **and** your employer's contribution, plus interest. The National Pension Act says the employer's share is included for workplace members. Interest is the average 3-year time deposit rate of nationwide banks, set each January (2.2% for 2026), applied from the month after each payment."
+        },
+        {
+          "type": "p",
+          "text": "From January 1, 2026 the contribution rate rose from 9% to 9.5% of your monthly reported income (4.75% from you, 4.75% from your employer). It rises 0.5 percentage points a year until it reaches 13% in 2033."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Example monthly pay",
+            "Rate",
+            "Total paid in per month",
+            "12 months"
+          ],
+          "rows": [
+            [
+              "₩3,000,000 in 2025",
+              "9%",
+              "₩270,000",
+              "₩3,240,000"
+            ],
+            [
+              "₩3,000,000 in 2026",
+              "9.5%",
+              "₩285,000",
+              "₩3,420,000"
+            ],
+            [
+              "Two years total",
+              "",
+              "",
+              "₩6,660,000 + interest"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Your pay slip only shows your half. The refund should be roughly double what you see deducted each month. Korean tax law counts the refund as retirement income (퇴직소득), so some tax may be withheld."
+        }
+      ]
+    },
+    {
+      "heading": "How to claim: three ways",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "NPS pays foreigners only once your departure is confirmed. You can file early if you show a ticket for a flight within one month."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "**At an NPS branch before you leave (within one month of your flight).** Bring your passport, ARC, flight ticket, and a copy of a bank account. Money is sent after you leave, so give an overseas account or a Korean account you will keep open.",
+            "**Airport cash payout at Incheon.** Apply at a branch within one month of departure and get a receipt (접수증). On departure day, go to the NPS booth in Terminal 1 (1F, between exits 1 and 2, booths 7 and 8, 09:00 to 18:00), then exchange the payment order at the Woori Bank counter before security and collect foreign currency after security. Paid in one of 16 foreign currencies, not won.",
+            "**From abroad.** Mail the claim to NPS yourself, or appoint an agent in Korea to file at a branch for you. Call NPS (1355, or +82-63-713-6900 from abroad) for the current forms and what your agent must bring."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "Airport payout only works if your employer has reported you leaving the workplace pension (사업장가입자 상실신고) by the day before your flight, and the flight is on a weekday that is not a public holiday or the last business day of December. Departure times must fall in the windows NPS lists (Terminal 1 weekdays 10:30 to 24:00, Terminal 2 weekdays 11:00 to 24:00). Always give a backup bank account too."
+        }
+      ]
+    },
+    {
+      "heading": "Documents checklist",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Passport",
+            "Alien Registration Card (외국인등록증)",
+            "Flight ticket showing departure within one month",
+            "Bank account copy (overseas and, if keeping it open, Korean)",
+            "Refund claim form, completed at the branch",
+            "If someone files for you: ask NPS which documents your agent needs"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Common mistakes",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Assuming every foreigner gets a refund. Nationality decides it, unless you were on E-9 or H-2.",
+            "Leaving before your employer files the loss-of-enrollment report, which blocks the airport payout.",
+            "Closing your only Korean bank account before the money arrives. Give an overseas account.",
+            "Confusing this with severance pay (퇴직금) or the E-9 departure guarantee insurance (출국만기보험). Those are separate and claimed separately.",
+            "Waiting too long. The right to a refund expires five years after it arises.",
+            "Cashing out without checking whether a social security agreement would let you count your Korean years toward a pension at home. If you might come back or retire on a pension, call NPS first."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who to call",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "NPS customer center: **1355** in Korea (weekdays 09:00 to 18:00), **+82-63-713-6900** from abroad. For visa or departure questions, the Immigration Contact Center is **1345**. Ask HR about the loss-of-enrollment report (상실신고) a week before you fly, since the airport payout depends on it."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "I'm from the UK (or Japan, China, New Zealand). Can I get my pension back?",
+      "a": "These countries are not on the NPS refund list as of May 2026, so generally no, unless you were enrolled on an E-9 or H-2 visa. Check the NPS page for updates."
+    },
+    {
+      "q": "I'm American. Do I get my employer's share too?",
+      "a": "Yes. The refund includes your contributions and your employer's, plus interest."
+    },
+    {
+      "q": "Can I claim the refund while I'm still in Korea?",
+      "a": "You can file up to one month before your flight with your ticket, but NPS pays only after your departure is confirmed."
+    },
+    {
+      "q": "I'm on E-9. Does my nationality matter?",
+      "a": "No. E-9, H-2 and industrial-trainee E-8 contributors can claim whatever their nationality. Seasonal E-8 workers cannot."
+    },
+    {
+      "q": "How long do I have to claim?",
+      "a": "Five years from when the right arises, usually your departure."
+    },
+    {
+      "q": "Did the contribution rate change in 2026?",
+      "a": "Yes. It went from 9% to 9.5% on January 1, 2026, split evenly with your employer, and rises 0.5 points a year to 13% in 2033."
+    }
+  ],
+  "sources": [
+    {
+      "label": "NPS: 외국인 반환일시금 (refund rules, country list as of May 2026, airport service)",
+      "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0084M0.do",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "law.go.kr: 국민연금법 제77조, 제88조, 제126조, 제127조 and 부칙 (2025.4.2)",
+      "url": "https://www.law.go.kr/법령/국민연금법",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "law.go.kr: 소득세법 제22조 (pension lump sum as retirement income)",
+      "url": "https://www.law.go.kr/법령/소득세법",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "NPS: 사회보장협정 (agreement types: totalization vs contribution exemption only)",
+      "url": "https://www.nps.or.kr/pnsinfo/sclsmise/getOHAF0130M0.do",
+      "accessed": "2026-11-04"
+    }
+  ],
+  "related": [
+    "money/year-end-tax-settlement",
+    "money/flat-tax-19-percent",
+    "money"
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "pillar": "money",
+  "slug": "year-end-tax-settlement",
+  "metaTitle": "Year-end tax settlement in Korea for foreigners (2027)",
+  "description": "연말정산 for foreign employees: the early 2027 timeline, what your employer files, Hometax data, the rent credit, deductions, and leaving mid-year.",
+  "h1": "How does year-end tax settlement (연말정산) work for foreign employees?",
+  "answer": "Your employer settles your 2026 income tax when it pays your February 2027 salary. You collect deduction data from Hometax (usually available from mid-January), hand in the forms, and get a refund or extra bill on that paycheck. Missed something? You can still file a May 2027 return or claim a refund for up to five years.",
+  "lastVerified": "2026-11-04",
+  "koreanTerms": [
+    {
+      "en": "Year-end tax settlement",
+      "ko": "연말정산"
+    },
+    {
+      "en": "Simplified year-end data service",
+      "ko": "연말정산 간소화 서비스"
+    },
+    {
+      "en": "Income and tax credit declaration",
+      "ko": "근로소득자 소득·세액공제신고서"
+    },
+    {
+      "en": "Monthly rent tax credit",
+      "ko": "월세 세액공제"
+    },
+    {
+      "en": "Credit card income deduction",
+      "ko": "신용카드 등 소득공제"
+    },
+    {
+      "en": "Income tax return (May)",
+      "ko": "종합소득세 확정신고"
+    },
+    {
+      "en": "Claim for refund / correction",
+      "ko": "경정청구"
+    },
+    {
+      "en": "Resident / non-resident for tax",
+      "ko": "거주자 / 비거주자"
+    },
+    {
+      "en": "Alien Registration Card",
+      "ko": "외국인등록증"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What it is",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every month your employer withholds income tax from your pay using a standard table. Year-end settlement (연말정산) corrects that estimate once you report your real deductions for the year: dependents, card spending, medical bills, rent and so on. Foreign employees follow the same schedule and procedure as Korean employees. If more tax was withheld than you owe, the difference comes back on your February pay. If less, it is taken from that pay."
+        }
+      ]
+    },
+    {
+      "heading": "Timeline for 2026 income",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "When",
+            "What happens",
+            "Who"
+          ],
+          "rows": [
+            [
+              "Mid-January 2027",
+              "Hometax opens the simplified data service (간소화 서비스). In 2026 it opened on January 15.",
+              "NTS"
+            ],
+            [
+              "Late January to early February 2027",
+              "You give your employer the declaration form, Hometax data, and any extra receipts. Your company sets the internal deadline.",
+              "You"
+            ],
+            [
+              "February 2027 payday",
+              "Employer calculates final tax and pays your refund or deducts the extra tax. Extra tax over ₩100,000 can be split across February to April pay.",
+              "Employer"
+            ],
+            [
+              "By March 10, 2027",
+              "Employer files your wage payment statement (지급명세서) with the tax office.",
+              "Employer"
+            ],
+            [
+              "May 1 to 31, 2027",
+              "File an income tax return yourself if you missed deductions, had two jobs, or want the flat rate and missed it at work.",
+              "You"
+            ],
+            [
+              "Up to 5 years after the May deadline",
+              "Claim a correction and refund (경정청구) on Hometax for anything you forgot.",
+              "You"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "Ask HR in December whether your company uses the NTS bulk data service. If it does, you only need to give consent on Hometax and your data goes to the employer directly."
+        }
+      ]
+    },
+    {
+      "heading": "What your employer does and what you do",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "**Employer:** sends you the declaration form, collects documents, runs the calculation, pays or collects the difference, and files with the tax office. If you hand in nothing, the law only lets them give you the basic deduction for yourself and the standard tax credit.",
+            "**You:** check the Hometax data, add what Hometax does not know about (overseas dependents, rent paid by bank transfer), decide between progressive tax and the [19% flat tax](/guide/money/flat-tax-19-percent) if you qualify, and sign the forms."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Getting your Hometax data as a foreigner",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Go to hometax.go.kr or the Sontax (손택스) app. There is an English version, though some year-end menus may only be in Korean.",
+            "Log in with your alien registration number. Common methods are a joint (공동) or financial (금융) certificate, which your bank can issue, or simple authentication (간편인증) through an app such as Kakao, Naver or your bank, which usually needs a phone registered in your own name.",
+            "Open the year-end settlement menu (연말정산 간소화) and download the PDF for 2026.",
+            "Check it. Card spending, Korean health insurance, national pension and hospital bills usually appear. Rent paid by bank transfer to a landlord usually does not."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "text": "Hometax login steps change often. If you get stuck, NTS has an English help line for foreigners at **1588-0560**. The general NTS line is 126."
+        }
+      ]
+    },
+    {
+      "heading": "Deductions and credits foreigners can claim",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If you are a tax resident (you live in Korea, or have stayed 183 days or more), you can claim the same items as Korean employees, as long as you are using progressive rates:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Basic deduction of ₩1.5 million each for yourself, a spouse, and qualifying dependents. Family living abroad can sometimes count, but proving the relationship and that you support them is strict and the documents payroll accepts vary. Ask payroll or call 1588-0560 before you claim them.",
+            "Credit card, debit card and cash receipt deduction (신용카드 등 소득공제).",
+            "Insurance premium, medical, education and donation credits for eligible payments.",
+            "National pension and health insurance premiums you paid.",
+            "Monthly rent credit (see below).",
+            "Housing subscription savings deduction (주택마련저축). The law allows 40% of up to ₩3 million a year paid in, for a total salary of ₩70 million or less in a household that owns no home. NTS said in January 2026 that foreign employees who are the spouse of such a household head can now claim it for 2025 income onward. The foreigner rules are narrow, so confirm with payroll."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**What you cannot claim:** if you choose the 19% flat rate, none of the above apply for that year. Non-residents (fewer than 183 days and no Korean address) get the basic deduction for themselves only, with no deductions for others, no special deductions and no child or special credits."
+        }
+      ]
+    },
+    {
+      "heading": "Monthly rent credit (월세 세액공제) for foreigners",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Registered foreigners (with an ARC) and overseas Koreans with a residence report (국내거소신고) are covered by Article 95-2 of the Restriction of Special Taxation Act. The conditions for 2026 income:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Condition",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Total salary",
+              "₩80 million or less (and total global income of ₩70 million or less)"
+            ],
+            [
+              "Credit rate",
+              "15% of rent paid; 17% if total salary is ₩55 million or less (and global income ₩45 million or less)"
+            ],
+            [
+              "Maximum rent counted",
+              "₩10 million a year"
+            ],
+            [
+              "Home ownership",
+              "Your household owns no home on December 31"
+            ],
+            [
+              "Type of home",
+              "National housing size (85㎡ or less in most areas) or official price ₩400 million or less; officetels and goshiwon count"
+            ],
+            [
+              "Address",
+              "The address on the lease must match your registered address on your ARC (체류지)"
+            ],
+            [
+              "Contract",
+              "Signed by you or your basic dependent"
+            ],
+            [
+              "Family",
+              "Usually one claim per household. Rules for spouses changed for 2026 rent, so if your spouse also rents, ask payroll"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "The address match is where most foreigners lose this credit. If you moved, report your new address within 15 days at your 주민센터 or on HiKorea, and make sure the lease shows the exact same unit number. Keep the lease and your bank transfer records; Hometax usually will not list rent."
+        }
+      ]
+    },
+    {
+      "heading": "Refunds and extra tax",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Refunds are paid by your employer with February pay, not by NTS. If the result is extra tax of more than ₩100,000, your employer can split it across your February, March and April pay. If you file in May instead, the refund comes from the tax office to your bank account after it processes the return."
+        }
+      ]
+    },
+    {
+      "heading": "Leaving Korea or changing jobs mid-year",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "**When you leave a job:** your employer settles your tax for that year with your final month's pay, using whatever deductions you gave them.",
+            "**When you change jobs:** give your new employer the withholding receipt (근로소득 원천징수영수증) from the old one, so both jobs are settled together. Otherwise you will need to file in May.",
+            "**When you leave Korea for good:** if you need to file a return for that year, the law says to file by the day before you depart. Before you go, check that your leaving-month settlement is right and keep a copy of your withholding receipt. Your [pension refund](/guide/money/pension-refund) is a separate claim."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A tax note for newcomers: if you have lived in Korea for 5 years or less in the past 10, foreign-source income is only taxed in Korea when it is paid in Korea or sent here."
+        }
+      ]
+    },
+    {
+      "heading": "Common mistakes",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "Signing the flat-rate application without comparing. For most salaries under ₩100 million, progressive tax with deductions is far cheaper."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Skipping the forms because HR handles it. With no forms, you get only the minimum deductions.",
+            "Not asking about dependents abroad. Ask payroll early which documents they accept, since overseas papers take time.",
+            "Assuming you cannot get the rent credit as a foreigner. You can, if you meet the conditions and your ARC address matches the lease.",
+            "Giving up on a missed deduction. You have five years to claim it through 경정청구."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If the rules look different from what your company says, call 1588-0560 before you sign."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When will I get my 2026 tax refund?",
+      "a": "With your February 2027 salary, paid by your employer. If you file in May 2027 instead, the tax office pays it to your bank account."
+    },
+    {
+      "q": "Can foreigners get the monthly rent tax credit?",
+      "a": "Yes, if you have an ARC or residence report, earn ₩80 million or less in total salary, your household owns no home, and the lease address matches your registered address."
+    },
+    {
+      "q": "I worked only part of 2026 in Korea. Do I still do 연말정산?",
+      "a": "Yes, if you are still employed in February 2027. If you left, your employer settled your tax when you left and you can file in May for anything missed."
+    },
+    {
+      "q": "Can I claim my parents who live abroad?",
+      "a": "Sometimes, if they meet the age and income limits and you can document the relationship and that you support them. Rules for family abroad are strict, so ask your payroll team or call 1588-0560 before you claim."
+    },
+    {
+      "q": "What if my employer made a mistake?",
+      "a": "You can file a May return or a correction claim (경정청구) on Hometax within five years."
+    }
+  ],
+  "sources": [
+    {
+      "label": "law.go.kr: 소득세법 (제1조의2, 제3조, 제74조, 제122조, 제137조, 제164조)",
+      "url": "https://www.law.go.kr/법령/소득세법",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "law.go.kr: 조세특례제한법 제95조의2 (monthly rent credit)",
+      "url": "https://www.law.go.kr/법령/조세특례제한법/제95조의2",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "law.go.kr: 조세특례제한법 시행령 제95조",
+      "url": "https://www.law.go.kr/법령/조세특례제한법시행령/제95조",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "law.go.kr: 국세기본법 제45조의2 (경정청구)",
+      "url": "https://www.law.go.kr/법령/국세기본법/제45조의2",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "National Tax Service English site",
+      "url": "https://www.nts.go.kr/english/main.do",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "CBS 노컷뉴스, Jan 7 2026: NTS guidance for foreign workers",
+      "url": "https://www.nocutnews.co.kr/news/6452745",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "law.go.kr: 조세특례제한법 제87조 (housing subscription savings deduction)",
+      "url": "https://www.law.go.kr/법령/조세특례제한법/제87조",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "law.go.kr: 출입국관리법 제36조 (address change within 15 days)",
+      "url": "https://www.law.go.kr/법령/출입국관리법/제36조",
+      "accessed": "2026-11-04"
+    }
+  ],
+  "related": [
+    "money/flat-tax-19-percent",
+    "money/pension-refund",
+    "money"
+  ]
+}

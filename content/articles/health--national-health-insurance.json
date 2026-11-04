@@ -1,0 +1,344 @@
+{
+  "pillar": "health",
+  "slug": "national-health-insurance",
+  "metaTitle": "NHIS for Foreigners in Korea: 6-Month Rule and 2026 Premiums",
+  "description": "How Korea's National Health Insurance works for foreigners in 2026: when you are enrolled, what you pay, dependents, arrears and visas, leaving Korea.",
+  "h1": "How does National Health Insurance (NHIS) work for foreigners in Korea?",
+  "answer": "If you work for a Korean employer, you join NHIS (국민건강보험) from day one and pay 3.595% of salary in 2026. Other long-stay foreigners are enrolled automatically after 6 months in Korea, and most foreign regional subscribers pay at least the average premium, which NHIS sets at ₩158,630 a month for 2026. D-2 students are enrolled on arrival.",
+  "lastVerified": "2026-11-04",
+  "koreanTerms": [
+    {
+      "en": "National Health Insurance Service (NHIS)",
+      "ko": "국민건강보험공단"
+    },
+    {
+      "en": "National Health Insurance",
+      "ko": "국민건강보험"
+    },
+    {
+      "en": "Employee subscriber",
+      "ko": "직장가입자"
+    },
+    {
+      "en": "Regional (self-employed / household) subscriber",
+      "ko": "지역가입자"
+    },
+    {
+      "en": "Dependent",
+      "ko": "피부양자"
+    },
+    {
+      "en": "Long-term care insurance",
+      "ko": "장기요양보험"
+    },
+    {
+      "en": "Unpaid premiums (arrears)",
+      "ko": "체납"
+    },
+    {
+      "en": "Certificate of health insurance eligibility",
+      "ko": "건강보험 자격득실확인서"
+    },
+    {
+      "en": "Alien Registration Card",
+      "ko": "외국인등록증"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Which group are you in?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "NHIS sorts everyone into one of two groups, and almost every rule depends on which one you are in. Work out your group first, then skip to the section that applies to you."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Your situation",
+            "Group",
+            "When coverage starts",
+            "Who pays"
+          ],
+          "rows": [
+            [
+              "Employed by a workplace in Korea (any visa)",
+              "Employee (직장가입자)",
+              "From your first day of work",
+              "You and your employer split it 50/50, taken from salary"
+            ],
+            [
+              "D-2 student, or D-4 middle/high school student",
+              "Regional (지역가입자)",
+              "From entry or alien registration",
+              "You, every month"
+            ],
+            [
+              "F-5 permanent resident or F-6 marriage migrant without a Korean employer",
+              "Regional (지역가입자)",
+              "From your entry date",
+              "You, every month"
+            ],
+            [
+              "D-4 language trainee and most other long-stay visas without a Korean employer (F-1, F-4, D-10, F-2 without a job, and others)",
+              "Regional (지역가입자)",
+              "After 6 months of stay",
+              "You, every month"
+            ],
+            [
+              "Spouse or child of an employee subscriber",
+              "Dependent (피부양자)",
+              "Spouse and children under 19: right away. Other relatives: after 6 months",
+              "No separate premium"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The 6-month rule for regional subscribers has applied since July 16, 2019. It is automatic: NHIS enrolls you and sends a bill to your registered address. You do not apply."
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "If you leave Korea for more than one month in a single trip during your first 6 months, the 6-month count restarts from the day you come back. Shorter trips that add up to more than 30 days can also delay it. Ask NHIS if you travel a lot in your first half year."
+        }
+      ]
+    },
+    {
+      "heading": "What employees pay in 2026",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The 2026 health insurance rate is **7.19%** of your monthly wage, split evenly, so you pay **3.595%** and your employer pays the same. Long-term care insurance (장기요양보험) is added on top at 13.14% of the health premium (0.9448% of wage in total, again split). Your employer withholds it from payroll and pays NHIS by the 10th of the following month."
+        },
+        {
+          "type": "p",
+          "text": "Example: on a ₩3,000,000 monthly salary your share of health insurance is about ₩107,850, plus about ₩14,170 for long-term care. Your payslip will show both lines."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "text": "Employees can be excluded if they prove equivalent coverage under foreign law, a foreign insurance policy, or their employment contract. The employer files an exclusion application (직장가입자 제외 신청) with the evidence. If it is filed within 14 days of the enrollment date, NHIS treats you as never enrolled. NHIS describes this exclusion for employees only."
+        }
+      ]
+    },
+    {
+      "heading": "What regional subscribers pay in 2026",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For regional subscribers NHIS first calculates a premium the Korean way: points for your income and property, multiplied by ₩211.5 per point in 2026. For most foreign visa types there is then a floor: **if your calculated premium is lower than the average premium of all subscribers, you pay the average.** In practice that means most foreigners without a Korean employer pay the average."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Who",
+            "2026 monthly premium",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Most foreign regional subscribers",
+              "₩158,630 (about ₩140,210 health + ₩18,420 long-term care)",
+              "NHIS average-premium floor for 2026; confirm your own bill"
+            ],
+            [
+              "D-2 and D-4 students, and F-4 holders who are studying",
+              "₩79,320 (as listed in 2026 university notices)",
+              "50% reduction since March 2023"
+            ],
+            [
+              "D-6, G-1-6, G-1-12",
+              "30% reduction",
+              "Religious workers and certain humanitarian stays"
+            ],
+            [
+              "F-5 permanent residents, F-6 marriage migrants",
+              "Calculated like Koreans",
+              "No average floor; Korean minimum is ₩20,160"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The visa reductions above apply only if your household's annual income is ₩3.6 million or less and its taxable property is ₩135 million or less. Students on leave of absence get no reduction, and NHIS may ask F-4 and D-2/D-4 students to explain their situation at a branch."
+        },
+        {
+          "type": "p",
+          "text": "By default each foreign adult is billed as their own household. If your spouse or children under 19 live with you, you can ask NHIS to bill you as one family. You will need proof of the relationship, apostilled or confirmed by your country's foreign ministry, with a Korean translation done by a notary or a certified translator."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "If you have income or property in Korea that would push your calculated premium above the average, you pay the higher calculated amount. The average is a floor, never a cap."
+        }
+      ]
+    },
+    {
+      "heading": "Adding dependents",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Only employee subscribers can have dependents (피부양자). Regional subscribers cannot add family as dependents, though they can request family-unit billing as above."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Spouse and children under 19 (including your spouse's children) can be added as soon as they arrive.",
+            "Other eligible relatives (parents, grandchildren, some siblings) who entered on or after April 3, 2024 must live in Korea for 6 months first.",
+            "Income test: total annual income under ₩20 million. Property test: property tax base under ₩540 million (or up to ₩900 million with annual income of ₩10 million or less).",
+            "Foreign family documents must be apostilled or confirmed by your country's foreign ministry, and come with a Korean translation done by a notary or a certified translator."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How to pay",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Wait for your first bill. NHIS mails it to the address on your alien registration, so keep your address up to date with immigration.",
+            "Pay by bank transfer to the virtual account on the bill, by auto-debit from a Korean bank account, at a bank or ATM, or at a convenience store.",
+            "Set up auto-debit (자동이체) once you have a bank account, so a missed paper bill after a move does not turn into arrears.",
+            "Keep a 자격득실확인서 (certificate of eligibility) and payment receipts. Immigration and some employers ask for them."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Foreign regional subscribers pay in advance: next month's premium is due by the 25th of each month. Employees do nothing: the employer pays."
+        }
+      ]
+    },
+    {
+      "heading": "Unpaid premiums and your visa",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Immigration checks health insurance and tax arrears when you apply to extend your stay. The Ministry of Justice says that if arrears are not paid, it grants only a restricted extension, in principle **6 months or less**, instead of the full period you applied for. Arrears also cut off your coverage: under the NHIS rules for foreigners, if a premium due on the 25th is still unpaid by the 25th of the next month, NHIS stops paying benefits from the month after, so the hospital charges you the full uninsured price until you pay."
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "Pay any arrears before your immigration appointment and bring the receipt. Paying on the day is often enough, but a payment made the night before may not have reached the NHIS system yet."
+        }
+      ]
+    },
+    {
+      "heading": "Leaving Korea",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Employees: your employer reports the loss of eligibility when you leave the job. If you stay in Korea after that, you move to regional status.",
+            "Regional subscribers: leaving Korea can end your eligibility. Under the NHIS rules for foreigners, if you were a regional subscriber, stay abroad for a month or more, come back within 6 months of leaving with your visa period still valid, and pay the premiums NHIS calculates for the gap, your eligibility restarts on your re-entry date. Check with NHIS before a long trip.",
+            "Pay your final bill before you go. Arrears follow you: immigration can apply them to your stay period if you return.",
+            "If you overpaid, ask NHIS for a refund to a Korean or overseas account before you close your bank account."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What NHIS covers",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Foreign subscribers get the same benefits as Korean citizens: doctor visits, hospital stays, prescriptions, prevention, rehabilitation, childbirth support and national health checkups. You still pay a share at the hospital or pharmacy, and some treatments (many cosmetic, some dental and certain new drugs) are not covered. Show your alien registration card at reception and the discount is applied on the spot."
+        },
+        {
+          "type": "p",
+          "text": "For finding an English-speaking clinic, see our [health guide](/guide/health). For counselling and crisis lines, see [mental health](/guide/mental-health)."
+        }
+      ]
+    },
+    {
+      "heading": "Who to call",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "NHIS call center: **1577-1000**",
+            "NHIS English line: **033-811-2000**",
+            "Immigration Contact Center (visa questions, many languages): **1345**"
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "text": "Premium amounts and reductions change every January and sometimes in between. Rules here change often; confirm your own case with NHIS or 1345."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I opt out of NHIS if I already have travel or private insurance?",
+      "a": "Employees can apply for exclusion with proof of equivalent coverage. NHIS describes no such opt-out for regional subscribers, and students lost their opt-out in March 2021, so if you are a regional subscriber expect to be enrolled after 6 months whatever private cover you hold."
+    },
+    {
+      "q": "Why is my bill ₩158,630 when I have almost no income?",
+      "a": "NHIS charges most foreign regional subscribers at least the average premium of all subscribers (₩158,630 a month in 2026), even if their calculated premium is lower. F-5 and F-6 holders are the main exceptions and are calculated like Koreans."
+    },
+    {
+      "q": "I am a D-2 student. Do I have to wait 6 months?",
+      "a": "No. D-2 students and D-4 middle or high school students are enrolled from entry or alien registration. The 2026 student premium is ₩79,320 a month after the 50% reduction."
+    },
+    {
+      "q": "Will unpaid health insurance stop my visa extension?",
+      "a": "It can limit it. The Ministry of Justice grants, in principle, an extension of 6 months or less when arrears are unpaid. Pay before your appointment and bring the receipt."
+    },
+    {
+      "q": "Can my parents join my insurance?",
+      "a": "If you are an employee subscriber, parents can become dependents if they meet the income and property tests. Since April 3, 2024 they must first live in Korea for 6 months. Spouses and children under 19 are exempt from that wait."
+    }
+  ],
+  "sources": [
+    {
+      "label": "NHIS English: Guidance for foreigners",
+      "url": "https://www.nhis.or.kr/english/wbheaa02900m01.do",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "NHIS (Vietnamese page): 2026 average premium and reductions",
+      "url": "https://www.nhis.or.kr/vietnamese/wbheda01900m01.do",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "NHIS English: Contribution rate",
+      "url": "https://www.nhis.or.kr/english/wbheaa02500m01.do",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "NHIS: 2026년 달라지는 건강·장기요양제도",
+      "url": "https://www.nhis.or.kr/renewal_popup/poster/20260204_poster_longdesc_1.html",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "NHIS: 장기체류 재외국민 및 외국인에 대한 건강보험 적용기준 (official notice)",
+      "url": "https://www.nhis.or.kr/lm/lmxsrv/law/lawFullContent.do?SEQ=41",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Ministry of Justice: extension of stay and arrears check",
+      "url": "https://immigration.go.kr/immigration/1522/subview.do",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Sungshin Women's University: 2026 international student NHIS premium notice",
+      "url": "https://www.sungshin.ac.kr/bbs/main_eng/4941/152421/artclView.do",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Korea JoongAng Daily: dependents only after 6 months",
+      "url": "https://www.koreajoongangdaily.com/korea/dependents-of-foreigners-eligible-for-health-insurance-only-after-6-months/10207081",
+      "accessed": "2026-11-04"
+    }
+  ],
+  "related": [
+    "health",
+    "mental-health",
+    "visa",
+    "updates/2026",
+    "money"
+  ]
+}

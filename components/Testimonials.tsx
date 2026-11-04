@@ -31,6 +31,7 @@ export default function Testimonials() {
                     src={q.photo}
                     alt={q.name}
                     fill
+                    sizes="64px"
                     className="object-cover object-top"
                   />
                 </div>

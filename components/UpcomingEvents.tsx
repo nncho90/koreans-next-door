@@ -21,36 +21,52 @@ function formatDate(iso: string, timezone: string | undefined, locale: string) {
   }
 }
 
-export default function UpcomingEvents() {
+type Props = {
+  // Rendered on the server so event names are in the HTML. null means the
+  // server could not reach Luma, so the browser tries again after load.
+  initialUpcoming?: PastEvent[] | null;
+  initialPast?: PastEvent[] | null;
+};
+
+function pickTab(up: PastEvent[] | null | undefined) {
+  if (!up) return null;
+  return up.length > 0 ? ("upcoming" as const) : ("past" as const);
+}
+
+export default function UpcomingEvents({ initialUpcoming = null, initialPast = null }: Props) {
   const { t, locale } = useLocale();
-  const [tab, setTab] = useState<"upcoming" | "past" | null>(null);
-  const [past, setPast] = useState<PastEvent[] | null>(null);
-  const [upcoming, setUpcoming] = useState<PastEvent[] | null>(null);
+  const [tab, setTab] = useState<"upcoming" | "past" | null>(() => pickTab(initialUpcoming));
+  const [past, setPast] = useState<PastEvent[] | null>(initialPast);
+  const [upcoming, setUpcoming] = useState<PastEvent[] | null>(initialUpcoming);
+  const needsUpcoming = initialUpcoming === null;
+  const needsPast = initialPast === null;
 
   useEffect(() => {
+    if (!needsUpcoming && !needsPast) return;
     let active = true;
-    Promise.all([
-      fetch("/api/luma/upcoming")
+    const get = (path: string) =>
+      fetch(path)
         .then((r) => r.json())
         .then((d) => {
-          if (d?.error) console.error("[upcoming] Luma unavailable:", d.error);
+          if (d?.error) console.error(`[upcoming] ${path}:`, d.error);
           return Array.isArray(d?.events) ? (d.events as PastEvent[]) : [];
         })
-        .catch(() => [] as PastEvent[]),
-      fetch("/api/luma/past")
-        .then((r) => r.json())
-        .then((d) => (Array.isArray(d?.events) ? (d.events as PastEvent[]) : []))
-        .catch(() => [] as PastEvent[]),
+        .catch(() => [] as PastEvent[]);
+    Promise.all([
+      needsUpcoming ? get("/api/luma/upcoming") : Promise.resolve(null),
+      needsPast ? get("/api/luma/past") : Promise.resolve(null),
     ]).then(([up, ps]) => {
       if (!active) return;
-      setUpcoming(up);
-      setPast(ps);
-      setTab(up.length > 0 ? "upcoming" : "past");
+      if (up) {
+        setUpcoming(up);
+        setTab(pickTab(up));
+      }
+      if (ps) setPast(ps);
     });
     return () => {
       active = false;
     };
-  }, []);
+  }, [needsUpcoming, needsPast]);
 
   const decided = tab !== null;
 

@@ -1,0 +1,273 @@
+{
+  "pillar": "settle",
+  "slug": "making-friends-in-seoul",
+  "metaTitle": "How to Make Friends in Seoul as a Foreigner: Honest Options",
+  "description": "Practical ways to make friends in Seoul as a foreigner: language exchanges, faith groups, sports, volunteering, classes and Koreans Next Door events.",
+  "h1": "How do I make friends in Seoul as a foreigner?",
+  "answer": "Pick one group that meets on a regular schedule and go three times in a row. In Seoul that can be a language exchange, a sports club, a faith community, a KIIP class or a community group like Koreans Next Door, which runs a free Saturday Game Night on the last Saturday of each month and weekly Monday dinners.",
+  "lastVerified": "2026-11-04",
+  "koreanTerms": [
+    {
+      "en": "Language exchange",
+      "ko": "언어교환"
+    },
+    {
+      "en": "Club / hobby group",
+      "ko": "동호회"
+    },
+    {
+      "en": "Small group / gathering",
+      "ko": "모임"
+    },
+    {
+      "en": "Korea Immigration and Integration Program (KIIP)",
+      "ko": "사회통합프로그램"
+    },
+    {
+      "en": "Volunteering",
+      "ko": "자원봉사"
+    },
+    {
+      "en": "Neighbor",
+      "ko": "이웃"
+    },
+    {
+      "en": "Open chat room (KakaoTalk)",
+      "ko": "오픈채팅"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Why it feels hard, and what actually helps",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Seoul has more than nine million people, and it can still feel very lonely in your first year. Work and school friendships in Korea often form inside long-standing groups: classmates from the same year, coworkers on the same team, church small groups. Arriving from outside, you miss the moment those groups formed."
+        },
+        {
+          "type": "p",
+          "text": "We are a group of Seoul locals who run events for internationals, and a lot of us have lived abroad ourselves. What helps most, in our experience running events, is seeing the same faces on a repeating schedule with something to do together, so a weekly dinner or monthly game night gives a friendship more chances to start than a single big party."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "Choose one recurring thing and commit to it for a month before you judge it. Going alone is normal. Most people at our events come alone the first time."
+        }
+      ]
+    },
+    {
+      "heading": "Your options, honestly compared",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Option",
+            "Good for",
+            "Watch out for"
+          ],
+          "rows": [
+            [
+              "Language exchange (언어교환)",
+              "Meeting Koreans who want to talk to you; built-in conversation topic",
+              "Some events are big and anonymous; pick ones with a repeating crowd"
+            ],
+            [
+              "Community groups (like KND)",
+              "Regular events, people who show up again, mixed locals and internationals",
+              "Quality varies; look for real organizers you can message"
+            ],
+            [
+              "Faith communities",
+              "Weekly rhythm, small groups, help with practical things",
+              "Choose one whose beliefs fit you; many Seoul churches, temples and mosques run services or groups in English"
+            ],
+            [
+              "Sports clubs (동호회)",
+              "Friendships that form while doing something; running, climbing, football, badminton, pickleball",
+              "Many clubs organize in Korean on KakaoTalk or Naver Band"
+            ],
+            [
+              "Volunteering (자원봉사)",
+              "Meeting people with shared values; feeling useful",
+              "Many listings are in Korean; ask a Korean friend to help you register"
+            ],
+            [
+              "Classes (cooking, art, dance, Korean)",
+              "Low pressure, same group every week",
+              "Paid; check the language of instruction"
+            ],
+            [
+              "KIIP (사회통합프로그램)",
+              "Classmates on the same visa path, weekly meetings for months",
+              "It is a government course with exams; sign up at socinet.go.kr"
+            ],
+            [
+              "Meetup and apps",
+              "Finding niche interests fast",
+              "Many events never repeat; flakiness is common"
+            ],
+            [
+              "Co-living spaces",
+              "Neighbors and shared kitchens; resident events",
+              "Community depends on the building and staff"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Language exchanges",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A language exchange is the fastest way to meet Koreans who actively want to meet you. The topic is built in, so the awkward first five minutes are easier. Look for exchanges that meet on a fixed schedule so you see the same people again. Beginners are welcome at most of them, and you do not need any Korean to start."
+        },
+        {
+          "type": "p",
+          "text": "If you are on a visa path that needs Korean, pair this with real study. People at our Wednesday afternoon study sessions bring textbooks and laptops and work side by side, which helps with motivation more than with grammar."
+        }
+      ]
+    },
+    {
+      "heading": "Faith communities",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Seoul has churches, Catholic parishes, Buddhist temples, mosques and other communities, and many offer services, small groups or programs in English or other languages. For many internationals a faith community becomes a weekly anchor and a source of practical help (moving, hospital visits, translating a contract). Pick one that matches what you believe. You should never feel pressured to join one to get help."
+        }
+      ]
+    },
+    {
+      "heading": "Sports, volunteering and classes",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Sports clubs (동호회) are everywhere in Seoul: running crews along the Han River, climbing gyms, futsal, badminton, pickleball. Many organize on KakaoTalk open chats or Naver Band, so a Korean speaker can help you join the first time.",
+            "Volunteering: the national volunteer portal [1365.go.kr](https://www.1365.go.kr) lists opportunities, mostly in Korean. Animal shelters, English tutoring for kids, and community events are common entry points.",
+            "Classes: a weekly class with the same group (cooking, pottery, dance, a Korean course) builds familiarity without pressure to perform socially.",
+            "KIIP (사회통합프로그램): if you are heading toward F-2 or F-5, the government's integration program gives you classmates for months. Register at [socinet.go.kr](https://www.socinet.go.kr)."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What Koreans Next Door does",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Koreans Next Door (KND) is a group of Seoul locals, started by friends from Sigwang Church, who host events for internationals living in Korea. Events are open to people of all faiths and backgrounds. We have no hidden agenda: we want to welcome people the way we wished to be welcomed when we lived abroad."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Saturday Game Night** on the last Saturday of every month: a language exchange in Korean and English over group games.",
+            "**Wednesday afternoon study sessions**: bring your laptop or textbook to a cafe and study side by side.",
+            "**Monday night dinners**: a weekly dinner somewhere in the city.",
+            "**Pickleball** on a rented indoor court and **board game cafe nights**.",
+            "**Seasonal parties**: a Seollal 떡국 party with dumplings and Yut Nori, and a Chuseok songpyeon party on September 26, 2026, co-hosted with Weave Suites Sunyu Parkside, with about 60 people.",
+            "**Outings**: a night hike up Gwanaksan (관악산) and day trips such as Suwon's fortress."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "There are no membership fees. Some language exchange nights have a small fee under ₩10,000 that goes to snacks and supplies; at dinners you pay for your own meal. Upcoming events are listed on the [Koreans Next Door home page](https://koreansnextdoor.com) and on [Luma](https://lu.ma/koreansnextdoor), and they usually appear first in our [KakaoTalk chat](https://open.kakao.com/o/gWb1KOci)."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "text": "Coming alone is completely fine. Someone will come say hi."
+        }
+      ]
+    },
+    {
+      "heading": "Small habits that turn acquaintances into friends",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Install KakaoTalk and swap IDs at the end of an event. Most social plans in Korea happen there.",
+            "Follow up within a day or two with a specific plan: a cafe, a walk, the next event together.",
+            "Say yes to 2차 (the second stop after dinner) once in a while. It is often where conversation relaxes.",
+            "Learn a few Korean phrases and use them. Effort is noticed and appreciated, even with mistakes.",
+            "Host something small. Inviting two people for food or a board game makes you part of a group instead of a guest."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "If loneliness is getting heavy",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Feeling isolated in a new country is common, and it is not a personal failure. If it starts to affect your sleep, work or mood for weeks, talk to someone. Our [mental health guide](/guide/mental-health) lists English-speaking counselling options in Seoul and the numbers to call."
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "If you are thinking about harming yourself, call **109** (suicide prevention line) or **1577-0199** (mental health crisis line) now, or **119** in an emergency. For help in your language with life in Korea, the Immigration Contact Center is **1345**."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need to speak Korean to make friends in Seoul?",
+      "a": "No. Language exchanges and community events like KND's are built for mixed groups, and many Koreans want to practice English. Learning some Korean helps over time, especially for joining local clubs."
+    },
+    {
+      "q": "Is it weird to go to an event alone?",
+      "a": "Not at all. Most people come alone the first time. Pick a recurring event so you see the same people again."
+    },
+    {
+      "q": "Is Koreans Next Door a religious group?",
+      "a": "KND was started by friends from Sigwang Church, but its events are open to all faiths and backgrounds, and there is no religious program or hidden agenda."
+    },
+    {
+      "q": "How much do KND events cost?",
+      "a": "There are no membership fees. Some language exchange nights have a small fee under ₩10,000 for snacks and supplies, and at dinners you pay for your own meal."
+    },
+    {
+      "q": "Where do I find upcoming KND events?",
+      "a": "On the koreansnextdoor.com home page, on Luma, and in the KND KakaoTalk open chat, where new events usually appear first."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Koreans Next Door: events and FAQ",
+      "url": "https://koreansnextdoor.com",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Koreans Next Door on Luma",
+      "url": "https://lu.ma/koreansnextdoor",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Socinet: KIIP registration",
+      "url": "https://www.socinet.go.kr",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "1365 Volunteer Portal",
+      "url": "https://www.1365.go.kr",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Korea.kr: suicide prevention counselling unified to 109",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148921684",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Seoul: 24-hour mental health crisis line 1577-0199",
+      "url": "https://news.seoul.go.kr/welfare/archives/561837",
+      "accessed": "2026-11-04"
+    }
+  ],
+  "related": [
+    "settle",
+    "mental-health",
+    "visa",
+    "updates/2026"
+  ]
+}

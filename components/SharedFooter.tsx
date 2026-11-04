@@ -2,7 +2,7 @@
 
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import Image from "next/image";
 import { useLocale } from "@/lib/i18n";
 import { guideGroups, guideCategories, getGuideLabel, getGuideCategoryLabel } from "@/lib/guideData";
@@ -27,6 +27,16 @@ function FooterPhrase() {
     </span>
   );
 }
+
+const ABOUT_LABEL: Record<string, string> = {
+  en: "About us",
+  ko: "소개",
+  ja: "私たちについて",
+  "zh-CN": "关于我们",
+  "zh-TW": "關於我們",
+  pt: "Sobre nós",
+  es: "Sobre nosotros",
+};
 
 export default function SharedFooter() {
   const { t, locale } = useLocale();
@@ -126,6 +136,13 @@ export default function SharedFooter() {
 
       {/* Copyright */}
       <div className="text-center text-sm text-white/30">
+        <Link
+          href="/about"
+          className="mb-3 inline-block text-xs text-white/40 hover:text-white/70 transition-colors"
+        >
+          {ABOUT_LABEL[locale] ?? ABOUT_LABEL.en}
+        </Link>
+        <br />
         &copy; {new Date().getFullYear()} {t.footer.copyright}
         <FooterPhrase />
       </div>

@@ -1,24 +1,14 @@
 "use client";
 
-import { createContext, useContext, useState, useEffect, useRef } from "react";
+import { createContext, useContext, useEffect, useTransition } from "react";
 import type { ReactNode } from "react";
+import { usePathname, useRouter } from "next/navigation";
 import type { Locale, Dictionary } from "./types";
 import { en } from "./en";
-import { ko } from "./ko";
-import { updateMetadata } from "./metadata";
+import { DEFAULT_LOCALE, isLocale, splitLocale, switchLocalePath } from "./routing";
 
-// locale list used for validation and lazy loading
-const ALL_LOCALES: Locale[] = ["en", "ko", "ja", "zh-CN", "zh-TW", "pt", "es"];
-
-const loaders: Record<Locale, () => Promise<Dictionary>> = {
-  en: async () => en,
-  ko: async () => ko,
-  ja: async () => (await import("./ja")).ja,
-  "zh-CN": async () => (await import("./zh-CN")).zhCN,
-  "zh-TW": async () => (await import("./zh-TW")).zhTW,
-  pt: async () => (await import("./pt")).pt,
-  es: async () => (await import("./es")).es,
-};
+const STORAGE_KEY = "knd-locale";
+const SESSION_KEY = "knd-locale-restored";
 
 interface LocaleContextValue {
   locale: Locale;
@@ -34,45 +24,60 @@ const LocaleContext = createContext<LocaleContextValue>({
   isLoading: false,
 });
 
-export function LocaleProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocaleState] = useState<Locale>("en");
-  const [t, setT] = useState<Dictionary>(en);
-  const [isLoading, setIsLoading] = useState(false);
-  const cache = useRef<Partial<Record<Locale, Dictionary>>>({ en, ko });
+/**
+ * The locale comes from the URL (app/[locale]/layout.tsx passes it in with
+ * its dictionary), so the server renders every language. Switching language
+ * navigates to the same page under the other locale prefix.
+ */
+export function LocaleProvider({
+  children,
+  locale,
+  dictionary,
+}: {
+  children: ReactNode;
+  locale: Locale;
+  dictionary: Dictionary;
+}) {
+  const router = useRouter();
+  const pathname = usePathname();
+  const [isLoading, startTransition] = useTransition();
 
+  // A returning visitor who picked a language before gets it back once per
+  // browser session. Crawlers and first-time visitors have nothing stored, so
+  // they always see the URL they asked for (no Accept-Language or IP guessing).
   useEffect(() => {
-    const stored = localStorage.getItem("knd-locale") as Locale | null;
-    if (stored && ALL_LOCALES.includes(stored)) {
-      applyLocale(stored);
+    try {
+      if (sessionStorage.getItem(SESSION_KEY)) return;
+      sessionStorage.setItem(SESSION_KEY, "1");
+      const stored = localStorage.getItem(STORAGE_KEY);
+      if (!stored || !isLocale(stored) || stored === locale) return;
+      // Only follow the stored choice from an English (unprefixed) URL: a
+      // prefixed link someone shared means that language on purpose.
+      if (locale !== DEFAULT_LOCALE) return;
+      const target = switchLocalePath(splitLocale(pathname).path, stored);
+      if (target !== pathname) router.replace(target + window.location.search + window.location.hash);
+    } catch {
+      // storage blocked: stay on the requested URL
     }
+    // Runs once on first mount.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  async function applyLocale(next: Locale) {
-    if (cache.current[next]) {
-      setLocaleState(next);
-      setT(cache.current[next]!);
-      updateMetadata(next);
-      return;
-    }
-    setIsLoading(true);
-    try {
-      const dict = await loaders[next]();
-      cache.current[next] = dict;
-      setLocaleState(next);
-      setT(dict);
-      updateMetadata(next);
-    } finally {
-      setIsLoading(false);
-    }
-  }
-
   const setLocale = (next: Locale) => {
-    localStorage.setItem("knd-locale", next);
-    applyLocale(next);
+    try {
+      localStorage.setItem(STORAGE_KEY, next);
+    } catch {
+      // ignore
+    }
+    if (next === locale) return;
+    const target = switchLocalePath(splitLocale(pathname).path, next);
+    startTransition(() => {
+      router.push(target + window.location.search);
+    });
   };
 
   return (
-    <LocaleContext.Provider value={{ locale, setLocale, t, isLoading }}>
+    <LocaleContext.Provider value={{ locale, setLocale, t: dictionary, isLoading }}>
       {children}
     </LocaleContext.Provider>
   );

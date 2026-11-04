@@ -46,6 +46,8 @@ function parseIcs(text: string): PastEvent[] {
           url: link ?? `https://lu.ma/${id}`,
           // First segment is the venue name ("시광교회 신촌캠퍼스, Seoul, ...").
           location: location?.split(",")[0].trim() || undefined,
+          address: location || undefined,
+          cancelled: cur.STATUS === "CANCELLED" || undefined,
         });
       }
       cur = null;

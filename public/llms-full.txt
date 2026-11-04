@@ -1,10 +1,18 @@
-# Koreans Next Door — Full Content Index
+# Koreans Next Door: Full Content Summary
 
-> Complete resource for foreigners living in South Korea. All content is free, bilingual (English/Korean), and maintained by a community of Seoul locals.
+> Koreans Next Door is a community hospitality group in Seoul, started by friends from Sigwang Church. It is not a formal organization or a religious program; events are free to join and open to people of any faith and background. The site's guides and tools are free. Pages render in English, and the language picker also offers Korean, Japanese, Simplified Chinese, Traditional Chinese, Portuguese and Spanish.
+
+## Community and events (https://koreansnextdoor.com, https://koreansnextdoor.com/about)
+
+Regular events: Monday night dinners every week; Saturday Game Night (Korean and English language exchange) on the last Saturday of the month; Wednesday afternoon study sessions; pickleball and board game cafe nights; a night hike up Gwanaksan. Holiday events: a Seollal party with 떡국, dumplings and Yut Nori; a Chuseok songpyeon party on September 26, 2026, co-hosted with Weave Suites Sunyu Parkside, with about 60 people. Upcoming events are listed on Luma (https://lu.ma/koreansnextdoor) and in the KakaoTalk open chat. Instagram: @koreansnextdoor.
+
+## Seoul Guide hub (https://koreansnextdoor.com/guide)
+
+Index of all guides, grouped as Getting Started, Living Here, Wellbeing and Discover. Guides are written by locals and internationals who live in Seoul, and each shows the month it was last updated.
 
 ## Settle in Seoul (https://koreansnextdoor.com/guide/settle)
 
-Everything you need in your first weeks in Korea. ARC (Alien Registration Card) registration is required within 90 days of arrival at your local Immigration Office. Cost: 30,000 KRW. Bank accounts: Hana Bank and Shinhan Bank are most foreigner-friendly; requires ARC + passport + Korean phone number. National Health Insurance (NHIS): automatically enrolled after 6 months; premiums ~140,000 KRW/month. T-money transit card: available at convenience stores (2,500 KRW). Essential apps: KakaoTalk, Naver Maps, Baemin, Seoul Metro, Papago, KakaoBank.
+Everything you need in your first weeks in Korea. ARC (Alien Registration Card) registration is required within 90 days of arrival at your local Immigration Office. Cost: 30,000 KRW. Bank accounts: Hana Bank and Shinhan Bank are most foreigner-friendly; requires ARC + passport + Korean phone number. National Health Insurance (NHIS): automatically enrolled after 6 months; premiums ~140,000 KRW/month. T-money transit card: available at convenience stores (about 3,000 KRW). Essential apps: KakaoTalk, Naver Maps, Baemin, Seoul Metro, Papago, KakaoBank.
 
 ## Visa & Immigration (https://koreansnextdoor.com/guide/visa)
 
@@ -12,31 +20,64 @@ Korea's main visa types for foreigners: E-2 (English teacher), D-2 (student), F-
 
 ## Housing (https://koreansnextdoor.com/guide/housing)
 
-Two main rental types: Jeonse (전세) — large lump-sum deposit (100-500M KRW in Seoul), no monthly rent, deposit returned after 2 years. Wolse (월세) — smaller deposit (5-30M KRW) plus monthly rent (500,000-2,000,000 KRW). Always check 등기부등본 (property registry) before signing. Register move-in (전입신고) within 14 days to protect deposit. Neighborhoods: Itaewon and Yongsan for expat community; Hongdae/Sinchon near universities; Gangnam/Seocho for corporate; Mapo for young professionals.
+Two main rental types: Jeonse (전세): large lump-sum deposit (100-500M KRW in Seoul), no monthly rent, deposit returned after 2 years. Wolse (월세): smaller deposit (5-30M KRW) plus monthly rent (500,000-2,000,000 KRW). Always check 등기부등본 (property registry) before signing. Register move-in (전입신고) within 14 days to protect deposit. Neighborhoods: Itaewon and Yongsan for expat community; Hongdae/Sinchon near universities; Gangnam/Seocho for corporate; Mapo for young professionals.
 
 ## Money & Banking (https://koreansnextdoor.com/guide/money)
 
-Best banks for foreigners: Hana Bank (KEB), Shinhan Bank — English apps available. Account opening: ARC + passport + Korean phone number required. International transfers: Wise (0.4-0.8% fee) cheapest; Sentbe competitive for Korean won; KEB Hana's GLN service also good. Cost of living in Seoul (2026): studio rent 700,000-1,500,000 KRW; food 400,000-600,000 KRW; transport 100,000-150,000 KRW; total: ~1,800,000-2,800,000 KRW/month. Income tax: 6-45% progressive. Pension refund available when leaving Korea (must apply within 3 years).
+Best banks for foreigners: Hana Bank (KEB), Shinhan Bank, both with English apps. Account opening: ARC + passport + Korean phone number required. International transfers: Wise (0.4-0.8% fee) cheapest; Sentbe competitive for Korean won; KEB Hana's GLN service also good. Cost of living in Seoul (2026): studio rent 700,000-1,500,000 KRW; food 400,000-600,000 KRW; transport 100,000-150,000 KRW; total: ~1,800,000-2,800,000 KRW/month. Income tax: 6-45% progressive. Pension refund available when leaving Korea (must apply within 3 years).
 
 ## Daily Life (https://koreansnextdoor.com/guide/daily)
 
-Trash: Separate into 종량제 봉투 (general waste, 100-600 KRW per bag) and recyclables (free). Recycling collected 2-3x weekly; schedule varies by district. Phone plans: SKT, KT, LG U+ plans from 33,000 KRW/month. MVNO plans from 9,900 KRW. Delivery apps: Baemin (widest selection), Coupang Eats (cheaper fees), Yogiyo. Driver's license conversion: visit 운전면허시험장 with foreign license + ARC + translation; fee ~13,000 KRW. Transit: T-money card, subway 1,400-1,800 KRW per ride.
+Trash: Separate into 종량제 봉투 (general waste, 100-600 KRW per bag) and recyclables (free). Recycling collected 2-3x weekly; schedule varies by district. Phone plans: SKT, KT, LG U+ plans from 33,000 KRW/month. MVNO plans from 9,900 KRW. Delivery apps: Baemin (widest selection), Coupang Eats (cheaper fees), Yogiyo. Driver's license conversion: visit 운전면허시험장 with foreign license + ARC + translation; fee ~13,000 KRW. Transit: T-money card, subway from 1,550 KRW per ride.
 
 ## Working in Korea (https://koreansnextdoor.com/guide/work)
 
-Legal hours: 40/week standard, 52/week maximum (including 12h overtime). Overtime pay: 150% of regular wage. Severance: 1 month per year of service after 1+ years employment — mandatory. 4대보험: health insurance, pension, employment insurance, accident insurance — employer must enroll full-time workers. Key contract checks: salary gross/net, housing/flights, notice period, overtime terms. Workplace culture: 회식 (group dining) is common but can be declined politely.
+Legal hours: 40/week standard, 52/week maximum (including 12h overtime). Overtime pay: 150% of regular wage. Severance: 1 month of pay per year of service after 1+ years of employment (mandatory). 4대보험: health insurance, pension, employment insurance, accident insurance; the employer must enroll full-time workers. Key contract checks: salary gross/net, housing/flights, notice period, overtime terms. Workplace culture: 회식 (group dining) is common but can be declined politely.
 
 ## Healthcare (https://koreansnextdoor.com/guide/health)
 
-Three clinic types: 의원 (clinic) for common issues; 병원 (hospital) for complex; 종합병원 (general hospital) for serious. NHIS covers 60-80% of costs; out-of-pocket at clinic ~5,000-15,000 KRW. English-speaking hospitals: Severance (세브란스), Asan Medical Center, Samsung Medical Center — all have international patient centers. Emergency: 119 (ambulance), 1339 (medical helpline), 1345 (Seoul Global Center, multilingual). Pharmacies (약국) open 9am-9pm; many don't require prescriptions for common medications.
+Three clinic types: 의원 (clinic) for common issues; 병원 (hospital) for complex; 종합병원 (general hospital) for serious. NHIS covers 60-80% of costs; out-of-pocket at clinic ~5,000-15,000 KRW. English-speaking hospitals: Severance (세브란스), Asan Medical Center, Samsung Medical Center; all have international patient centers. Emergency: 119 (ambulance), 1345 (Immigration Contact Center, multilingual). Pharmacies (약국) open 9am-9pm; many don't require prescriptions for common medications.
 
 ## Mental Health (https://koreansnextdoor.com/guide/mental-health)
 
-Culture shock stages: Honeymoon → Frustration → Adjustment → Adaptation (typical timeline: 6-18 months). English-speaking therapists in Seoul available at international clinics and online platforms. Crisis hotlines: 1577-0199 (mental health, 24/7 Korean), 1393 (suicide prevention), 1345 (Seoul Global Center, multilingual). Expat communities: Internations Seoul, Facebook expat groups, r/korea, r/Living_in_Korea, Koreans Next Door events.
+Culture shock stages: Honeymoon, Frustration, Adjustment, Adaptation (typical timeline: 6-18 months). English-speaking therapists in Seoul available at international clinics and online platforms. Crisis hotlines: 1577-0199 (mental health, 24/7 Korean), 1393 (suicide prevention), 1345 (Immigration Contact Center, multilingual). Expat communities: Internations Seoul, Facebook expat groups, r/korea, r/Living_in_Korea, Koreans Next Door events.
 
 ## In a Pinch (https://koreansnextdoor.com/guide/pinch)
 
-Emergency numbers: 119 (ambulance/fire), 112 (police), 1345 (foreigner helpline, 24/7 multilingual). Korea is very safe — consistently ranks among world's safest countries. Key etiquette: remove shoes indoors, pour drinks for others first, use two hands when giving items, never stick chopsticks in rice. Lost ARC: report to police → visit Immigration Office with passport + police report + photo + 30,000 KRW.
+Emergency numbers: 119 (ambulance/fire), 112 (police), 1345 (Immigration Contact Center, multilingual). Korea is very safe and consistently ranks among world's safest countries. Key etiquette: remove shoes indoors, pour drinks for others first, use two hands when giving items, never stick chopsticks in rice. Lost ARC: report to police, then visit Immigration Office with passport + police report + photo + 30,000 KRW.
+
+## Explore Seoul (https://koreansnextdoor.com/guide/explore)
+
+Restaurant picks by locals, Seoul neighborhoods, a seasonal calendar and the vegan map.
+
+## Seoul Vegan Map (https://koreansnextdoor.com/vegan)
+
+Map of vegan restaurants, cafes and bakeries across Seoul, filterable by category, with links to Naver Maps.
+
+## In-depth guides (fact-checked, English)
+
+- [What changed, by year](https://koreansnextdoor.com/guide/updates): Yearly changelogs of rule changes for foreigners in Korea.
+- [How does Korea's digital nomad visa (F-1-D) work now?](https://koreansnextdoor.com/guide/visa/digital-nomad-visa): Korea's F-1-D workation visa became permanent on June 30, 2026. Income tiers from ₩52.41M, 3-year max stay, insurance and documents.
+- [How do you switch from an E-2 teaching visa to E-7 in Korea?](https://koreansnextdoor.com/guide/visa/e2-to-e7-visa): How to switch from E-2 to E-7 or D-10 without leaving Korea: degree rules, 2026 salary floors, employer checks, timing, severance and pension.
+- [How does the F-2-7 points-based residence visa work?](https://koreansnextdoor.com/guide/visa/f-2-7-points-visa): The official F-2-7 points table from the November 2026 HiKorea manual: age, education, Korean, income, bonus and penalty points, who can apply, documents.
+- [How do you get Korea's F-2-R regional visa?](https://koreansnextdoor.com/guide/visa/f-2-r-regional-visa): F-2-R regional visa rules as of Nov 2026: TOPIK 3 or KIIP 3 since Aug 3, local recommendation, living wage income, 5-year area commitment.
+- [How does KIIP work, and what does each level do for your visa?](https://koreansnextdoor.com/guide/visa/kiip): KIIP (사회통합프로그램) explained: levels 0 to 5, ₩100,000 per level since 2025, ₩38,000 tests, socinet sign-up, and what each level does for your visa.
+- [How do you get permanent residency (F-5) in Korea?](https://koreansnextdoor.com/guide/visa/path-to-permanent-residency): Every common route from your first Korean visa to F-5 permanent residency, with years, income, KIIP and record rules from the official HiKorea manual.
+- [Should you choose Korea's 19% flat tax as a foreign employee?](https://koreansnextdoor.com/guide/money/flat-tax-19-percent): Who can use Korea's 19% flat income tax, the Dec 31 2026 start deadline, the 20-year window, the proposed 21% rate for 2027, and when it beats normal tax.
+- [Can you get your Korean National Pension back when you leave Korea?](https://koreansnextdoor.com/guide/money/pension-refund): Which nationalities and visas get the Korean National Pension lump-sum refund, what you get back, the 2026 9.5% rate, airport payout and deadlines.
+- [How does year-end tax settlement (연말정산) work for foreign employees?](https://koreansnextdoor.com/guide/money/year-end-tax-settlement): 연말정산 for foreign employees: the early 2027 timeline, what your employer files, Hometax data, the rent credit, deductions, and leaving mid-year.
+- [How does National Health Insurance (NHIS) work for foreigners in Korea?](https://koreansnextdoor.com/guide/health/national-health-insurance): How Korea's National Health Insurance works for foreigners in 2026: when you are enrolled, what you pay, dependents, arrears and visas, leaving Korea.
+- [How do I protect my rental deposit from jeonse fraud as a foreigner in Korea?](https://koreansnextdoor.com/guide/housing/jeonse-fraud-checklist): Protect your jeonse or wolse deposit in Korea: read the property registry, check the landlord's taxes, file your address and fixed date, and get HUG cover.
+- [How do I make friends in Seoul as a foreigner?](https://koreansnextdoor.com/guide/settle/making-friends-in-seoul): Practical ways to make friends in Seoul as a foreigner: language exchanges, faith groups, sports, volunteering, classes and Koreans Next Door events.
+- [What changed for foreigners in Korea in 2026](https://koreansnextdoor.com/guide/updates/2026): A dated list of 2026 rule changes for foreign residents in Korea: F-1-D, F-2-R, E-7-4, K-ETA, KakaoBank, pension, health insurance, tax and minimum wage.
+
+## Tools hub (https://koreansnextdoor.com/tools)
+
+Index of the free tools below.
+
+## Korean Address Converter (https://koreansnextdoor.com/tools/address)
+
+Converts a Korean road-name address (도로명주소) into English mailing order: building number, road name, district, city, postal code and country.
 
 ## Korean Phrasebook Tool (https://koreansnextdoor.com/tools/phrasebook)
 

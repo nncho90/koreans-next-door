@@ -10,7 +10,9 @@ const Map = dynamic(() => import("./VeganMapInner"), { ssr: false });
 
 const ALL = "ALL";
 
-export default function VeganMap() {
+// /vegan renders this as its main heading (h1); inside /guide/explore it stays an h2.
+export default function VeganMap({ headingLevel = "h2" }: { headingLevel?: "h1" | "h2" }) {
+  const Heading = headingLevel;
   const { locale } = useLocale();
   const isKo = locale === "ko";
 
@@ -93,9 +95,9 @@ export default function VeganMap() {
         <p className="mb-2 text-sm font-semibold uppercase tracking-widest text-emerald-500">
           {isKo ? "비건 맛집" : "Vegan Guide"}
         </p>
-        <h2 className="mb-2 text-3xl font-bold text-zinc-950 md:text-4xl">
+        <Heading className="mb-2 text-3xl font-bold text-zinc-950 md:text-4xl">
           {isKo ? "서울 비건 지도" : "Seoul vegan map"}
-        </h2>
+        </Heading>
         <p className="mb-1 max-w-xl text-zinc-500">
           {isKo
             ? "서울 전역의 비건 레스토랑, 카페, 베이커리를 한눈에. 카테고리로 필터할 수 있어요."

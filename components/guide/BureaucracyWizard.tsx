@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import {
   Bank,
   IdentificationCard,
@@ -642,38 +642,35 @@ export default function BureaucracyWizard() {
                     className={`shrink-0 text-zinc-300 transition-transform duration-200 ${isOpen ? "rotate-180" : ""}`}
                   />
                 </button>
-                <AnimatePresence>
-                  {isOpen && (
-                    <motion.div
-                      initial={{ height: 0 }}
-                      animate={{ height: "auto" }}
-                      exit={{ height: 0 }}
-                      transition={{ duration: 0.25 }}
-                      className="overflow-hidden"
-                    >
-                      <div className="border-t border-zinc-100 px-5 pb-5 pt-4">
-                        <ol className="flex flex-col gap-2">
-                          {task.steps.map((step, j) => (
-                            <li
-                              key={j}
-                              className="flex gap-3 text-sm text-zinc-600"
-                            >
-                              <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#ffd966] text-xs font-bold text-zinc-900">
-                                {j + 1}
-                              </span>
-                              {step}
-                            </li>
-                          ))}
-                        </ol>
-                        {task.note && (
-                          <p className="mt-4 rounded-xl bg-zinc-50 px-4 py-3 text-xs text-zinc-500">
-                            💡 {task.note}
-                          </p>
-                        )}
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+                {/* Always in the DOM so the text is in the server HTML; collapsed when closed. */}
+                <motion.div
+                  initial={false}
+                  animate={isOpen ? { height: "auto" } : { height: 0 }}
+                  transition={{ duration: 0.25 }}
+                  className="overflow-hidden"
+                  inert={!isOpen}
+                >
+                  <div className="border-t border-zinc-100 px-5 pb-5 pt-4">
+                    <ol className="flex flex-col gap-2">
+                      {task.steps.map((step, j) => (
+                        <li
+                          key={j}
+                          className="flex gap-3 text-sm text-zinc-600"
+                        >
+                          <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#ffd966] text-xs font-bold text-zinc-900">
+                            {j + 1}
+                          </span>
+                          {step}
+                        </li>
+                      ))}
+                    </ol>
+                    {task.note && (
+                      <p className="mt-4 rounded-xl bg-zinc-50 px-4 py-3 text-xs text-zinc-500">
+                        💡 {task.note}
+                      </p>
+                    )}
+                  </div>
+                </motion.div>
               </div>
             );
           })}

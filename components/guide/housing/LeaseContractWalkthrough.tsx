@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import { useLocale } from "@/lib/i18n";
 import { LEASE_SECTIONS } from "@/lib/housingData";
 
@@ -69,44 +69,41 @@ export default function LeaseContractWalkthrough() {
                   </span>
                 </button>
 
-                <AnimatePresence initial={false}>
-                  {isOpen && (
-                    <motion.div
-                      key="content"
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: "auto", opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.25 }}
-                    >
-                      <div className="border-t border-zinc-100 px-6 pb-5 pt-4">
-                        {/* Mobile field name */}
-                        <p className="mb-3 text-sm font-semibold text-zinc-400 md:hidden">
-                          {section.fieldEn}
-                        </p>
+                {/* Always in the DOM so the text is in the server HTML; collapsed when closed. */}
+                <motion.div
+                  initial={false}
+                  animate={isOpen ? { height: "auto", opacity: 1 } : { height: 0, opacity: 0 }}
+                  transition={{ duration: 0.25 }}
+                  className="overflow-hidden"
+                  inert={!isOpen}
+                >
+                  <div className="border-t border-zinc-100 px-6 pb-5 pt-4">
+                    {/* Mobile field name */}
+                    <p className="mb-3 text-sm font-semibold text-zinc-400 md:hidden">
+                      {section.fieldEn}
+                    </p>
 
-                        {/* Explanation */}
-                        <p className="mb-4 text-sm leading-relaxed text-zinc-600">
-                          {isKo
-                            ? section.explanationKo
-                            : section.explanationEn}
-                        </p>
+                    {/* Explanation */}
+                    <p className="mb-4 text-sm leading-relaxed text-zinc-600">
+                      {isKo
+                        ? section.explanationKo
+                        : section.explanationEn}
+                    </p>
 
-                        {/* Red flag */}
-                        {section.redFlag && (
-                          <div className="flex items-start gap-3 rounded-xl border border-red-100 bg-red-50 px-4 py-3">
-                            <span className="mt-0.5 text-base">🚩</span>
-                            <p className="text-sm text-red-700">
-                              <span className="font-semibold">
-                                {isKo ? "주의: " : "Watch out: "}
-                              </span>
-                              {section.redFlag}
-                            </p>
-                          </div>
-                        )}
+                    {/* Red flag */}
+                    {section.redFlag && (
+                      <div className="flex items-start gap-3 rounded-xl border border-red-100 bg-red-50 px-4 py-3">
+                        <span className="mt-0.5 text-base">🚩</span>
+                        <p className="text-sm text-red-700">
+                          <span className="font-semibold">
+                            {isKo ? "주의: " : "Watch out: "}
+                          </span>
+                          {section.redFlag}
+                        </p>
                       </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+                    )}
+                  </div>
+                </motion.div>
               </motion.div>
             );
           })}

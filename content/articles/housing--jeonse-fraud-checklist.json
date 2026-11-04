@@ -1,0 +1,333 @@
+{
+  "pillar": "housing",
+  "slug": "jeonse-fraud-checklist",
+  "metaTitle": "Jeonse Fraud Checklist for Foreigners in Korea (2026)",
+  "description": "Protect your jeonse or wolse deposit in Korea: read the property registry, check the landlord's taxes, file your address and fixed date, and get HUG cover.",
+  "h1": "How do I protect my rental deposit from jeonse fraud as a foreigner in Korea?",
+  "answer": "Before you pay anything, pull the property registry (등기부등본) on iros.go.kr for about ₩700 and check who owns it and how much debt sits ahead of you. After you sign, file your address change (체류지 변경신고) within 15 days of moving, get a fixed date (확정일자), and apply for HUG's deposit return guarantee.",
+  "lastVerified": "2026-11-04",
+  "koreanTerms": [
+    {
+      "en": "Jeonse fraud / deposit fraud",
+      "ko": "전세사기 / 보증금 사기"
+    },
+    {
+      "en": "Property registry certificate",
+      "ko": "등기부등본 (등기사항전부증명서)"
+    },
+    {
+      "en": "Ownership section",
+      "ko": "갑구"
+    },
+    {
+      "en": "Other rights section (mortgages, leases)",
+      "ko": "을구"
+    },
+    {
+      "en": "Collateral mortgage",
+      "ko": "근저당권"
+    },
+    {
+      "en": "Maximum secured amount",
+      "ko": "채권최고액"
+    },
+    {
+      "en": "Building register",
+      "ko": "건축물대장"
+    },
+    {
+      "en": "Report of change of residence (foreigners)",
+      "ko": "체류지 변경신고"
+    },
+    {
+      "en": "Move-in report (Koreans)",
+      "ko": "전입신고"
+    },
+    {
+      "en": "Fixed date stamp",
+      "ko": "확정일자"
+    },
+    {
+      "en": "Right to assert the lease against third parties",
+      "ko": "대항력"
+    },
+    {
+      "en": "Priority repayment right",
+      "ko": "우선변제권"
+    },
+    {
+      "en": "Deposit return guarantee",
+      "ko": "전세보증금반환보증"
+    },
+    {
+      "en": "Leasehold registration order",
+      "ko": "임차권등기명령"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Why foreign tenants are at higher risk",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A jeonse deposit is often most of a tenant's savings, and in a monthly-rent (월세) contract the deposit can still be several million won or more. Deposit fraud usually works one of two ways: the home already carries so much debt that the deposit cannot be repaid if it is auctioned, or the person you pay is not the real owner or is about to lose the property. Foreign tenants are easy targets because the paperwork is all in Korean and the protections only work if you file things on time."
+        },
+        {
+          "type": "p",
+          "text": "Korean law gives foreign tenants the same protections as Koreans, as long as you are registered (외국인등록) and you report your new address. The checklist below follows the order you will meet it."
+        }
+      ]
+    },
+    {
+      "heading": "Before you sign: read the property registry",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Ask the agent (공인중개사) for the exact address including unit number, then pull a fresh registry yourself on [iros.go.kr](https://www.iros.go.kr). Viewing (열람) costs ₩700 and an issued copy (발급) costs ₩1,000. Do not rely on a copy the landlord hands you.",
+            "Check the 표제부 (title section): the address, building and unit should match your contract exactly.",
+            "Read 갑구 (ownership). The owner's name must match the person signing the contract, or you need a notarized power of attorney and the owner's ID check. Stop if you see 가압류 (provisional seizure), 압류 (seizure), 경매개시결정 (auction started), 가등기 (provisional registration) or 신탁 (trust). A trust means the trust company, not the person in front of you, may control the property.",
+            "Read 을구 (other rights). Each 근저당권 line shows a 채권최고액, the maximum the lender can claim, usually more than the loan itself. Add up every 채권최고액 and any earlier 전세권 or 임차권 entries. That total is paid before you in an auction.",
+            "Compare that total plus your deposit with what the home would realistically sell for. Check recent sale prices for the same building on the government real transaction price site (rt.molit.go.kr). If the total gets close to the sale price, walk away or negotiate a smaller deposit.",
+            "Pull the registry again on the day you pay the balance (잔금일) and again after you file your fixed date. New mortgages can be added at any time until your protections start."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "A new mortgage registered on the same day you move in ranks ahead of you, because your 대항력 only starts at 00:00 the next day. Ask for a special clause (특약) that the landlord will add no new mortgage until your protection takes effect, and that the contract is void with full refund if they do."
+        }
+      ]
+    },
+    {
+      "heading": "Before you sign: building register and landlord's taxes",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Building register (건축물대장): free on [gov.kr](https://www.gov.kr). Check that the unit's use is residential (주택, 다세대, 아파트, or an 오피스텔 marked for residential use). HUG states that 근린생활시설 (neighborhood facility) units are not eligible for its deposit guarantee, and units listed as 위반건축물 (illegal building) often cannot get loans either.",
+            "Landlord's unpaid taxes: unpaid taxes can be collected ahead of you in an auction and do not appear on the registry. Since April 18, 2023, the landlord must show you national and local tax payment certificates (납세증명서) when you sign, or agree beforehand to let you view their unpaid taxes ([Housing Lease Protection Act Art. 3-7](https://www.law.go.kr/법령/주택임대차보호법/제3조의7)). After you sign, a tenant whose deposit is over ₩10 million can view the landlord's unpaid national taxes at any tax office without the landlord's consent, up to the day the lease starts ([National Tax Collection Act Art. 109](https://www.law.go.kr/법령/국세징수법/제109조)). Unpaid local taxes are checked separately at the district office.",
+            "The same Article 3-7 also requires the landlord to show you the fixed dates, rents and deposits of other leases on the property (확정일자 부여현황). In a multi-unit house this shows how much deposit ranks ahead of yours."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "After you sign: the three filings that protect you",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For foreigners, the alien registration and the report of change of residence count as the Korean resident registration and move-in report (전입신고), under [Immigration Act Art. 88-2](https://www.law.go.kr/법령/출입국관리법/제88조의2). Korea's Supreme Court confirmed in 2016 that this gives foreign tenants 대항력."
+        },
+        {
+          "type": "ol",
+          "items": [
+            "Move in and report your new address (체류지 변경신고) within 15 days. You can do it at the local community center (주민센터), your immigration office, or online at [HiKorea](https://www.hikorea.go.kr). Do it on move-in day if you can.",
+            "Get a fixed date (확정일자) stamped on your contract at the community center. You can do both in one visit. With move-in, address report and fixed date, you get 우선변제권: priority over later creditors when the home is sold at auction.",
+            "Apply for a deposit return guarantee (see the next section). If the landlord does not return your deposit, the guarantor pays you and chases the landlord.",
+            "Stay registered at that address for the whole lease. Moving your registration elsewhere before your deposit is back can end your 대항력."
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Protection",
+            "What you need",
+            "When it starts"
+          ],
+          "rows": [
+            [
+              "대항력 (lease holds against new owner)",
+              "Move in + 체류지 변경신고",
+              "00:00 the day after both are done"
+            ],
+            [
+              "우선변제권 (priority repayment)",
+              "대항력 + 확정일자",
+              "When both are in place"
+            ],
+            [
+              "HUG guarantee",
+              "대항력 + 확정일자 + HUG approval",
+              "When HUG issues the guarantee"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "HUG deposit return guarantee for ARC holders",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Korea Housing and Urban Guarantee Corporation (HUG, 주택도시보증공사) sells a deposit return guarantee (전세보증금반환보증). HUG states that foreigners can apply, and in practice you prove identity and residence with your alien registration card or domestic residence report. You need your address report and fixed date in place, so file those before you apply."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Apply at a HUG branch, a partner bank, or through partner apps. Non-face-to-face identity checks may not work for foreigners, so be ready to go in person.",
+            "HUG limits the guarantee by the home's value minus debt that ranks ahead of you (선순위채권). If the deposit plus senior debt is too high relative to the home's value, the guarantee is refused. A refusal is a strong warning sign about the property itself.",
+            "Monthly-rent contracts with a deposit can also be covered in many cases; confirm with HUG for your contract.",
+            "HUG customer center: **1566-9009**. Seoul Guarantee (SGI) and the Korea Housing Finance Corporation (HF) offer similar products."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Monthly rent (wolse) deposits are at risk too",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Smaller wolse deposits feel safe, but the same auction rules apply. Do the same registry check, the same address report and the same fixed date. Korean law also gives small-deposit tenants (소액임차인) a top-priority share of their deposit in an auction, with amounts that depend on the region and the date the first mortgage was registered. Ask the agent to show you how much of your deposit would qualify, and keep the address report and fixed date in place, because that protection needs 대항력 too."
+        }
+      ]
+    },
+    {
+      "heading": "Red flags",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "The deposit is close to or above recent sale prices for the building.",
+            "The landlord pushes you to sign today or pay a large down payment (계약금) before you have seen the registry.",
+            "The person signing is not the registered owner, or the registry shows a trust (신탁).",
+            "The landlord asks you to delay your address report or fixed date, or to move your registration out temporarily.",
+            "Many units in a new villa building are owned by one person or company, or ownership changed just before your contract.",
+            "The account for payment is not in the owner's name.",
+            "The agent is not registered. You can look up licensed agents through your district office or the national real estate information service."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "If the landlord does not return your deposit",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Send a formal demand by certified mail (내용증명) stating the amount and the deadline.",
+            "If you have a HUG or other guarantee, file a claim with the guarantor as soon as the lease ends.",
+            "If you must move out before you are repaid, apply to the district court for a leasehold registration order (임차권등기명령) first. Once it is on the registry, you keep 대항력 and priority after you move and re-register elsewhere. Do not move your address before it is registered.",
+            "Get free legal advice from the Korea Legal Aid Corporation (대한법률구조공단), call **132**. Disputes can also go to the Housing Lease Dispute Mediation Committee (주택임대차분쟁조정위원회), which is faster and cheaper than a lawsuit.",
+            "If several tenants in the building are affected, contact your city's 전세피해지원센터 (Seoul runs one through [housing.seoul.go.kr](https://housing.seoul.go.kr/site/main/content/sh05_070100)). Victims can apply for recognition under the Special Act on Jeonse Fraud Victims through [jeonse.kgeop.go.kr](https://jeonse.kgeop.go.kr). Whether a foreign tenant qualifies, and which contracts are covered, depends on the act's current terms, so confirm your eligibility with the center before you count on it."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "text": "For visa or residence-report questions in your language, call the Immigration Contact Center at **1345**."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do foreigners get the same tenant protections as Koreans?",
+      "a": "Yes, if you are registered. Your alien registration and 체류지 변경신고 count as the Korean 전입신고 under the Immigration Act, and the Supreme Court has confirmed foreign tenants get 대항력 this way. Add a 확정일자 for priority repayment."
+    },
+    {
+      "q": "Can I get HUG deposit insurance with an ARC?",
+      "a": "Yes. HUG states that foreigners can apply for its deposit return guarantee. You prove identity with an ARC or domestic residence report, and you need your address report and fixed date in place first. Confirm current documents with HUG at 1566-9009."
+    },
+    {
+      "q": "How much does a registry certificate cost?",
+      "a": "On iros.go.kr viewing costs ₩700 and an issued copy costs ₩1,000. In September 2026 the Supreme Court proposed raising these to ₩1,100 and ₩1,400, so check the current price on the site."
+    },
+    {
+      "q": "Is a high jeonse deposit with a big mortgage always fraud?",
+      "a": "Not always, but it is always risk. The mortgage's 채권최고액 is paid before you at auction. If that amount plus your deposit is near the sale price, a small fall in prices can wipe out your deposit."
+    },
+    {
+      "q": "My lease ended and I need to move. What do I do first?",
+      "a": "Apply for a 임차권등기명령 at the district court and wait until it appears on the registry before you move your address. Then claim on your guarantee if you have one, and call 132 for free legal advice."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Internet Registry Office (iros.go.kr)",
+      "url": "https://www.iros.go.kr",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Supreme Court: proposed registry fee rule change (2026)",
+      "url": "https://scourt.go.kr/portal/legislation/LegislationView.work?gubun=1&seqnum=534",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "HUG 안심전세포털",
+      "url": "https://www.khug.or.kr/jeonse/web/s07/s070102.jsp",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Yeongdeungpo-gu: foreigner residence change report",
+      "url": "https://www.ydp.go.kr/www/contents.do?key=2684",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Seoul Housing Portal: jeonse fraud victim support",
+      "url": "https://housing.seoul.go.kr/site/main/content/sh05_070100",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Gyeonggi Housing Portal: jeonse damage support center",
+      "url": "https://housing.gg.go.kr/html/3768.do",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Korea Legal Aid Corporation",
+      "url": "https://www.klac.or.kr",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Housing Lease Protection Act Art. 3 (대항력)",
+      "url": "https://www.law.go.kr/법령/주택임대차보호법/제3조",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Housing Lease Protection Act Art. 3-2 (우선변제권)",
+      "url": "https://www.law.go.kr/법령/주택임대차보호법/제3조의2",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Housing Lease Protection Act Art. 3-3 (임차권등기명령)",
+      "url": "https://www.law.go.kr/법령/주택임대차보호법/제3조의3",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Housing Lease Protection Act Art. 3-7 (landlord's duty to show information)",
+      "url": "https://www.law.go.kr/법령/주택임대차보호법/제3조의7",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Immigration Act Art. 36 (report of change of residence)",
+      "url": "https://www.law.go.kr/법령/출입국관리법/제36조",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Immigration Act Art. 88-2 (alien registration replaces resident registration)",
+      "url": "https://www.law.go.kr/법령/출입국관리법/제88조의2",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "National Tax Collection Act Art. 109 (viewing unpaid national taxes)",
+      "url": "https://www.law.go.kr/법령/국세징수법/제109조",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Ministry of Justice: revised Housing Lease Protection Act guide (2023)",
+      "url": "https://www.immigration.go.kr/bbs/moj/85/572899/artclView.do",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "HUG: deposit return guarantee product page",
+      "url": "https://www.khug.or.kr/hug/web/ig/dr/igdr000001.jsp",
+      "accessed": "2026-11-04"
+    }
+  ],
+  "related": [
+    "housing",
+    "money",
+    "settle",
+    "updates/2026"
+  ]
+}

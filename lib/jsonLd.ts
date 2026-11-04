@@ -6,3 +6,15 @@ export function jsonLd(data: Record<string, unknown>) {
     }),
   };
 }
+
+/** FAQPage structured data from a list of English question/answer pairs. */
+export function faqPageJsonLd(faqs: { q: string; a: string }[]) {
+  return jsonLd({
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  });
+}

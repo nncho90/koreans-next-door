@@ -1,6 +1,7 @@
 import { put, head, del } from "@vercel/blob";
 import { NextResponse } from "next/server";
 import type { FeedbackSubmission } from "@/lib/feedbackTypes";
+import { keyIsValid } from "@/app/api/reviews/admin/route";
 
 const BLOB_KEY = "knd-feedback.json";
 
@@ -16,15 +17,15 @@ async function readSubmissions(): Promise<FeedbackSubmission[]> {
 
 export async function GET(req: Request) {
   const { searchParams } = new URL(req.url);
-  const key = searchParams.get("key");
-  const secret = process.env.FEEDBACK_SECRET;
-
-  if (secret && key !== secret) {
+  // Fails closed: with no key configured, nobody can read submissions.
+  if (!keyIsValid(searchParams.get("key"))) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 
   const submissions = await readSubmissions();
-  return NextResponse.json(submissions);
+  return NextResponse.json(submissions, {
+    headers: { "cache-control": "no-store", "x-robots-tag": "noindex" },
+  });
 }
 
 export async function POST(req: Request) {

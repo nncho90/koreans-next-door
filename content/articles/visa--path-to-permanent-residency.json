@@ -1,0 +1,450 @@
+{
+  "pillar": "visa",
+  "slug": "path-to-permanent-residency",
+  "metaTitle": "Korea permanent residency path: visa ladder to F-5",
+  "description": "Every common route from your first Korean visa to F-5 permanent residency, with years, income, KIIP and record rules from the official HiKorea manual.",
+  "h1": "How do you get permanent residency (F-5) in Korea?",
+  "answer": "Most people reach F-5 permanent residency (영주) in 5 to 6 years. The general route, F-5-1, needs 5 years on work visas (D-7 to E-7) or F-2, income of twice per-capita GNI (about ₩105 million), KIIP level 5 and a clean record. F-2-7 holders can apply after 3 years, and F-6 spouses after 2.",
+  "lastVerified": "2026-11-04",
+  "koreanTerms": [
+    {
+      "en": "Permanent residency",
+      "ko": "영주 (F-5)"
+    },
+    {
+      "en": "Points-based residence",
+      "ko": "점수제 우수인재 거주 (F-2-7)"
+    },
+    {
+      "en": "Marriage migrant visa",
+      "ko": "결혼이민 (F-6)"
+    },
+    {
+      "en": "Job seeker visa",
+      "ko": "구직 (D-10)"
+    },
+    {
+      "en": "Livelihood (income) requirement",
+      "ko": "생계유지 요건"
+    },
+    {
+      "en": "Basic knowledge requirement",
+      "ko": "기본소양 요건"
+    },
+    {
+      "en": "Good conduct requirement",
+      "ko": "품행단정 요건"
+    },
+    {
+      "en": "Per-capita gross national income",
+      "ko": "1인당 국민총소득 (GNI)"
+    },
+    {
+      "en": "Letter of guarantee",
+      "ko": "신원보증서"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How the ladder works",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Permanent residency in Korea is a set of sub-routes, each with its own code. Almost every route tests the same four things: **time** on a qualifying visa, **income**, **Korean and civics** (KIIP level 5), and a **clean record**. Your starting visa decides which rung you can climb next."
+        },
+        {
+          "type": "p",
+          "text": "Everything below comes from the [HiKorea stay manual](https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_SEQ=1&BBS_GB_CD=BS10&NTCCTT_SEQ=1062&page=1), November 2, 2026 edition. Blogs disagree on F-5 codes; the code table further down is copied from that manual."
+        }
+      ]
+    },
+    {
+      "heading": "Common routes, step by step",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Starting point",
+            "Route",
+            "Minimum time",
+            "Key requirements"
+          ],
+          "rows": [
+            [
+              "Student with a Korean degree (D-2)",
+              "D-2 to D-10 to E-7 to F-2-7 to F-5-16",
+              "3 years on F-2-7",
+              "First D-10 after a Korean degree skips the points test and gives 1 year. A Korean master's lets you switch to F-2-7 as soon as you have a qualifying job (within 5 years of graduating)."
+            ],
+            [
+              "Korean master's or STEM degree holder",
+              "E-7 (or other job) to F-5-10",
+              "3 years working in Korea",
+              "Full-time job for 1+ year at application, income at 1x GNI, KIIP level 5"
+            ],
+            [
+              "Korean PhD holder",
+              "Job to F-5-15",
+              "1 year of full-time work",
+              "Income at 1x GNI or average net assets; KIIP requirement waived"
+            ],
+            [
+              "Hired from abroad on E-7",
+              "E-7 to F-2-7 to F-5-16, or E-7 to F-5-1",
+              "6 years (3 + 3), or 5 years",
+              "F-2-7: 80 points and 3 years on a professional visa (waived at ₩40M+ income). F-5-1: 2x GNI income and a bachelor's degree."
+            ],
+            [
+              "English teacher (E-2)",
+              "E-2 to F-2-7 to F-5-16, or E-2 to F-5-1",
+              "6 years (3 + 3), or 5 years",
+              "E-2 falls in both qualifying ranges; the 2x GNI income test for F-5-1 is hard on teaching pay"
+            ],
+            [
+              "Spouse of a Korean (F-6)",
+              "F-6 to F-5-2",
+              "2 years on F-6",
+              "Household income at 1x GNI or median net assets; KIIP completion or 60 on the permanent residency test. A Ministry notice can relax these for some spouses; ask 1345."
+            ],
+            [
+              "Regional visa (F-2-R)",
+              "F-2-R, then F-5-1",
+              "5 years on F-2",
+              "F-5-1 counts 5 years on F-2 status in general, and the manual says nothing specific about F-2-R years. Ask 1345 whether your F-2-R time counts before you plan around it."
+            ],
+            [
+              "Top-tier talent",
+              "F-2-T to F-5-T",
+              "3 years on F-2-T",
+              "Income at 3x GNI, KIIP level 3, high-tech or science field"
+            ],
+            [
+              "Investor",
+              "F-5-5, F-5-21, F-5-24, F-5-25",
+              "Varies",
+              "US$500,000 and 5 Korean employees; or ₩1.5 billion in a public-interest fund for 5 years; or ₩300M raised as a D-8-4 startup with 2 Korean employees; or a ₩3 billion pledge"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Years only count if they are continuous. The manual adds up stays on qualifying visas only when you have not fully left Korea between them, and trips abroad must each be 90 days or less and add up to no more than 180 days in each year counted back from your application date. A year that breaks this rule resets the count. You can apply for F-5-1 while on D-10 only if you hold a bachelor's and already have a qualifying job contract."
+        }
+      ]
+    },
+    {
+      "heading": "What every F-5 applicant needs",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "**Good conduct (품행단정):** no fine paid within the last 3 years; no prison or custodial sentence served within the last 5 years (5 years from a suspended sentence becoming final); no 3 or more Immigration Act violations in the last 5 years (simple administrative fines excluded); no Immigration Act penalties of ₩5 million in one go, or ₩7 million combined, in the last 3 years; no deportation in the last 7 years or departure order in the last 5. Violent crimes, fraud, drug offences, voice phishing and 3 or more drink-driving convictions abroad are disqualifying.",
+            "**Overseas criminal record certificate** from your home country, plus one from any third country where you lived 1 year or more in the last 5 years. You can skip it if, for example, you have stayed legally in Korea for 10 years in a row or have not spent 6 continuous months abroad since you last submitted one.",
+            "**Income (생계유지):** measured on last calendar year's certificate of income amount from the tax office. Income and assets cannot be added together, and your own share must be at least half the threshold. Unpaid taxes or health insurance premiums count as a negative impact on public finances and fail this test.",
+            "**Korean and civics (기본소양):** complete KIIP level 5 or score 60 out of 100 on the permanent residency or naturalization test. TOPIK 4 only counted for applications made by March 31, 2019. The manual checks this for F-5-1, F-5-4, F-5-10, F-5-16 and F-5-18; F-5-2 has its own version (KIIP or 60 on the test). Most other codes, including the PhD (F-5-9, F-5-15), pension (F-5-13), R&D (F-5-26) and investor codes, are exempt.",
+            "**Letter of guarantee (신원보증서),** unless your code is exempt.",
+            "**Fee:** ₩200,000 for a change to F-5 (the extension fee is ₩60,000 and a new ARC is ₩35,000)."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "Rules here change often, and immigration offices have discretion. Before you file, call the Immigration Contact Center at 1345 (foreign languages available) and ask which code fits you."
+        }
+      ]
+    },
+    {
+      "heading": "What \"twice GNI\" means in won",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Immigration compares your income with the previous year's per-capita GNI (1인당 국민총소득) published by the Bank of Korea. If that figure is not out yet, it uses the year before. For 2025, the Bank of Korea first published ₩52.416 million (March 10, 2026) and revised it to ₩52.57 million (June 9, 2026), according to press coverage of its releases. Which of the two your immigration office applies is not stated in the manual, so treat the amounts below as approximate and keep a margin."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Multiple",
+            "Used for",
+            "Approximate amount (2025 GNI)"
+          ],
+          "rows": [
+            [
+              "1x GNI",
+              "F-5-2 (household), F-5-10, F-5-15",
+              "about ₩52.4 to ₩52.6 million"
+            ],
+            [
+              "2x GNI",
+              "F-5-1, F-5-16",
+              "about ₩105 million"
+            ],
+            [
+              "3x GNI",
+              "F-5-T",
+              "about ₩157 to ₩158 million"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "F-5-1 and F-5-16 also accept assets instead of income: household net assets of at least 1.5 times the national average, held for 6 months or more."
+        }
+      ]
+    },
+    {
+      "heading": "Official F-5 sub-codes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "From the code table in the November 2026 HiKorea stay manual. The last column is the item in Annex 1-3 of the Immigration Act Enforcement Decree."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Code",
+            "Who it is for",
+            "Decree item"
+          ],
+          "rows": [
+            [
+              "F-5-1",
+              "General: 5+ years on D-7 to E-7 or F-2",
+              "1"
+            ],
+            [
+              "F-5-2",
+              "Spouse of a Korean citizen",
+              "2"
+            ],
+            [
+              "F-5-3",
+              "Minor child of a Korean citizen",
+              "2"
+            ],
+            [
+              "F-5-4",
+              "Spouse or minor child of a permanent resident (not points-based F-5)",
+              "2"
+            ],
+            [
+              "F-5-5",
+              "Investor of US$500,000+ employing 5+ Koreans",
+              "3"
+            ],
+            [
+              "F-5-6",
+              "2+ years on F-4 overseas Korean (separate guideline)",
+              "4"
+            ],
+            [
+              "F-5-6R",
+              "Regional overseas Korean permanent resident",
+              "4"
+            ],
+            [
+              "F-5-7",
+              "Ethnic Korean meeting naturalization requirements (separate guideline)",
+              "5"
+            ],
+            [
+              "F-5-8",
+              "Ethnic Chinese (화교) born in Korea",
+              "6"
+            ],
+            [
+              "F-5-9",
+              "Overseas PhD in a high-tech field, employed by a Korean company",
+              "7 가"
+            ],
+            [
+              "F-5-10",
+              "High-tech bachelor's, Korean master's or STEM degree, or tech licence, 3+ years in Korea",
+              "8"
+            ],
+            [
+              "F-5-11",
+              "Exceptional ability in science, business, education, arts or sport",
+              "9"
+            ],
+            [
+              "F-5-12",
+              "Special merit to Korea",
+              "10"
+            ],
+            [
+              "F-5-13",
+              "Age 60+ receiving a pension from abroad",
+              "11"
+            ],
+            [
+              "F-5-14",
+              "4+ years on H-2 in manufacturing and similar (separate guideline)",
+              "12"
+            ],
+            [
+              "F-5-15",
+              "Korean PhD, employed by a Korean company",
+              "7 나"
+            ],
+            [
+              "F-5-16",
+              "3+ years on F-2-7 points-based residence",
+              "13"
+            ],
+            [
+              "F-5-17",
+              "Tourism and resort property investor, 5+ years",
+              "14"
+            ],
+            [
+              "F-5-18",
+              "Spouse or minor child of F-5-16",
+              "2"
+            ],
+            [
+              "F-5-19",
+              "Spouse or unmarried child of F-5-17",
+              "14"
+            ],
+            [
+              "F-5-20",
+              "Child born in Korea to a permanent resident",
+              "2"
+            ],
+            [
+              "F-5-21",
+              "Public-interest project investor, 5+ years",
+              "14"
+            ],
+            [
+              "F-5-22",
+              "Spouse or unmarried child of F-5-21 or F-5-23",
+              "14"
+            ],
+            [
+              "F-5-23",
+              "Retiree public-interest investor with ₩300M+ in Korean assets",
+              "14"
+            ],
+            [
+              "F-5-24",
+              "D-8-4 tech startup founder who attracted ₩300M+ and employs 2+ Koreans",
+              "15"
+            ],
+            [
+              "F-5-25",
+              "Conditional investor pledging ₩3 billion+ for 5+ years",
+              "16"
+            ],
+            [
+              "F-5-26",
+              "Key R&D staff at a foreign-invested R&D centre, 3+ years",
+              "17"
+            ],
+            [
+              "F-5-27",
+              "2+ years as a recognized refugee (separate guideline)",
+              "18"
+            ],
+            [
+              "F-5-28",
+              "Special contributor, 2+ years on F-2",
+              "19"
+            ],
+            [
+              "F-5-29",
+              "Spouse or minor child of F-5-28",
+              "19"
+            ],
+            [
+              "F-5-S1",
+              "K-STAR permanent residency (science and tech graduates after 3+ years on F-2-7S or F-2-7, with its own points test)",
+              "K-STAR guideline"
+            ],
+            [
+              "F-5-T",
+              "Top-Tier permanent residency (after F-2-T)",
+              "Top-Tier guideline"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How to apply",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Pick your code from the table above and check its time, income and Korean rules.",
+            "Finish KIIP level 5 or pass the permanent residency test (KIPRAT). Sign up on [socinet.go.kr](https://www.socinet.go.kr).",
+            "Pay any outstanding tax, health insurance or fines and get proof.",
+            "Collect your tax office income certificate, tax payment certificates, proof of address, criminal record certificate (with apostille and translation) and the code-specific papers.",
+            "Book a visit at your immigration office through [HiKorea](https://www.hikorea.go.kr) and apply before your current stay expires."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "The most common surprise is income. Immigration reads last year's tax office figure, so a raise this year will not help until next year's certificate is issued."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does TOPIK count for F-5?",
+      "a": "Not anymore for most codes. TOPIK 4 was accepted only for applications made by March 31, 2019. Now you need KIIP level 5 or 60 points on the permanent residency test."
+    },
+    {
+      "q": "Does E-2 teaching time count toward F-5?",
+      "a": "F-5-1 counts time on D-7 to E-7, which includes E-2, but needs income of twice GNI. Many teachers find F-2-7 after 3 years, then F-5-16 after 3 more, easier."
+    },
+    {
+      "q": "What is the fastest route?",
+      "a": "For a Korean PhD holder, F-5-15 after 1 year of full-time work. For a Korean citizen's spouse, F-5-2 after 2 years on F-6. Investors have separate routes."
+    },
+    {
+      "q": "Do I lose my years if I leave Korea?",
+      "a": "Short trips on a valid ARC are fine if each is 90 days or less and they add up to 180 days or less per year. Longer absences, or fully departing (완전출국) so your status lapses, break the count."
+    },
+    {
+      "q": "Can my family get F-5 with me?",
+      "a": "Spouses and minor children have their own codes, F-5-4 or F-5-18 for points-based holders, usually after 2 years in Korea with income at 1x GNI."
+    }
+  ],
+  "sources": [
+    {
+      "label": "HiKorea: 체류민원 자격별 안내 매뉴얼 (Stay manual by status, 2026.11.02 edition, .hwp attachment)",
+      "url": "https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_SEQ=1&BBS_GB_CD=BS10&NTCCTT_SEQ=1062&page=1",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Socinet (KIIP official site)",
+      "url": "https://www.socinet.go.kr",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "HiKorea",
+      "url": "https://www.hikorea.go.kr",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "News1: Bank of Korea 2025 per-capita GNI ₩52.57 million (June 2026)",
+      "url": "https://www.news1.kr/amp/economy/trend/6191644",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Korea Herald: per-capita income $36,963 in 2025",
+      "url": "https://www.koreaherald.com/article/10766719",
+      "accessed": "2026-11-04"
+    }
+  ],
+  "related": [
+    "visa/f-2-7-points-visa",
+    "visa/e2-to-e7-visa",
+    "visa/kiip",
+    "visa/f-2-r-regional-visa",
+    "visa"
+  ]
+}

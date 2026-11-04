@@ -1,0 +1,520 @@
+{
+  "pillar": "visa",
+  "slug": "f-2-7-points-visa",
+  "metaTitle": "F-2-7 points visa Korea: full points table, 80 to pass",
+  "description": "The official F-2-7 points table from the November 2026 HiKorea manual: age, education, Korean, income, bonus and penalty points, who can apply, documents.",
+  "h1": "How does the F-2-7 points-based residence visa work?",
+  "answer": "F-2-7 (점수제 우수인재 거주) needs 80 points out of a possible 170: up to 25 for age, 25 for education, 20 for Korean (TOPIK or KIIP), 60 for annual income and 40 in bonus points, minus penalties for fines. Most applicants also need 3 years on a professional visa, or an income of ₩40 million or more.",
+  "lastVerified": "2026-11-04",
+  "koreanTerms": [
+    {
+      "en": "Points-based residence (talent) visa",
+      "ko": "점수제 우수인재 거주 (F-2-7)"
+    },
+    {
+      "en": "Change of status of stay",
+      "ko": "체류자격 변경허가"
+    },
+    {
+      "en": "Extension of period of stay",
+      "ko": "체류기간 연장허가"
+    },
+    {
+      "en": "Certificate of income amount (from the tax office)",
+      "ko": "소득금액증명"
+    },
+    {
+      "en": "Korea Immigration and Integration Program (KIIP)",
+      "ko": "사회통합프로그램"
+    },
+    {
+      "en": "Restricted employment fields",
+      "ko": "취업 제한 분야"
+    },
+    {
+      "en": "Overseas criminal record certificate",
+      "ko": "해외범죄경력증명서"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Who can apply",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You cannot apply on points alone. The [HiKorea stay manual](https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_SEQ=1&BBS_GB_CD=BS10&NTCCTT_SEQ=1062&page=1) (November 2, 2026 edition) lists five groups who may switch to F-2-7 inside Korea:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Listed-company employees:** working, or hired, at a KOSPI or KOSDAQ listed company in a manager or professional job.",
+            "**Promising-industry workers:** working in a high-tech field (IT, nano, bio, new materials, energy and similar), with last year's income at 1.5 times per-capita GNI or more. If you have not started yet, your contract salary counts.",
+            "**Professionals:** holding E-1 to E-7-1 or D-5 to D-9 status for **3 years in a row**. E-6-2 and E-7-2 to E-7-4 time does not count. The 3 years are waived if your income on the tax office certificate is ₩40 million or more.",
+            "**Korean graduate-degree holders:** a regular master's or higher from a Korean university, with a job in an E-1 to E-7-1 or D-5 to D-9 field, within 5 years of graduating.",
+            "**Potential talent (F-2-7S):** master's or PhD from a listed science and technology university or research institute (KAIST, GIST, DGIST, UNIST and government research institutes), with the university president's recommendation (for those about to graduate or within 1 year of graduating). This group can switch without meeting the points and gets 2 years at first, extendable up to 5."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "text": "E-2 teachers sit inside the E-1 to E-7-1 range, so 3 continuous years on E-2 can make you eligible as a professional. Ask 1345 to confirm for your case before you build a plan on it."
+        }
+      ]
+    },
+    {
+      "heading": "The full F-2-7 points table",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "These are the values in the November 2, 2026 HiKorea manual. The common items (age, education, Korean, income) are capped at 130, bonus points at 40, and the total counts up to 170. You need **80 or more**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Category",
+            "Criterion",
+            "Points"
+          ],
+          "rows": [
+            [
+              "Age (max 25)",
+              "18 to 24",
+              "23"
+            ],
+            [
+              "Age",
+              "25 to 29",
+              "25"
+            ],
+            [
+              "Age",
+              "30 to 34",
+              "23"
+            ],
+            [
+              "Age",
+              "35 to 39",
+              "20"
+            ],
+            [
+              "Age",
+              "40 to 44",
+              "12"
+            ],
+            [
+              "Age",
+              "45 to 50",
+              "8"
+            ],
+            [
+              "Age",
+              "51 and over",
+              "3"
+            ],
+            [
+              "Education (max 25)",
+              "Doctorate, STEM or two or more degrees",
+              "25"
+            ],
+            [
+              "Education",
+              "Doctorate, non-STEM",
+              "20"
+            ],
+            [
+              "Education",
+              "Master's, STEM or two or more degrees",
+              "20"
+            ],
+            [
+              "Education",
+              "Master's, non-STEM",
+              "17"
+            ],
+            [
+              "Education",
+              "Bachelor's, STEM or two or more degrees",
+              "17"
+            ],
+            [
+              "Education",
+              "Bachelor's, non-STEM",
+              "15"
+            ],
+            [
+              "Education",
+              "Associate degree, STEM",
+              "15"
+            ],
+            [
+              "Education",
+              "Associate degree, non-STEM",
+              "10"
+            ],
+            [
+              "Korean (max 20)",
+              "TOPIK 5 or higher, or KIIP level 5",
+              "20"
+            ],
+            [
+              "Korean",
+              "TOPIK 4 or KIIP level 4",
+              "15"
+            ],
+            [
+              "Korean",
+              "TOPIK 3 or KIIP level 3",
+              "10"
+            ],
+            [
+              "Korean",
+              "TOPIK 2 or KIIP level 2",
+              "5"
+            ],
+            [
+              "Korean",
+              "TOPIK 1 or KIIP level 1",
+              "3"
+            ],
+            [
+              "Annual income (max 60)",
+              "₩100 million or more",
+              "60"
+            ],
+            [
+              "Annual income",
+              "₩90 million to under ₩100 million",
+              "58"
+            ],
+            [
+              "Annual income",
+              "₩80 million to under ₩90 million",
+              "56"
+            ],
+            [
+              "Annual income",
+              "₩70 million to under ₩80 million",
+              "53"
+            ],
+            [
+              "Annual income",
+              "₩60 million to under ₩70 million",
+              "50"
+            ],
+            [
+              "Annual income",
+              "₩50 million to under ₩60 million",
+              "45"
+            ],
+            [
+              "Annual income",
+              "₩40 million to under ₩50 million",
+              "40"
+            ],
+            [
+              "Annual income",
+              "₩30 million to under ₩40 million",
+              "30"
+            ],
+            [
+              "Annual income",
+              "Minimum wage to under ₩30 million",
+              "10"
+            ],
+            [
+              "Annual income",
+              "Below minimum wage, unemployed, or no proof",
+              "0"
+            ],
+            [
+              "Bonus (max 40)",
+              "Talent from a Korean War UN participant country, with government recommendation",
+              "20"
+            ],
+            [
+              "Bonus",
+              "Recommendation from a central government agency",
+              "20"
+            ],
+            [
+              "Bonus",
+              "KIIP level 5 completed",
+              "10"
+            ],
+            [
+              "Bonus",
+              "Doctorate from a top university (QS 500 or THE 200)",
+              "30"
+            ],
+            [
+              "Bonus",
+              "Doctorate from a Korean university",
+              "10"
+            ],
+            [
+              "Bonus",
+              "Master's from a top university",
+              "20"
+            ],
+            [
+              "Bonus",
+              "Master's from a Korean university",
+              "7"
+            ],
+            [
+              "Bonus",
+              "Bachelor's from a top university",
+              "15"
+            ],
+            [
+              "Bonus",
+              "Bachelor's from a Korean university",
+              "5"
+            ],
+            [
+              "Bonus",
+              "Volunteering 3 years or more (18+ times and 150+ hours)",
+              "7"
+            ],
+            [
+              "Bonus",
+              "Volunteering 2 to under 3 years (12+ times and 100+ hours)",
+              "5"
+            ],
+            [
+              "Bonus",
+              "Volunteering 1 to under 2 years (6+ times and 50+ hours)",
+              "1"
+            ],
+            [
+              "Penalty",
+              "Immigration Act fine of ₩3 million or more, or departure order or deportation",
+              "-30"
+            ],
+            [
+              "Penalty",
+              "Immigration Act fine of ₩1 million to under ₩3 million",
+              "-20"
+            ],
+            [
+              "Penalty",
+              "Immigration Act fine of ₩500,000 to under ₩1 million",
+              "-10"
+            ],
+            [
+              "Penalty",
+              "Criminal fine of ₩3 million or more, or a heavier sentence, confirmed more than 3 years ago",
+              "-40"
+            ],
+            [
+              "Penalty",
+              "Criminal fine of ₩2 million to under ₩3 million",
+              "-30"
+            ],
+            [
+              "Penalty",
+              "Criminal fine under ₩2 million",
+              "-20"
+            ]
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Age** is your age on the application date, from your passport.",
+            "**Education** counts only degrees you can prove with a degree certificate; course completion without a degree does not count. \"Two or more\" means two degrees at that level in any field.",
+            "**Korean** uses TOPIK or your KIIP level as shown on [socinet.go.kr](https://www.socinet.go.kr).",
+            "**Income** is the taxable income on the latest certificate of income amount (소득금액증명) the tax office can issue. Your contract salary does not count here.",
+            "**University bonus:** if you hold Korean bachelor's, master's and doctorate degrees, only the highest bonus applies. A university counts as top if it made QS top 500 or THE top 200 in any of the last 5 years.",
+            "**Immigration fines** count if paid within 3 years before you apply; departure orders and deportations count for 5 years. A criminal sentence of a ₩3 million fine or more confirmed within the last 3 years means refusal, not a penalty. Volunteering under 1 year earns nothing."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "The manual's summary row shows penalties down to -80, while the detailed penalty table says the maximum is -70. The detailed rows add up to -70 at most (-30 for an Immigration Act fine plus -40 for a criminal record), so -70 is the figure the table supports. If you are close to 80 with any penalty, confirm with 1345 before applying."
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "Some records block F-2-7 outright, whatever your score. The manual lists, among others: a prison sentence or suspended sentence within the last 5 years; a criminal fine of ₩3 million or more within the last 3 years; 3 or more Immigration Act violations in the last 3 years with penalties totalling ₩5 million or more; and false documents in the last 3 years."
+        }
+      ]
+    },
+    {
+      "heading": "Worked example",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Take a 31-year-old E-2 teacher with a non-STEM bachelor's from an overseas university outside the QS 500, KIIP level 4 completed, 3 continuous years on E-2, and ₩32 million on last year's income certificate."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Item",
+            "Basis",
+            "Points"
+          ],
+          "rows": [
+            [
+              "Age",
+              "30 to 34",
+              "23"
+            ],
+            [
+              "Education",
+              "Bachelor's, non-STEM",
+              "15"
+            ],
+            [
+              "Korean",
+              "KIIP level 4",
+              "15"
+            ],
+            [
+              "Income",
+              "₩30 million to under ₩40 million",
+              "30"
+            ],
+            [
+              "Bonus",
+              "None",
+              "0"
+            ],
+            [
+              "Total",
+              "",
+              "83"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "83 clears the bar of 80. Finishing KIIP level 5 would add 5 points in the Korean row and 10 in bonus points, for 98. A ₩1 million immigration fine paid last year would cost 20 points and pull the first total down to 63."
+        },
+        {
+          "type": "p",
+          "text": "Second example: a 28-year-old with a Korean STEM master's, TOPIK 3 and ₩42 million income scores 25 + 20 + 10 + 40 = 95, plus 7 for the Korean master's, for 102."
+        }
+      ]
+    },
+    {
+      "heading": "How long you get, and staying on F-2-7",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "At extension time, immigration uses either your total or your income points, whichever helps you more:"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Total points",
+            "or income points",
+            "Period granted"
+          ],
+          "rows": [
+            [
+              "130 or more",
+              "50 or more",
+              "5 years"
+            ],
+            [
+              "120 to 129",
+              "45 or more",
+              "3 years"
+            ],
+            [
+              "110 to 119",
+              "40 or more",
+              "2 years"
+            ],
+            [
+              "80 to 109",
+              "30 or less",
+              "1 year"
+            ]
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            "If you fall below 80 but are working and paid at least minimum wage, you get a 1-year grace extension.",
+            "If you are unemployed or earn at or below minimum wage at extension, you sign a written pledge and get two 6-month extensions. If income is still short the third time, the extension is refused and you can switch to D-10 job seeking for up to 1 year.",
+            "Pregnancy, childbirth or parental leave gives a 1-year grace period.",
+            "Your spouse and children get F-2-71, which allows work, when your previous-year income is at or above per-capita GNI. Below that, they get a visiting status instead."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "After **3 years on F-2-7** you can apply for points-based permanent residency (F-5-16), which needs income of at least twice per-capita GNI. See our [visa ladder guide](/guide/visa/path-to-permanent-residency)."
+        }
+      ]
+    },
+    {
+      "heading": "Documents and steps",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Score yourself with the table above and keep the evidence for every row you claim.",
+            "Get your 소득금액증명 from the tax office or Hometax.",
+            "Book a visit at your local immigration office on [HiKorea](https://www.hikorea.go.kr) and apply for a change of status (체류자격 변경허가) before your current stay expires.",
+            "Bring: application form, passport, ARC, photo, ₩100,000 fee, proof of address, employment contract, the self-scored points sheet, proof for each item (degree certificates, TOPIK or KIIP record, income certificate), and any extras that apply (employment certificate, business registration, family documents, TB check, university recommendation).",
+            "Bring an overseas criminal record certificate unless you are exempt (for example, you have not spent 6 continuous months abroad since you last submitted one).",
+            "Overseas documents need an apostille or consular confirmation plus a Korean or English translation, and are valid for 3 months from issue."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "Common mistakes: counting your contract salary instead of the tax office figure; counting E-7-2, E-7-3 or E-7-4 years toward the 3-year professional rule; forgetting that any work in a restricted field (취업 제한 분야) in the last 3 years blocks the change; and letting the ARC expire before you apply."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the minimum score for F-2-7?",
+      "a": "80 points out of a possible 170. The same 80 applies when you extend."
+    },
+    {
+      "q": "Can TOPIK replace KIIP for F-2-7 points?",
+      "a": "Yes for the Korean row: TOPIK and KIIP levels score the same. Only KIIP level 5 earns the extra 10 bonus points."
+    },
+    {
+      "q": "Does my E-2 time count toward the 3 years?",
+      "a": "The manual counts E-1 to E-7-1 status, and E-2 falls in that range. The 3 years must be continuous. Confirm with 1345 for your case."
+    },
+    {
+      "q": "Which year's income counts?",
+      "a": "The most recent year shown on the tax office's certificate of income amount (소득금액증명). Unemployed applicants and those below minimum wage score 0."
+    },
+    {
+      "q": "How do I get from F-2-7 to permanent residency?",
+      "a": "After 3 years on F-2-7 you can apply for F-5-16, with income of at least twice per-capita GNI or assets of 1.5 times average household net assets."
+    }
+  ],
+  "sources": [
+    {
+      "label": "HiKorea: 체류민원 자격별 안내 매뉴얼 (Stay manual by status, 2026.11.02 edition, .hwp attachment)",
+      "url": "https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_SEQ=1&BBS_GB_CD=BS10&NTCCTT_SEQ=1062&page=1",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Socinet (KIIP official site)",
+      "url": "https://www.socinet.go.kr",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "HiKorea (appointments and e-applications)",
+      "url": "https://www.hikorea.go.kr",
+      "accessed": "2026-11-04"
+    }
+  ],
+  "related": [
+    "visa/path-to-permanent-residency",
+    "visa/e2-to-e7-visa",
+    "visa/kiip",
+    "visa"
+  ]
+}

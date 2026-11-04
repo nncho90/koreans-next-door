@@ -1,15 +1,17 @@
 "use client";
 
-import confetti from "canvas-confetti";
 import { useLocale } from "@/lib/i18n";
 
+// Loaded on first click so the confetti library stays out of the page's initial JS.
 const handleConfetti = () =>
-  confetti({
-    particleCount: 70,
-    spread: 80,
-    origin: { y: 0.75 },
-    colors: ["#ffd966", "#1a1a1a", "#ffffff"],
-  });
+  import("canvas-confetti").then(({ default: confetti }) =>
+    confetti({
+      particleCount: 70,
+      spread: 80,
+      origin: { y: 0.75 },
+      colors: ["#ffd966", "#1a1a1a", "#ffffff"],
+    }),
+  );
 
 export default function Contact() {
   const { t } = useLocale();

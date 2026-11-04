@@ -86,8 +86,10 @@ export default function VisaComparisonTable() {
                 </th>
               </tr>
             </thead>
-            <tbody>
-              {filtered.map((visa, idx) => (
+            {/* Rows for the other tabs sit in a hidden tbody so every visa is in the server HTML. */}
+            {[filtered, VISA_TYPES.filter((v) => v.category !== activeTab)].map((rows, group) => (
+            <tbody key={group} hidden={group === 1}>
+              {rows.map((visa, idx) => (
                 <motion.tr
                   key={visa.code}
                   initial={{ opacity: 0 }}
@@ -153,6 +155,7 @@ export default function VisaComparisonTable() {
                 </motion.tr>
               ))}
             </tbody>
+            ))}
           </table>
         </div>
 

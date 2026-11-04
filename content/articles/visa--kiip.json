@@ -1,0 +1,344 @@
+{
+  "pillar": "visa",
+  "slug": "kiip",
+  "metaTitle": "KIIP Korea 2026: Levels, Fees, Socinet Sign-Up, Visa Value",
+  "description": "KIIP (사회통합프로그램) explained: levels 0 to 5, ₩100,000 per level since 2025, ₩38,000 tests, socinet sign-up, and what each level does for your visa.",
+  "h1": "How does KIIP work, and what does each level do for your visa?",
+  "answer": "KIIP (사회통합프로그램) is the Ministry of Justice's low-cost course in Korean language and society. You take a placement test (사전평가, ₩38,000), get placed in levels 0 to 5, and pay ₩100,000 per level for levels 1 to 4 since January 2025. Level 3 meets F-2-R; level 5 is the usual route to F-5 and naturalization.",
+  "lastVerified": "2026-11-04",
+  "koreanTerms": [
+    {
+      "en": "Korea Immigration and Integration Program (KIIP)",
+      "ko": "사회통합프로그램"
+    },
+    {
+      "en": "Social Integration Information Network",
+      "ko": "사회통합정보망 (socinet)"
+    },
+    {
+      "en": "Pre-assessment / placement test",
+      "ko": "사전평가"
+    },
+    {
+      "en": "Mid-term evaluation",
+      "ko": "중간평가"
+    },
+    {
+      "en": "Final evaluation",
+      "ko": "종합평가"
+    },
+    {
+      "en": "Operating institution",
+      "ko": "운영기관"
+    },
+    {
+      "en": "Education fee",
+      "ko": "교육비 / 교육 수수료"
+    },
+    {
+      "en": "Basic competency requirement",
+      "ko": "기본소양 요건"
+    },
+    {
+      "en": "Understanding Korean society (level 5)",
+      "ko": "한국사회이해"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The levels and hours",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "KIIP has two parts: Korean language and culture (levels 0 to 4) and Understanding Korean Society (level 5). Where you start depends on your pre-assessment score. You do not have to take every level."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Level",
+            "Content",
+            "Hours",
+            "Pre-assessment score to start here"
+          ],
+          "rows": [
+            [
+              "0",
+              "Korean basics (한글)",
+              "15",
+              "0 to 2, or oral score under 3 (or skip the test and start here)"
+            ],
+            [
+              "1",
+              "Beginner 1",
+              "100",
+              "3 to 20"
+            ],
+            [
+              "2",
+              "Beginner 2",
+              "100",
+              "21 to 40"
+            ],
+            [
+              "3",
+              "Intermediate 1",
+              "100",
+              "41 to 60"
+            ],
+            [
+              "4",
+              "Intermediate 2",
+              "100",
+              "61 to 80"
+            ],
+            [
+              "5 basic",
+              "Understanding Korean society (for F-5)",
+              "70",
+              "81 to 100"
+            ],
+            [
+              "5 advanced",
+              "Extra course for naturalization",
+              "30",
+              "After 5 basic"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The pre-assessment has a written part (50 questions, 60 minutes, 75 points) and an oral part (5 questions, 10 minutes, 25 points), and results stay valid for 2 years. If you score 85 or more, you can sit the F-5 final evaluation (종합평가) without attending level 5 classes. Passing that covers the F-5 basic competency requirement, though it does not count as course completion."
+        }
+      ]
+    },
+    {
+      "heading": "What it costs in 2026",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "KIIP was free until the end of 2024. From January 1, 2025 the Ministry of Justice began charging part of the cost, and as far as we can find, the 2025 rates still apply in 2026. Two kinds of money are involved, and mixing them up is the main source of confusion online."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Item",
+            "Cost",
+            "Paid to"
+          ],
+          "rows": [
+            [
+              "Level 0",
+              "Free",
+              "None"
+            ],
+            [
+              "Levels 1, 2, 3, 4 (education fee)",
+              "₩100,000 each",
+              "Socinet, after the level ends"
+            ],
+            [
+              "Level 5 basic",
+              "₩70,000",
+              "Socinet"
+            ],
+            [
+              "Level 5 advanced",
+              "₩30,000",
+              "Socinet"
+            ],
+            [
+              "Each test sitting (pre-assessment, level tests, mid-term, final)",
+              "₩38,000 (PBT or CBT)",
+              "KIIP test site (kiiptest.org)"
+            ]
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            "50% off a level's education fee for diligent participants. The fee notice gives examples such as 100% attendance for that level or a teacher's recommendation for a good learning attitude.",
+            "Free for groups listed in the fee notice, such as national merit and independence merit holders and their families, basic livelihood recipients and their families, people with severe disabilities, and some F-1, F-2 and G-1 categories. Check the exact list on socinet.",
+            "You pay on socinet between the end of the level and the evaluation sign-up. If the fee is still unpaid when evaluation sign-up closes, you cannot sit that evaluation."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "text": "Some 2024 news reports said every level would cost ₩100,000. The fee notice attached to the Ministry's October 2, 2024 press release sets level 5 at ₩70,000 (basic) and ₩30,000 (advanced), the same ₩1,000 per class hour. The fee shown on socinet when you pay is the one that applies."
+        }
+      ]
+    },
+    {
+      "heading": "How to sign up, step by step",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Make sure you can join. You need an Alien Registration Card or Residence Report Card and legal status, or you are a naturalized citizen within 3 years of naturalization.",
+            "Create an account on [socinet.go.kr](https://www.socinet.go.kr) (사회통합정보망) and apply to take part in the program.",
+            "Book the pre-assessment on [kiiptest.org](https://www.kiiptest.org/). Sign-up is online only and first come, first served. For example, the 8th 2026 paper test is on November 21, with sign-up from November 3 to 7 for 3,765 seats; computer-based sessions run in Seoul, Gwangmyeong and Daejeon with their own sign-up windows.",
+            "Check your result (paper: 13 days later; computer: 2 business days later) and your placed level.",
+            "Back on socinet, pick an operating institution (운영기관) near you and apply for a class in your level.",
+            "Attend, pay the level fee on socinet, then pass the evaluation for your level (level test for 1 to 3, mid-term for 4, final evaluation 종합평가 for 5) to move up."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "Want to start at level 0? You can skip the pre-assessment. Want to skip ahead? Study before the test: a placement at level 4 already satisfies F-2-R, and 85+ lets you go straight to the F-5 final evaluation (종합평가)."
+        }
+      ]
+    },
+    {
+      "heading": "What each level is worth for visas",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Visa or goal",
+            "KIIP",
+            "TOPIK"
+          ],
+          "rows": [
+            [
+              "F-2-R regional visa",
+              "Level 3 completed, or level 4+ placement (since Aug 3, 2026)",
+              "TOPIK 3+ accepted"
+            ],
+            [
+              "F-5 permanent residence (most routes)",
+              "Level 5 basic completed, or 85+ placement and pass the F-5 final evaluation (종합평가)",
+              "Secondary sources say TOPIK is no longer accepted in place of KIIP; confirm with 1345"
+            ],
+            [
+              "Naturalization",
+              "Full level 5 plus passing the naturalization evaluation exempts you from the interview",
+              "Not a substitute"
+            ],
+            [
+              "Other visas (F-2-7 points, E-7-4, some F-2 changes)",
+              "The Ministry says KIIP levels can earn extra points or meet requirements when you apply for a status",
+              "Many points tables also score TOPIK; check the HiKorea manual for your visa"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "Points tables for F-2-7 and E-7-4 change often and differ between guides. Rules here change often; confirm with 1345 or the HiKorea manual for your visa before you plan around a score."
+        }
+      ]
+    },
+    {
+      "heading": "KIIP or TOPIK: which should you take?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "TOPIK is a test you can sit a few times a year and is accepted widely, including by universities and employers. KIIP is a course with exams at the end of each level. If permanent residence or citizenship is your goal, KIIP is usually the one you cannot avoid. If you only need a short-term proof of Korean for F-2-R or a points score, TOPIK can be faster."
+        },
+        {
+          "type": "p",
+          "text": "Many people do both: TOPIK for jobs and points, KIIP for F-5."
+        }
+      ]
+    },
+    {
+      "heading": "Getting a class seat",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Book the pre-assessment as soon as a round opens. Paper rounds are capped and fill fast.",
+            "When classes open on socinet, look at several operating institutions, not just the closest. There were 380 institutions nationwide as of June 2026.",
+            "Evening and weekend classes go first. If your schedule allows weekday daytime, you have more options.",
+            "Keep your attendance near 100%. It keeps you eligible for the 50% fee reduction and keeps your place.",
+            "Between classes, practice speaking. KND's Wednesday study sessions in Seoul are open to anyone who wants company while studying."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Changes coming",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In July 2026 the Ministry of Justice discussed reforming KIIP with operating institutions: courses tailored to workers, students, professionals, overseas Koreans, spouses and young people with migrant backgrounds, education before arrival, and making the program mandatory for long-term residents. No dates or fee changes were announced. We will update this page when rules are published."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is KIIP still free?",
+      "a": "Level 0 is. Since January 1, 2025 levels 1 to 4 cost ₩100,000 each, with 50% off for diligent attendance and full exemption for some groups. Tests cost ₩38,000 per sitting."
+    },
+    {
+      "q": "Can I use TOPIK instead of KIIP for F-5?",
+      "a": "For most F-5 routes, no: you need KIIP level 5 basic or a pass on the F-5 final evaluation (종합평가) after scoring 85+ on the pre-assessment. Confirm your route with 1345."
+    },
+    {
+      "q": "How long does KIIP take from zero?",
+      "a": "Levels 0 to 5 add up to 515 hours of classes (15 + 4 x 100 + 70 + 30). How many months that takes depends on how many hours a week your class meets."
+    },
+    {
+      "q": "How long is my pre-assessment score valid?",
+      "a": "2 years from the date results are announced."
+    },
+    {
+      "q": "Which level do I need for F-2-R?",
+      "a": "KIIP level 3 completed, or a pre-assessment placement at level 4 or higher, since August 3, 2026. TOPIK 3 also works."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Socinet (사회통합정보망): KIIP registration",
+      "url": "https://www.socinet.go.kr",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "KIIP Test Center: pre-assessment guide",
+      "url": "https://www.kiiptest.org/guide/pre-evaluation",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "KIIP Test Center: final evaluation (종합평가) guide",
+      "url": "https://www.kiiptest.org/guide/compre-evaluation",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "KIIP Test Center: registration, fees and refunds",
+      "url": "https://www.kiiptest.org/guide/register",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Ministry of Justice notice on KIIP fees from 2025 (reposted by SMIT)",
+      "url": "https://iac.smit.ac.kr/board/board-notice/?mod=document&uid=161",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Ministry of Justice Notice 2026-248 (F-2-R Korean requirement)",
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167486017",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Ministry of Justice, July 10, 2026: KIIP reform workshop",
+      "url": "https://moj.go.kr/bbs/immigration/214/608406/artclView.do",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Yeungnam University: KIIP structure and benefits",
+      "url": "https://www.yu.ac.kr/klci/guide/program01.do",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Ministry of Justice press release, Oct 2, 2024, with fee notice (KIIP partial fees)",
+      "url": "https://www.moj.go.kr/bbs/moj/182/588041/artclView.do",
+      "accessed": "2026-11-04"
+    }
+  ],
+  "related": [
+    "visa/f-2-r-regional-visa",
+    "visa/path-to-permanent-residency",
+    "visa"
+  ]
+}

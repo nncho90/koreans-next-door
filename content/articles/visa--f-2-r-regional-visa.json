@@ -1,0 +1,257 @@
+{
+  "pillar": "visa",
+  "slug": "f-2-r-regional-visa",
+  "metaTitle": "F-2-R Regional Visa Korea: TOPIK 3 Rule and How to Apply",
+  "description": "F-2-R regional visa rules as of Nov 2026: TOPIK 3 or KIIP 3 since Aug 3, local recommendation, living wage income, 5-year area commitment.",
+  "h1": "How do you get Korea's F-2-R regional visa?",
+  "answer": "The F-2-R (지역특화형 우수인재) is a residence visa for foreigners who commit to living or working in a depopulating area for at least 5 years. Since August 3, 2026 you need TOPIK 3 or KIIP level 3 (down from 4), a Korean associate degree or income at the province's living wage, and a recommendation letter from the province.",
+  "lastVerified": "2026-11-04",
+  "koreanTerms": [
+    {
+      "en": "Regional specialized visa",
+      "ko": "지역특화형 비자"
+    },
+    {
+      "en": "Regional outstanding talent (F-2-R)",
+      "ko": "지역특화형 우수인재"
+    },
+    {
+      "en": "Population-decline area",
+      "ko": "인구감소지역"
+    },
+    {
+      "en": "Population-decline watch area",
+      "ko": "인구감소관심지역"
+    },
+    {
+      "en": "Recommendation letter",
+      "ko": "추천서"
+    },
+    {
+      "en": "Living wage",
+      "ko": "생활임금"
+    },
+    {
+      "en": "Change of status of stay",
+      "ko": "체류자격 변경허가"
+    },
+    {
+      "en": "Associate degree or higher",
+      "ko": "전문학사 이상"
+    },
+    {
+      "en": "Pre-assessment (KIIP placement test)",
+      "ko": "사전평가"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What the F-2-R is",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "F-2-R is one of three visas under Korea's regional specialized visa program (지역특화형 비자). The Ministry of Justice gives residence status to foreigners recommended by local governments in areas that are losing population, on the condition that they stay there. The other two are F-4-R for overseas Koreans and E-7-4R for skilled workers moving up from E-9, E-10 or H-2."
+        },
+        {
+          "type": "p",
+          "text": "The program started as a pilot in October 2022, became a regular program in 2024, and for 2025 to 2026 runs in 107 local governments. As of the Ministry's May 2026 release, 13,572 places had been allocated across the three visa types and 11,534 people were staying under them (March 2026 count)."
+        },
+        {
+          "type": "p",
+          "text": "The current rules sit in Ministry of Justice Notice No. 2026-248 (법무부고시 제2026-248호), dated and in force from August 3, 2026. That notice is the main source for this page."
+        }
+      ]
+    },
+    {
+      "heading": "Eligibility in 2026",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Article 4 of the notice lists five requirements. You need all of them."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Requirement",
+            "What the notice says"
+          ],
+          "rows": [
+            [
+              "Recommendation",
+              "A recommendation letter (추천서) from the head of a participating province or metropolitan city (광역지방자치단체)"
+            ],
+            [
+              "Education OR income",
+              "A Korean associate degree or higher, earned after studying at least 2 years in Korea on a D-2 school track, OR annual income at or above the living wage (생활임금) of the province recommending you"
+            ],
+            [
+              "Area commitment",
+              "Intent to live in, or work or run a business in, the recommended area for at least 5 years from the day you get F-2-R"
+            ],
+            [
+              "Korean",
+              "KIIP level 3 completed, OR placement at level 4+ on the KIIP pre-assessment (사전평가), OR TOPIK level 3+"
+            ],
+            [
+              "Other",
+              "Any other requirements the Minister of Justice sets"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "text": "The August 3, 2026 notice set the Korean bar at TOPIK 3 or KIIP level 3. Guides written before then list TOPIK 4 or KIIP level 4, and many are still online. If a page says TOPIK 4, check its date."
+        },
+        {
+          "type": "p",
+          "text": "The notice also lets the Minister set different requirements by region where depopulation is severe (Article 4(2)). Provinces and cities also publish their own recommendation notices, which can add conditions such as which jobs or sectors qualify. Read the notice for the area you want before you apply."
+        }
+      ]
+    },
+    {
+      "heading": "Which areas count",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Target areas are the population-decline areas (인구감소지역) and population-decline watch areas (인구감소관심지역) inside provinces that join the program. The Ministry's May 2026 release lists 89 population-decline areas, for example Gongju, Nonsan and Taean in South Chungcheong, Ganghwa and Ongjin in Incheon, Gapyeong and Yeoncheon in Gyeonggi, and 12 counties and cities in Gangwon."
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "On October 7, 2026 the Ministry of the Interior and Safety re-designated the list: 92 population-decline areas (adding Busan Geumjeong-gu, Dongducheon and Tongyeong) with 18 watch areas. How quickly the F-2-R target list follows that change has not been announced. Ask the province and 1345 before you sign a lease or a job contract in a newly added or removed area."
+        }
+      ]
+    },
+    {
+      "heading": "How to apply, step by step",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Check that you qualify on Korean: TOPIK 3+ (valid score report), KIIP level 3 completion, or a KIIP pre-assessment placement at level 4+. If you have none, see our [KIIP guide](/guide/visa/kiip).",
+            "Pick an area and find its recommendation window. The city or county (시·군·구) collects candidates and passes a list up to the province, which issues letters within its allocated quota (Articles 5 and 6). Search the province or city website for 지역특화형 비자 추천 공고, or call the city hall's foreign resident or population policy team.",
+            "Line up a job offer or business plan in that area. For income, you will need to show annual pay at or above that province's living wage.",
+            "Apply to the city or county and get the province's recommendation letter. A letter is not a visa; immigration still reviews your file.",
+            "Book a HiKorea appointment at the immigration office covering the area and apply for a change of status (체류자격 변경허가) to F-2-R, bringing the letter, your Korean proof, degree or income proof, and the usual passport, ARC and photo.",
+            "After approval, move to and register your address in the area. Your F-2-R depends on staying there."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "Quotas are set per province and per city (Article 5 of the notice), so a recommendation window can close once its places are used. If you are aiming for 2027, start asking local offices early in the year."
+        }
+      ]
+    },
+    {
+      "heading": "Income: what living wage means",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The income option ties you to the living wage (생활임금) of the province that recommends you. Provinces set their own living wage, usually each year, and it sits above the national minimum wage (₩10,320 an hour in 2026). The figure differs from province to province, so get the recommending province's published living wage for the year you apply and check how the province converts it to annual income."
+        },
+        {
+          "type": "p",
+          "text": "Older guides mention a threshold of 70% of GNI per capita. That is not in the current notice."
+        }
+      ]
+    },
+    {
+      "heading": "Obligations once you hold F-2-R",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Live in, or work or run a business in, the recommended area for at least 5 years from the date you receive the status. This is the condition the visa is issued on. The stay manual says the first 2 years must be in the recommended area; after that you may move to another program area in the same province. A few provinces allow living and working in different places within the province from the start; check with yours.",
+            "Expect immigration to check your address and workplace at extensions. Moving to Seoul or another non-target city can cost you the status.",
+            "For the first year after you get F-2-R you generally cannot change employers. The HiKorea stay manual allows exceptions, such as the business closing or unpaid wages, through a change of permit conditions with a new province recommendation, and the 1-year limit then starts again at the new job. Ask 1345 before you switch.",
+            "Since May 18, 2026, certified small businesses (소상공인) in manufacturing, wholesale and retail or restaurants, plus farming corporations, in the 89 population-decline areas can hire one F-2-R worker even with no Korean staff. They must have run for 3+ years and had ₩100 million+ in sales the previous year (or as a 2-year average). This trial runs to December 31, 2027. Before it, an employer needed at least one Korean employee to hire F-2-R workers."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Family and what comes next",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Under the HiKorea stay manual, a spouse and minor children can join you on F-3-1R and must live at your address in housing other than a dormitory. Your spouse must complete KIIP level 2 within 2 years, or extensions are capped at 6 months, and school-age children must be enrolled in a Korean school. Families of 5 or more need extra income. The manual does not say whether a spouse can work, so ask 1345."
+        },
+        {
+          "type": "p",
+          "text": "F-2-R does not turn into permanent residence (F-5) automatically. An F-5 application has its own requirements, including Korean and social integration requirements. See our [path to permanent residency](/guide/visa/path-to-permanent-residency) guide."
+        }
+      ]
+    },
+    {
+      "heading": "Common mistakes",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "Three that come up often: treating a recommendation letter as approval (immigration can still refuse); following an old checklist that asks for TOPIK 4; and moving out of the area for a better job in the first years without checking whether that ends your F-2-R. Rules here change often, so confirm with 1345 before acting."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is TOPIK 3 enough for F-2-R now?",
+      "a": "Yes for the national Korean requirement, since August 3, 2026 (Notice 2026-248). KIIP level 3 completion or a level 4+ pre-assessment placement also counts. A province can add its own conditions, and Korean alone does not qualify you."
+    },
+    {
+      "q": "Can I get F-2-R while living in Seoul?",
+      "a": "No. You must commit to living or working in a recommended population-decline or watch area for 5 years, and Seoul districts are not on the list."
+    },
+    {
+      "q": "Do I need a Korean degree?",
+      "a": "No. A Korean associate degree or higher is one option; the other is annual income at or above the recommending province's living wage."
+    },
+    {
+      "q": "Where do I find a province's recommendation window?",
+      "a": "On the province or city website (search 지역특화형 비자 추천 공고) or by calling the city hall team that handles foreign residents. Windows and quotas differ by area and some close when full."
+    },
+    {
+      "q": "Who can I call to check my case?",
+      "a": "The Immigration Contact Center at 1345 (from abroad +82-1345), which has English and other languages."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ministry of Justice Notice No. 2026-248 on F-2-R criteria (law.go.kr)",
+      "url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=167486017",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Ministry of Justice press release, May 11, 2026: small business hiring exception and program overview",
+      "url": "https://www.immigration.go.kr/bbs/immigration/214/606451/artclView.do",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Ministry of Justice press release PDF, May 11, 2026 (with list of 89 areas)",
+      "url": "https://www.immigration.go.kr/bbs/immigration/214/494543/download.do",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Korea.kr: population-decline area re-designation, Oct 2026",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148973218",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "HiKorea: appointments and e-applications",
+      "url": "https://www.hikorea.go.kr",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "HiKorea: 체류민원 자격별 안내 매뉴얼 (Stay manual by status, 2026.11.02 edition), F-2-R chapter",
+      "url": "https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_SEQ=1&BBS_GB_CD=BS10&NTCCTT_SEQ=1062&page=1",
+      "accessed": "2026-11-04"
+    }
+  ],
+  "related": [
+    "visa/kiip",
+    "visa/path-to-permanent-residency",
+    "visa"
+  ]
+}

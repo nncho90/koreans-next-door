@@ -3,12 +3,15 @@
 import { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import Image from "next/image";
+import dynamic from "next/dynamic";
 import { ArrowLeft, ArrowRight, X, Play, InstagramLogo, PushPin } from "@phosphor-icons/react";
 import { useLocale } from "@/lib/i18n";
 import type { PublicReview } from "@/lib/reviews";
 import { proofMedia, photosOnly } from "./proofMedia";
 import ReviewNote from "./ReviewNote";
-import AddReviewModal from "./AddReviewModal";
+
+// The review form only loads once someone opens it.
+const AddReviewModal = dynamic(() => import("./AddReviewModal"), { ssr: false });
 
 /**
  * The photos and reels as a cork pinboard: masonry columns, nothing uniform,

@@ -1,6 +1,6 @@
 "use client";
 import { useState, useRef, useCallback } from "react";
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import {
   useMotionValue,
   useReducedMotion,

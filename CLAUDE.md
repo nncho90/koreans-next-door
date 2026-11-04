@@ -37,6 +37,11 @@ Website "Things we've done" section shows these as 3 category cards (holidays & 
 - Nelson (조남수) — involved in organizing; nelson@teuida.net
 - Core members from Sigwang Church (이름/details TBD)
 
+## Routing & languages (website)
+- Every page lives under `app/[locale]/`. `proxy.ts` rewrites unprefixed URLs to `/en/...`, so English stays at `/guide/visa` and other locales are `/ko/guide/visa`, `/ja/...`, `/zh-CN/...`, `/zh-TW/...`, `/pt/...`, `/es/...`. `/en/...` 308s to the unprefixed URL. Never redirect by Accept-Language or IP.
+- `lib/i18n/routing.ts` `ROUTE_LOCALES` decides which locales a page is indexed in (hreflang, canonical, sitemap). Unlisted paths are English only. Partly translated pages are served with noindex via `PARTIAL_LOCALES`.
+- Pages start with `resolvePageLocale(params, PATH)` and use `pageMetadata` / `breadcrumbJsonLd` from `lib/i18n/seo.ts`. Internal links use `@/components/LocaleLink`, not `next/link`.
+
 ## Context
 - KND is separate from Teuida's commercial products (KOEN, ENKO)
 - It's a personal/community initiative, not a business

@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import { useLocale } from "@/lib/i18n";
 
 export default function Navbar() {

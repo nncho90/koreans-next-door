@@ -2,10 +2,11 @@
 
 import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import Link from "next/link";
+import Link from "@/components/LocaleLink";
 import { usePathname } from "next/navigation";
 import { List, X, CaretDownIcon as CaretDown } from "@phosphor-icons/react";
 import { useLocale } from "@/lib/i18n";
+import { localizeHref, splitLocale } from "@/lib/i18n/routing";
 import { guideGroups, guideCategories, getGuideLabel, getGuideCategoryLabel } from "@/lib/guideData";
 import LanguagePicker from "@/components/LanguagePicker";
 import Icon, { type IconName } from "@/components/Icon";
@@ -66,7 +67,8 @@ export default function SharedNavbar() {
   const [guidesOpen, setGuidesOpen] = useState(false);
   const { display, scramble, reset } = useScramble();
   const { t, locale } = useLocale();
-  const pathname = usePathname();
+  // Unprefixed path ("/ko/guide/visa" -> "/guide/visa") so the checks below work in every locale.
+  const pathname = splitLocale(usePathname()).path;
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
@@ -129,8 +131,8 @@ export default function SharedNavbar() {
           {/* Desktop cluster */}
           <div className="hidden md:flex items-center gap-6">
             {[
-              { label: t.navbar.ourStory, href: "/#mission" },
-              { label: t.navbar.events, href: "/#events" },
+              { label: t.navbar.ourStory, href: localizeHref("/#mission", locale) },
+              { label: t.navbar.events, href: localizeHref("/#events", locale) },
             ].map((link) => (
               <a
                 key={link.href}
@@ -283,7 +285,7 @@ export default function SharedNavbar() {
 
             {/* Join us CTA */}
             <motion.a
-              href="/#contact"
+              href={localizeHref("/#contact", locale)}
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.97 }}
               transition={{ type: "spring", stiffness: 400, damping: 25 }}
@@ -383,8 +385,8 @@ export default function SharedNavbar() {
           >
             <div className="px-6 py-6 space-y-1">
               {[
-                { label: t.navbar.ourStory, href: "/#mission" },
-                { label: t.navbar.events, href: "/#events" },
+                { label: t.navbar.ourStory, href: localizeHref("/#mission", locale) },
+                { label: t.navbar.events, href: localizeHref("/#events", locale) },
               ].map((link) => (
                 <a
                   key={link.href}

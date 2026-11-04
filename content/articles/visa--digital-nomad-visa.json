@@ -1,0 +1,275 @@
+{
+  "pillar": "visa",
+  "slug": "digital-nomad-visa",
+  "metaTitle": "Korea Digital Nomad Visa (F-1-D): 2026 Rules and Income",
+  "description": "Korea's F-1-D workation visa became permanent on June 30, 2026. Income tiers from ₩52.41M, 3-year max stay, insurance and documents.",
+  "h1": "How does Korea's digital nomad visa (F-1-D) work now?",
+  "answer": "Since June 30, 2026 the F-1-D workation visa is a permanent program. You apply at a Korean embassy, need a year with a foreign employer and income of 1x to 2x Korea's GNI per capita (₩52.41M to ₩104.83M on 2025 figures, depending on age and region), plus ₩100M medical cover. Stays run 1 year, extendable to 3.",
+  "lastVerified": "2026-11-04",
+  "koreanTerms": [
+    {
+      "en": "Digital nomad (workation) visa",
+      "ko": "디지털노마드(워케이션) 비자"
+    },
+    {
+      "en": "Gross national income per capita",
+      "ko": "1인당 국민총소득(GNI)"
+    },
+    {
+      "en": "Seoul metropolitan area",
+      "ko": "수도권"
+    },
+    {
+      "en": "Outside the metropolitan area",
+      "ko": "비수도권"
+    },
+    {
+      "en": "Population-decline (watch) area",
+      "ko": "인구감소(관심)지역"
+    },
+    {
+      "en": "Certificate of employment",
+      "ko": "재직증명서"
+    },
+    {
+      "en": "Criminal record certificate",
+      "ko": "범죄경력증명서"
+    },
+    {
+      "en": "Alien Registration Card",
+      "ko": "외국인등록증"
+    },
+    {
+      "en": "Tax resident",
+      "ko": "거주자"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What changed in 2026",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Korea ran the F-1-D as a pilot from January 2024. The Ministry of Justice made it a regular program effective June 30, 2026, with two changes: income tiers by age and region instead of one flat 2x GNI bar, and a maximum stay of 3 years instead of 2. During the pilot 743 visas were issued, and 398 holders were registered as of May 2026, about 85% of them in the Seoul area."
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "Many visa sites still describe the pilot: flat ₩100M+ income and a 2-year cap. If a guide does not mention age and region tiers, it is out of date."
+        }
+      ]
+    },
+    {
+      "heading": "Who qualifies",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "You work for a company outside Korea (or, per embassy guidance, own one) and can do the job remotely.",
+            "You have worked in the same field for at least 1 year.",
+            "You are 18 or older. Accompanying children are the exception.",
+            "Your income meets the tier for your age and where you will stay (table below).",
+            "You hold private medical insurance covering at least ₩100 million for treatment and repatriation for your whole stay.",
+            "You can provide a criminal record certificate."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A spouse and minor children can come with you."
+        }
+      ]
+    },
+    {
+      "heading": "Income requirement by age and region",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The bar is a multiple of the previous year's GNI per capita announced by the Bank of Korea, as of your application date. The Ministry's figures below use the 2025 GNI of about ₩52.41 million. The won amounts will move when a new GNI figure is published."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Applicant",
+            "Seoul area (수도권, excl. decline areas)",
+            "Outside Seoul area or population-decline (watch) area"
+          ],
+          "rows": [
+            [
+              "Age 18 to 34",
+              "1.5x GNI (₩78.62M)",
+              "1x GNI (₩52.41M)"
+            ],
+            [
+              "Age 35+",
+              "2x GNI (₩104.83M)",
+              "1.5x GNI (₩78.62M)"
+            ],
+            [
+              "Bringing spouse or minor children (any age)",
+              "2x GNI",
+              "1.5x GNI"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The Seoul area means Seoul, Gyeonggi and Incheon. To use a lower regional tier you must prove you will stay outside it, with a lease of at least 1 month or a booking at a workation facility or other accommodation."
+        }
+      ]
+    },
+    {
+      "heading": "How to apply",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Work out your tier and check your income documents show it consistently. Payslips, the employment certificate and bank records should tell the same story.",
+            "Buy medical insurance that names at least ₩100 million of cover for hospital treatment and repatriation. Standard travel policies often leave out repatriation wording.",
+            "Get a criminal record certificate from your country of nationality. Some embassies also want one from any country you lived in for over a year recently.",
+            "Book with the Korean embassy or consulate that covers where you live. The F-1-D is issued by Korean missions abroad.",
+            "Submit the documents (list below) and pay the visa fee. Fees vary by embassy and nationality.",
+            "After you arrive, register as a foreign resident at the immigration office (book on HiKorea) to receive your ARC (외국인등록증). That starts your 1-year stay.",
+            "Before each year ends, apply to extend by another year, up to 3 years in total."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "text": "Already in Korea as a tourist? The Ministry's overview says people on B-1, B-2 or C-3 short-stay status who meet the requirements can change to F-1-D inside Korea. Confirm with your immigration office first, because this is discretionary."
+        }
+      ]
+    },
+    {
+      "heading": "Documents",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Document",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Visa application form (Form 17, 별지 제17호 서식)",
+              "Plus passport, one standard photo, fee"
+            ],
+            [
+              "Certificate of employment (재직증명서)",
+              "Position, start date, pay; embassies may ask for HR contact details and company registration"
+            ],
+            [
+              "Income proof",
+              "Payslips, bank statements, tax return from your home country"
+            ],
+            [
+              "Criminal record certificate (범죄경력증명서)",
+              "Ask your embassy whether it must be apostilled or legalized"
+            ],
+            [
+              "Medical insurance certificate",
+              "₩100M+ for treatment and repatriation"
+            ],
+            [
+              "Family relationship proof",
+              "Marriage or birth certificate, if family comes"
+            ],
+            [
+              "Regional stay proof",
+              "Only for the lower regional tier: 1-month+ lease or accommodation booking"
+            ],
+            [
+              "Tuberculosis test",
+              "Required for some nationalities on long-term visas"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What you cannot do",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Ministry's overview says only that employment and profit-making activity (취업·영리활동) are restricted on F-1-D. The safe reading is that your income should come from your work for the foreign employer, and that a job with a Korean company, paid work for Korean clients or a Korean business registration all need permission or a different visa first. If you are unsure whether something counts, ask 1345 before you take any Korean income. To work for a Korean company you would need a work visa such as E-7."
+        }
+      ]
+    },
+    {
+      "heading": "Tax: what we can say with confidence",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The F-1-D rules say nothing about tax, and that is where most confusion starts. Under Korea's Income Tax Act (소득세법), you become a Korean tax resident (거주자) if you have a domicile in Korea or stay here for 183 days or more. Residents are generally taxed on worldwide income. There is a carve-out for foreigners: if your total time living in Korea over the past 10 years is 5 years or less, foreign-source income is taxed only to the extent it is paid in Korea or sent into Korea."
+        },
+        {
+          "type": "p",
+          "text": "Be careful with that carve-out: pay for work you physically do in Korea can count as Korean-source income even when a foreign employer pays it into a foreign account. What that means for your salary, and how it interacts with your home country and any tax treaty, depends on your situation. Korea has no special tax status for digital nomads that we could find. Talk to a tax adviser who knows both countries before your stay passes 183 days."
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "Do not rely on blog claims that nomads are tax-free in Korea. We found no official source for that."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much do I need to earn for Korea's digital nomad visa?",
+      "a": "On 2025 GNI figures, between ₩52.41M (age 18 to 34, staying outside the Seoul area) and ₩104.83M (age 35+, staying in the Seoul area). Bringing family puts you at 2x in the Seoul area or 1.5x outside it."
+    },
+    {
+      "q": "How long can I stay?",
+      "a": "You get 1 year from entry when you register, and can extend 1 year at a time to a maximum of 3 years, under the rules in force since June 30, 2026."
+    },
+    {
+      "q": "Can I freelance for Korean clients on F-1-D?",
+      "a": "Assume not. The Ministry says employment and profit-making activity in Korea are restricted on F-1-D, and your income is meant to come from your employer abroad. Ask 1345 before taking on any Korean client."
+    },
+    {
+      "q": "Can I apply from inside Korea?",
+      "a": "Normally you apply at a Korean embassy abroad. The Ministry says B-1, B-2 or C-3 visitors who meet all requirements may change status in Korea; check with immigration or call 1345."
+    },
+    {
+      "q": "Does my family need separate income?",
+      "a": "No, but your own income must meet the family tier: 2x GNI in the Seoul area or 1.5x outside it."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Ministry of Justice press release PDF, July 2026: F-1-D made permanent, with overview table",
+      "url": "https://www.immigration.go.kr/bbs/moj/182/496858/download.do",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Immigration.go.kr press release page, July 2026",
+      "url": "https://www.immigration.go.kr/bbs/immigration/214/608294/artclView.do",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Korea.kr policy news: digital nomad visa formally introduced",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148967813",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Embassy of Korea in the Philippines: F-1-D document list",
+      "url": "https://www.mofa.go.kr/ph-en/brd/m_3277/view.do?seq=738705",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Income Tax Act (소득세법), Articles 1-2 and 3",
+      "url": "https://www.law.go.kr/법령/소득세법",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "HiKorea: residence registration and extensions",
+      "url": "https://www.hikorea.go.kr",
+      "accessed": "2026-11-04"
+    }
+  ],
+  "related": [
+    "visa",
+    "visa/kiip",
+    "money"
+  ]
+}

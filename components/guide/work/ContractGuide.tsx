@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import { useLocale } from "@/lib/i18n";
 import { CONTRACT_SECTIONS } from "@/lib/workData";
 import { loc } from "@/lib/i18n/guideLocale";
@@ -122,35 +122,32 @@ export default function ContractGuide() {
                   </span>
                 </button>
 
-                <AnimatePresence initial={false}>
-                  {isOpen && (
-                    <motion.div
-                      key="content"
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: "auto", opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.25 }}
-                    >
-                      <div className="border-t border-zinc-100 px-6 pb-5 pt-4">
-                        {/* Description */}
-                        <p className="mb-4 text-sm leading-relaxed text-zinc-600">
-                          {loc(section as Record<string, unknown>, "desc", locale)}
-                        </p>
+                {/* Always in the DOM so the text is in the server HTML; collapsed when closed. */}
+                <motion.div
+                  initial={false}
+                  animate={isOpen ? { height: "auto", opacity: 1 } : { height: 0, opacity: 0 }}
+                  transition={{ duration: 0.25 }}
+                  className="overflow-hidden"
+                  inert={!isOpen}
+                >
+                  <div className="border-t border-zinc-100 px-6 pb-5 pt-4">
+                    {/* Description */}
+                    <p className="mb-4 text-sm leading-relaxed text-zinc-600">
+                      {loc(section as Record<string, unknown>, "desc", locale)}
+                    </p>
 
-                        {/* Red flag */}
-                        <div className="flex items-start gap-3 rounded-xl border border-amber-100 bg-amber-50 px-4 py-3">
-                          <span className="mt-0.5 text-base">🚩</span>
-                          <p className="text-sm text-amber-800">
-                            <span className="font-semibold">
-                              {s.watchOut}
-                            </span>
-                            {loc(section as Record<string, unknown>, "redFlag", locale)}
-                          </p>
-                        </div>
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+                    {/* Red flag */}
+                    <div className="flex items-start gap-3 rounded-xl border border-amber-100 bg-amber-50 px-4 py-3">
+                      <span className="mt-0.5 text-base">🚩</span>
+                      <p className="text-sm text-amber-800">
+                        <span className="font-semibold">
+                          {s.watchOut}
+                        </span>
+                        {loc(section as Record<string, unknown>, "redFlag", locale)}
+                      </p>
+                    </div>
+                  </div>
+                </motion.div>
               </motion.div>
             );
           })}

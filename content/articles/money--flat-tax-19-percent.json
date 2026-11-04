@@ -1,0 +1,291 @@
+{
+  "pillar": "money",
+  "slug": "flat-tax-19-percent",
+  "metaTitle": "Korea's 19% flat tax for foreign workers: who qualifies",
+  "description": "Who can use Korea's 19% flat income tax, the Dec 31 2026 start deadline, the 20-year window, the proposed 21% rate for 2027, and when it beats normal tax.",
+  "h1": "Should you choose Korea's 19% flat tax as a foreign employee?",
+  "answer": "Foreign employees who first start working in Korea by December 31, 2026 can choose a flat 19% income tax (20.9% with local tax) instead of progressive rates, for up to 20 years. You lose every deduction and credit, so for a single person it usually only pays off above roughly ₩158 million a year.",
+  "lastVerified": "2026-11-04",
+  "koreanTerms": [
+    {
+      "en": "Flat tax rate for foreign workers",
+      "ko": "외국인근로자 단일세율 특례"
+    },
+    {
+      "en": "Restriction of Special Taxation Act",
+      "ko": "조세특례제한법"
+    },
+    {
+      "en": "Year-end tax settlement",
+      "ko": "연말정산"
+    },
+    {
+      "en": "Application for the flat rate (year-end)",
+      "ko": "외국인근로자단일세율적용신청서"
+    },
+    {
+      "en": "Application for flat-rate monthly withholding",
+      "ko": "단일세율적용 원천징수신청서"
+    },
+    {
+      "en": "Local income tax",
+      "ko": "지방소득세"
+    },
+    {
+      "en": "Total salary (gross)",
+      "ko": "총급여"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The rule in one paragraph",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Article 18-2 of the Restriction of Special Taxation Act (조세특례제한법 제18조의2) lets a foreign employee pay income tax at a single 19% rate on their Korean salary instead of the normal progressive rates of 6% to 45%. The catch is in paragraph 3 of the same article: if you take the flat rate, almost no tax-free allowances, deductions, reductions or credits apply, and 19% is charged on your whole salary. The local income tax (지방소득세) adds 10% of the income tax on top, so the real rate is 20.9%."
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "text": "**Why blogs disagree on 5 vs 20 years:** the window used to be 5 years. A December 31, 2022 amendment extended it to 20 years. The current law text on law.go.kr (version in force from September 18, 2026) says 20 years from your first day of work in Korea. Pages that still say 5 years are out of date."
+        }
+      ]
+    },
+    {
+      "heading": "Who qualifies",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "You are an employee or executive (임원 또는 사용인) of a Korean employer. Daily workers (일용근로자) are excluded.",
+            "You do not hold Korean nationality on the last day of the tax year (December 31).",
+            "You **first started working in Korea on or before December 31, 2026**. The start date is your first day of work in Korea ever, not your first day at your current job.",
+            "The income is from the first 20 years, counted from that first day of work in Korea.",
+            "Your employer is not a related party to you (특수관계기업: for example a company you or your relatives control). Some tax-reduced foreign-invested companies are an exception set out in the enforcement decree."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Your visa type is not part of the test. E-7, D-10 changing to E-7, F-2, F-5 and F-6 holders can all use it if they meet the conditions above. Freelance income taxed at 3.3% and business income are outside this rule; it covers wage income only."
+        }
+      ]
+    },
+    {
+      "heading": "The 2026 deadline and the proposed change to 21%",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Under the law as it stands today, nobody who starts working in Korea after December 31, 2026 can use the flat rate. On August 3, 2026 the Ministry of Economy and Finance (재정경제부) published its 2026 tax reform proposal (2026년 세제개편안). The ministry's detailed proposal document says it would:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "raise the flat rate from 19% to 21% (23.1% with local tax), applying to income arising from January 1, 2027;",
+            "extend the start-of-work deadline by three years, to December 31, 2029;",
+            "keep the 20-year window and the rule that no deductions or credits apply."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "As of November 4, 2026 this is a government bill, not law. The Cabinet approved it on September 1, 2026 and sent it to the National Assembly, which can still change or reject it. The law in force on law.go.kr still says 19% and December 31, 2026. If you are deciding a start date or negotiating salary around this, check the final text on law.go.kr or ask NTS (English line 1588-0560) before you commit. We will update this page when the vote happens."
+        },
+        {
+          "type": "p",
+          "text": "For **2026 income**, which you settle in January and February 2027, the rate is 19% either way."
+        }
+      ]
+    },
+    {
+      "heading": "When the flat rate beats normal rates: worked example",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We calculated 2026 tax for a single person with no dependents, no tax-free allowances, and no deductions beyond the automatic ones. Progressive side: earned income deduction (근로소득공제), ₩1.5 million basic deduction for yourself, employee national pension (4.75%, monthly income cap ₩6.37 million to June and ₩6.59 million from July), health insurance (3.595%) and long-term care insurance (half of 0.9448%), about 4.07% combined, then the 6% to 45% rate table and the earned income tax credit (근로소득세액공제). Employment insurance is left out because many visa types are not enrolled. Both columns include 10% local income tax. This is an illustration, not tax advice: your own numbers will differ."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Annual salary",
+            "Progressive tax + local",
+            "Effective rate",
+            "Flat 19% + local (20.9%)",
+            "Better option"
+          ],
+          "rows": [
+            [
+              "₩40,000,000",
+              "₩1,776,000",
+              "4.4%",
+              "₩8,360,000",
+              "Progressive"
+            ],
+            [
+              "₩60,000,000",
+              "₩4,564,000",
+              "7.6%",
+              "₩12,540,000",
+              "Progressive"
+            ],
+            [
+              "₩100,000,000",
+              "₩13,175,000",
+              "13.2%",
+              "₩20,900,000",
+              "Progressive"
+            ],
+            [
+              "₩150,000,000",
+              "₩30,134,000",
+              "20.1%",
+              "₩31,350,000",
+              "Progressive (just)"
+            ],
+            [
+              "₩200,000,000",
+              "₩48,873,000",
+              "24.4%",
+              "₩41,800,000",
+              "Flat"
+            ],
+            [
+              "₩250,000,000",
+              "₩68,505,000",
+              "27.4%",
+              "₩52,250,000",
+              "Flat"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Arithmetic for the ₩60 million row:** earned income deduction ₩12 million + 5% of the ₩15 million above ₩45 million = ₩12,750,000. Taxable base = ₩60,000,000 − ₩12,750,000 − ₩1,500,000 − ₩2,850,000 pension − ₩2,440,440 health insurance = ₩40,459,560. Tax = ₩840,000 + 15% of (₩40,459,560 − ₩14,000,000) = ₩4,808,934. Earned income tax credit is capped at ₩660,000 at this salary, leaving ₩4,148,934, plus 10% local tax = ₩4,563,827. The flat rate is ₩60,000,000 × 19% = ₩11,400,000, plus ₩1,140,000 local tax = ₩12,540,000."
+        },
+        {
+          "type": "p",
+          "text": "On these assumptions the two lines cross at about **₩158 million**. Real break-even points are usually higher, because the progressive side gets better with every extra deduction: dependents, rent credit, card spending, medical bills. Tax-free items such as the monthly meal allowance also become taxable under the flat rate. Company-provided housing (사택) is the one welfare benefit that stays tax-free under the flat rate."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "text": "Your payroll team can run both calculations for you at year-end. Ask them to show the two totals side by side before you sign the application."
+        }
+      ]
+    },
+    {
+      "heading": "How to choose it",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "**At year-end settlement (연말정산):** attach the flat-rate application (외국인근로자단일세율적용신청서) to your income and tax credit declaration (근로소득자 소득·세액공제신고서) and give both to your employer. If you missed it, you can apply when filing your May income tax return instead.",
+            "**Optional, during the year:** if you want 19% withheld from each paycheck, submit the monthly withholding application (단일세율적용 원천징수신청서) through your employer by the 10th of the month after the month you start work.",
+            "**To stop monthly flat withholding:** submit the withdrawal form (원천징수포기신청서). It takes effect from the following tax year.",
+            "Keep copies. Your first date of work in Korea decides how long the 20 years run, so keep an employment certificate from your first Korean job."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Monthly withholding and the final year-end choice are separate steps. Many people keep normal monthly withholding and simply compare both methods each February."
+        }
+      ]
+    },
+    {
+      "heading": "Common mistakes",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "Picking 19% because it sounds low. At typical salaries under ₩100 million, the progressive system costs a single person less than half as much, as the table shows."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Assuming the deadline is about your current job. It is your first day of work in Korea, ever.",
+            "Forgetting local income tax. Your real flat cost is 20.9% of gross pay, not 19%.",
+            "Claiming deductions as well. Once you take the flat rate you cannot also claim the rent credit, card deduction or dependents for that year.",
+            "Trusting a 2023 or 2024 guide. The deadline has moved before (2023, then 2026) and the 2026 reform proposal would move it again."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where to get help",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "NTS runs an English help line for foreign taxpayers at **1588-0560**, and its general line is 126. For visa questions that come up around a job change, the Immigration Contact Center is **1345**. For most people the simplest step is to ask payroll to run both numbers before you sign anything."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is the 19% flat tax for 5 years or 20 years?",
+      "a": "20 years from your first day of work in Korea, under the current text of 조세특례제한법 제18조의2. The 5-year limit was replaced in a December 2022 amendment."
+    },
+    {
+      "q": "I start work in Korea in January 2027. Can I use the flat rate?",
+      "a": "Not under today's law, which requires a start on or before December 31, 2026. The government's 2026 reform bill would extend the deadline to December 31, 2029 at a 21% rate, but it had not passed as of November 4, 2026."
+    },
+    {
+      "q": "Can I switch between flat and progressive each year?",
+      "a": "Yes. The flat rate is chosen by application at each year-end settlement or May tax return, so you can compare both every year. If you asked for 19% monthly withholding, a withdrawal only takes effect from the next tax year."
+    },
+    {
+      "q": "Does the flat rate apply to my bonus and allowances?",
+      "a": "Yes. It applies to all wage income from your Korean employment, and tax-free allowances such as the meal allowance become taxable. Company-provided housing stays tax-free."
+    },
+    {
+      "q": "Will the 21% rate apply to people already on 19%?",
+      "a": "Under the Ministry of Economy and Finance proposal, the new rate would apply to all income arising from January 1, 2027, so people already on 19% would move to 21% for 2027 income. The bill had not passed as of November 4, 2026, so check again after the vote."
+    }
+  ],
+  "sources": [
+    {
+      "label": "law.go.kr: 조세특례제한법 제18조의2 (version effective 2026-09-18)",
+      "url": "https://www.law.go.kr/법령/조세특례제한법/제18조의2",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "law.go.kr: 조세특례제한법 시행령 제16조의2",
+      "url": "https://www.law.go.kr/법령/조세특례제한법시행령/제16조의2",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "law.go.kr: 소득세법 (제47조, 제55조, 제59조)",
+      "url": "https://www.law.go.kr/법령/소득세법",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "National Tax Service English site (help line)",
+      "url": "https://www.nts.go.kr/english/main.do",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "재정경제부 (MOEF): 2026년 세제개편안 발표, 상세본 p.139 (외국인근로자 과세특례)",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?menuNo=4010100&searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000078809",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "korea.kr: 「2026년 세제개편안」 정부안 확정 (Sep 1, 2026; bill to National Assembly by Sep 3)",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156776418",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "NHIS: 2026 health insurance 7.19% and long-term care 0.9448% rates",
+      "url": "https://www.nhis.or.kr/renewal_popup/poster/20260204_poster_longdesc_1.html",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "law.go.kr: 국민연금법 부칙 (2025.4.2) 제4조, 2026 rate 4.75% each",
+      "url": "https://www.law.go.kr/법령/국민연금법",
+      "accessed": "2026-11-04"
+    }
+  ],
+  "related": [
+    "money/year-end-tax-settlement",
+    "money/pension-refund",
+    "money"
+  ]
+}

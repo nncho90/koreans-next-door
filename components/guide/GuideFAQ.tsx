@@ -1,6 +1,5 @@
 "use client";
 
-import { useState } from "react";
 import { Plus, Minus } from "@phosphor-icons/react";
 import type { Locale } from "@/lib/i18n/types";
 
@@ -41,7 +40,6 @@ interface GuideFAQProps {
 }
 
 export default function GuideFAQ({ faqs, locale }: GuideFAQProps) {
-  const [open, setOpen] = useState<number | null>(null);
   const title = FAQ_TITLE[locale] ?? FAQ_TITLE.en;
 
   return (
@@ -54,22 +52,19 @@ export default function GuideFAQ({ faqs, locale }: GuideFAQProps) {
           {faqs.map((item, i) => {
             const { q, a } = getLocalizedFAQ(item, locale);
             return (
-              <div key={i}>
-                <button
-                  onClick={() => setOpen(open === i ? null : i)}
-                  className="flex w-full items-start justify-between gap-4 px-6 py-5 text-left transition-colors hover:bg-zinc-50"
-                >
+              // <details> keeps every answer in the server HTML; name="guide-faq" keeps one open at a time.
+              <details key={i} name="guide-faq" className="group">
+                <summary className="flex w-full cursor-pointer list-none items-start justify-between gap-4 px-6 py-5 text-left transition-colors hover:bg-zinc-50 [&::-webkit-details-marker]:hidden">
                   <span className="font-medium text-zinc-900 leading-snug">{q}</span>
                   <span className="mt-0.5 shrink-0 text-zinc-400">
-                    {open === i ? <Minus size={18} weight="bold" /> : <Plus size={18} weight="bold" />}
+                    <Plus size={18} weight="bold" className="group-open:hidden" />
+                    <Minus size={18} weight="bold" className="hidden group-open:block" />
                   </span>
-                </button>
-                {open === i && (
-                  <div className="border-t border-zinc-100 bg-zinc-50 px-6 py-4">
-                    <p className="text-sm leading-relaxed text-zinc-600">{a}</p>
-                  </div>
-                )}
-              </div>
+                </summary>
+                <div className="border-t border-zinc-100 bg-zinc-50 px-6 py-4">
+                  <p className="text-sm leading-relaxed text-zinc-600">{a}</p>
+                </div>
+              </details>
             );
           })}
         </div>

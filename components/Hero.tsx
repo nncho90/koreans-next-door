@@ -57,7 +57,8 @@ export default function Hero() {
               src={slides[current].src}
               alt={slides[current].alt}
               fill
-              priority={current === 0}
+              sizes="100vw"
+              preload={current === 0}
               className="object-cover"
               style={{ objectPosition: slides[current].objectPosition }}
             />
@@ -86,9 +87,9 @@ export default function Hero() {
           transition={{ duration: 0.8, ease: EASE_OUT_EXPO , delay: 0.15 }}
           className="flex flex-col items-center"
         >
-          <h1 className="sr-only">Koreans Next Door: Seoul Guide and Community for Foreigners Living in Korea</h1>
+          {/* The visible logo is the H1 (its alt text is the name); the sr-only span adds the keywords. */}
+          <h1 className="mb-8">
           <motion.div
-            className="mb-8"
             initial={{ filter: "blur(20px)", scale: 1.06 }}
             animate={{ filter: "blur(0px)", scale: 1 }}
             transition={{ duration: 1.2, ease: EASE_OUT_EXPO, delay: 0.15 }}
@@ -98,11 +99,13 @@ export default function Hero() {
               alt="Koreans Next Door"
               width={320}
               height={160}
-              priority
+              loading="eager"
               style={{ height: "auto" }}
               className="w-64 md:w-80"
             />
           </motion.div>
+          <span className="sr-only">: a Seoul community for foreigners, with guides to living in Korea</span>
+          </h1>
 
           <p className="mb-9 max-w-md text-xl font-medium text-white/90 md:text-2xl drop-shadow-sm">
             {t.hero.tagline}

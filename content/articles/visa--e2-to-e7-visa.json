@@ -1,0 +1,307 @@
+{
+  "pillar": "visa",
+  "slug": "e2-to-e7-visa",
+  "metaTitle": "E-2 to E-7 visa: leaving English teaching in Korea",
+  "description": "How to switch from E-2 to E-7 or D-10 without leaving Korea: degree rules, 2026 salary floors, employer checks, timing, severance and pension.",
+  "h1": "How do you switch from an E-2 teaching visa to E-7 in Korea?",
+  "answer": "You can switch from E-2 to E-7 inside Korea once a company hires you for one of the 94 E-7 occupations. For professional (E-7-1) jobs in 2026 the salary must be at least ₩31.12 million a year, and you need a related master's, a related bachelor's plus 1 year of experience, or 5 years of experience. The fee is ₩100,000.",
+  "lastVerified": "2026-11-04",
+  "koreanTerms": [
+    {
+      "en": "Foreign language instructor visa",
+      "ko": "회화지도 (E-2)"
+    },
+    {
+      "en": "Special occupation (professional) visa",
+      "ko": "특정활동 (E-7)"
+    },
+    {
+      "en": "Job seeker visa",
+      "ko": "구직 (D-10)"
+    },
+    {
+      "en": "Change of status of stay",
+      "ko": "체류자격 변경허가"
+    },
+    {
+      "en": "Employment contract",
+      "ko": "고용계약서"
+    },
+    {
+      "en": "Release letter (consent to transfer)",
+      "ko": "이적동의서"
+    },
+    {
+      "en": "Employment recommendation letter",
+      "ko": "고용추천서"
+    },
+    {
+      "en": "Severance pay",
+      "ko": "퇴직금"
+    },
+    {
+      "en": "Lump-sum pension refund",
+      "ko": "반환일시금"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Can you switch without leaving Korea?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Yes. The [HiKorea stay manual](https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_SEQ=1&BBS_GB_CD=BS10&NTCCTT_SEQ=1062&page=1) (November 2, 2026 edition) lists E-2 among the statuses that can change to E-7 inside Korea, along with D-2, D-10, E-1 and others. Two conditions apply: the job must be an E-7 occupation and you must meet that occupation's rules, and you must sign a contract with the employer's representative."
+        },
+        {
+          "type": "p",
+          "text": "Teaching English at a hagwon or public school stays E-2 work. The E-7 list has a few education jobs, each with its own bar: teacher at a foreign, international or gifted school (2699), university lecturer with a related master's (2612), and education specialist (2691) for curriculum and teacher training roles."
+        }
+      ]
+    },
+    {
+      "heading": "Degree and experience rules for E-7-1",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Most professional occupations use the general rule. You need one of:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "A master's or higher in a field related to the job.",
+            "A related bachelor's plus at least 1 year of experience in the field, counted after the degree.",
+            "At least 5 years of experience in the field."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Shortcuts in the manual:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Korean degree holders:** a bachelor's from a Korean university waives the 1-year experience rule and lets you take any listed job regardless of major. A Korean associate degree waives the experience rule for jobs related to your major. Online and cyber universities do not count.",
+            "**Top universities:** a bachelor's from a THE top 200 or QS top 500 university waives the experience requirement.",
+            "**Global 500 experience:** 1 year in a professional role at a world top-500 company can stand in for the degree and experience rules.",
+            "**High earners:** pay of 3 times per-capita GNI or more waives both education and experience for any occupation."
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "info",
+          "text": "Your E-2 years usually count as teaching experience, which helps only for education jobs. For a marketing or software role, immigration looks for experience in that field."
+        }
+      ]
+    },
+    {
+      "heading": "2026 salary floors",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "E-7 type",
+            "Minimum annual pay (2026)"
+          ],
+          "rows": [
+            [
+              "Professional (E-7-1)",
+              "₩31.12 million"
+            ],
+            [
+              "Semi-professional (E-7-2)",
+              "₩25.89 million"
+            ],
+            [
+              "General skilled (E-7-3)",
+              "₩25.89 million"
+            ],
+            [
+              "Skilled worker (E-7-4)",
+              "₩26 million"
+            ]
+          ]
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Some occupations set their own floor. The manual lets the Minister set separate figures for professional (E-7-1) jobs and for some E-7-3 shipyard trades such as ship welders and painters, so check your occupation's page.",
+            "Small and medium companies, venture firms and mid-sized firms outside the Seoul area can apply a lower floor (70% instead of 80% of per-capita GNI) for up to 3 years, for someone with no E-7 work history in Korea or 3 years or less of it. Where the special floor and the announced figure differ, the more favorable one applies.",
+            "Your contract must state monthly pay and working hours, and both the hourly and monthly rate must meet minimum wage.",
+            "At every extension immigration checks last year's actual pay on your tax office income certificate."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the employer needs",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Business registration and company registration papers, plus national and local tax payment certificates.",
+            "For most professional jobs only the salary rule applies to the company. For jobs immigration flags as prone to abuse (the manual names mechanical engineer, drafter, travel product developer, overseas sales, and translator and interpreter, among others), the company also needs at least 5 Korean employees on employment insurance for 3+ months, and E-7 staff are generally capped at 20% of its Korean staff.",
+            "An employment recommendation letter from the relevant ministry for some occupations, or other proof that the hire is needed. Universities and public bodies are exempt."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "E-7 occupation list (94 occupations as of August 2026)",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Group",
+            "Occupations (Korean Standard Classification code)"
+          ],
+          "rows": [
+            [
+              "E-7-1 managers (15)",
+              "Economic interest group executive (S110), company executive (1120), business support manager (1212), education manager (1312), insurance and finance manager (1320), culture, arts, design and media manager (1340), IT manager (1350), other professional services manager (1390), construction and mining manager (1411), production manager (1413), agriculture and fishery manager (14901), sales manager (1511), transport manager (1512), lodging, travel, recreation and sports manager (1521), food service manager (1522)"
+            ],
+            [
+              "E-7-1 science and IT",
+              "Life scientist (2111), natural scientist (2112), social science researcher (2122), computer hardware engineer (2211), telecom engineer (2212), systems designer and analyst (2221), system software developer (2222), application software developer (2223), web developer (2224), data specialist (2231), network systems developer (2232), information security specialist (2233)"
+            ],
+            [
+              "E-7-1 engineering",
+              "Architect (2311), architectural engineer (2312), civil engineer (2313), landscaping engineer (2314), urban and transport planner (2315), chemical engineer (2321), metals and materials engineer (2331), electrical engineer (2341), electronics engineer (2342), mechanical engineer (2351), plant engineer (23512), robotics specialist (2352), automotive, ship, aircraft and rail engineer (S2353), industrial safety specialist (2364), environmental engineer (2371), gas and energy engineer (2372), textile engineer (2392), drafter (2395)"
+            ],
+            [
+              "E-7-1 health, education, law, public sector",
+              "Nurse (2440), university lecturer (2612), overseas technical school instructor (2646), education specialist (2691), teacher at a foreign, international or gifted school (2699), legal professional (271), government and public administration specialist (2721), special agency administrator (S2721)"
+            ],
+            [
+              "E-7-1 business, media, design",
+              "Management consultant (2815), finance and insurance specialist (282), merchandiser (2831), travel product developer (2832), advertising and PR specialist (2833), research and survey specialist (2834), event planner (2835), overseas sales (2842), technical sales (2843), technology management specialist (S2843), translator and interpreter (2914), announcer (29331), designer (295), video designer (S2955)"
+            ],
+            [
+              "E-7-2 semi-professional (10)",
+              "Duty-free or Jeju English city sales clerk, air transport clerk, hotel receptionist, medical coordinator, customer service clerk, transport service worker, tour interpreter guide, casino dealer, chef and cook, care worker"
+            ],
+            [
+              "E-7-3 general skilled (14)",
+              "Animal keeper, aquaculture technician, halal butcher, instrument maker, ship welder, ship electrician, ship painter, aircraft mechanic, aircraft parts maker, power line worker, auto parts maker, auto body repair and painter, butcher, construction machinery parts maker"
+            ],
+            [
+              "E-7-4 skilled worker (3)",
+              "Root-industry, agriculture and fishery, and manufacturing or construction skilled workers. This route is for people on E-9, E-10 or H-2, so it is closed to E-2 holders."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Plan B: D-10 job seeker visa",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If your E-2 contract is ending and you have no E-7 offer yet, you can switch to D-10-1 as someone with E-1 to E-7 work history. This route skips the D-10 points test. You get 6 months at a time, up to 1 year in total, and the first switch from an E-1 to E-7 status does not require proof of funds."
+        },
+        {
+          "type": "p",
+          "text": "If 1 month or more is left on your current contract, you need a release letter (이적동의서) from your employer. While on D-10 you can job hunt and do short paid internships before a formal hire, then change to E-7 when you sign."
+        }
+      ]
+    },
+    {
+      "heading": "Step by step",
+      "blocks": [
+        {
+          "type": "ol",
+          "items": [
+            "Get a written E-7 offer that names the occupation code and a salary at or above the floor.",
+            "Collect your degree certificate (apostilled, with translation if issued abroad) and experience letters stating dates, employer and duties.",
+            "Ask the employer for business registration, company registration, tax certificates and, if needed, the ministry recommendation.",
+            "Book a visit through [HiKorea](https://www.hikorea.go.kr) and apply for a change of status (체류자격 변경허가) before your E-2 stay expires. Bring the application form, passport, ARC, a photo and the ₩100,000 fee.",
+            "Start the new job only after the change is approved. Working outside your permitted status breaks the Immigration Act and can lead to fines and refusal of later visas.",
+            "Report any change of address within the legal deadline, and keep your income certificates for future extensions."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Severance pay and pension",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "**Severance (퇴직금):** if you worked 1 year or more for the same employer at 15 hours a week or more, you are owed at least 30 days of average wages per year of service. Payment is due within 14 days of leaving unless you agree on a later date. Switching visa does not cancel it. See [easylaw.go.kr](https://easylaw.go.kr/CSP/CsmMain.laf?csmSeq=999).",
+            "**National pension:** the lump-sum refund (반환일시금) is paid after you leave Korea, and only if your nationality qualifies. Staying in Korea on E-7 keeps your contributions in the system, and your new employer continues them. Check eligibility at [nps.or.kr](https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0084M0.do) or call 1355.",
+            "**Long-term:** E-2 and E-7-1 both count toward the 3 years needed for the F-2-7 points visa, and toward the 5 years for general permanent residency (F-5-1). See our [visa ladder guide](/guide/visa/path-to-permanent-residency)."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Common mistakes",
+      "blocks": [
+        {
+          "type": "callout",
+          "tone": "warn",
+          "text": "Letting your ARC expire while you wait for an offer; starting at the new company before approval; taking an offer below ₩31.12 million for an E-7-1 role; claiming teaching years as experience for an unrelated job; and assuming E-7-4 is open to teachers (it is for E-9, E-10 and H-2 workers). Rules here change often; confirm your case with the Immigration Contact Center at 1345."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I apply for E-7 while still on my E-2 contract?",
+      "a": "You can apply for the change while your E-2 stay is valid, but you start the new job only after approval. If your contract has time left, sort out the release with your school first."
+    },
+    {
+      "q": "What is the E-7 minimum salary in 2026?",
+      "a": "₩31.12 million a year for E-7-1, ₩25.89 million for E-7-2 and E-7-3, and ₩26 million for E-7-4. Some occupations use their own figure."
+    },
+    {
+      "q": "Do I need a Korean degree?",
+      "a": "No. A related foreign degree plus experience works. A Korean degree makes it easier because it waives the 1-year experience rule."
+    },
+    {
+      "q": "How long can I stay on D-10 after E-2?",
+      "a": "Under the work-history route, 6 months at a time and up to 1 year in total."
+    },
+    {
+      "q": "Will I lose my severance or pension by switching?",
+      "a": "No. Severance is owed by your E-2 employer if you qualify, and pension contributions continue on E-7. A pension refund is only paid after you leave Korea."
+    }
+  ],
+  "sources": [
+    {
+      "label": "HiKorea: 체류민원 자격별 안내 매뉴얼 (Stay manual by status, 2026.11.02 edition, .hwp attachment)",
+      "url": "https://www.hikorea.go.kr/board/BoardNtcDetailR.pt?BBS_SEQ=1&BBS_GB_CD=BS10&NTCCTT_SEQ=1062&page=1",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "HiKorea",
+      "url": "https://www.hikorea.go.kr",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "National Pension Service: lump-sum refund for foreigners",
+      "url": "https://www.nps.or.kr/pnsinfo/ntpsklg/getOHAF0084M0.do",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Easylaw (Ministry of Government Legislation): severance pay",
+      "url": "https://easylaw.go.kr/CSP/CsmMain.laf?csmSeq=999",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Act on the Guarantee of Employees' Retirement Benefits (law.go.kr)",
+      "url": "https://www.law.go.kr/법령/근로자퇴직급여보장법",
+      "accessed": "2026-11-04"
+    },
+    {
+      "label": "Immigration Act (law.go.kr)",
+      "url": "https://www.law.go.kr/법령/출입국관리법",
+      "accessed": "2026-11-04"
+    }
+  ],
+  "related": [
+    "visa/f-2-7-points-visa",
+    "visa/path-to-permanent-residency",
+    "money/pension-refund",
+    "visa"
+  ]
+}
