@@ -39,17 +39,17 @@ export const en: Dictionary = {
     ],
     pillars: [
       {
-        icon: "\u{1F3D8}\uFE0F",
+        icon: "houses",
         title: "Just neighbors",
         body: "Not a formal organization or a tour agency. Just a group of friends from Sigwang Church who believe hospitality turns an unfamiliar city into a familiar home.",
       },
       {
-        icon: "\u{1F30D}",
+        icon: "globe",
         title: "Open to everyone",
         body: "Our core members are from church, but our events aren\u2019t religious. People of every faith, background, and walk of life are warmly welcomed here.",
       },
       {
-        icon: "\u{1F49B}",
+        icon: "heart",
         title: "No hidden agendas",
         body: "We\u2019ve lived far from home ourselves, so we haven\u2019t forgotten how much a hospitable neighbor means. We just want to be those neighbors to you.",
       },
@@ -63,7 +63,7 @@ export const en: Dictionary = {
     partnerLabel: "In partnership with",
     cards: [
       {
-        emoji: "🥢",
+        icon: "bowl",
         type: "Korean holidays & culture",
         title: "Holidays, together",
         description:
@@ -71,7 +71,7 @@ export const en: Dictionary = {
         highlights: ["Seollal 떡국 party", "Chuseok songpyeon party with Weave Suites", "Day trips beyond Seoul"],
       },
       {
-        emoji: "🗣️",
+        icon: "chat",
         type: "Language & study",
         title: "Practice without the pressure",
         description:
@@ -79,7 +79,7 @@ export const en: Dictionary = {
         highlights: ["Saturday Game Night", "Wednesday study sessions"],
       },
       {
-        emoji: "🍽️",
+        icon: "plate",
         type: "Hangouts & play",
         title: "The everyday stuff",
         description:
@@ -272,7 +272,7 @@ export const en: Dictionary = {
   contact: {
     heading: "Join the neighborhood",
     subheading:
-      "Come as a guest, stay as a neighbor.\u00a0 Follow us on Instagram or join our KakaoTalk group to find out what\u2019s up.",
+      "Walking alongside you so we can all feel at home in a foreign land.\u00a0 Follow us on Instagram or join our KakaoTalk group to find out what\u2019s up.",
     instagram: "Instagram",
     kakao: "KakaoTalk Open Chat",
     stepsHeading: "What happens when you join",

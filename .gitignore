@@ -48,3 +48,5 @@ next-env.d.ts
 /KakaoTalk_Photo_*.jpeg
 /KakaoTalk_Photo_*.jpg
 /KakaoTalk_Photo_*.png
+.blob-backup-*/
+.env.local.old-store

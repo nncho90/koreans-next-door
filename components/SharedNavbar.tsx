@@ -8,12 +8,13 @@ import { List, X, CaretDownIcon as CaretDown } from "@phosphor-icons/react";
 import { useLocale } from "@/lib/i18n";
 import { guideGroups, guideCategories, getGuideLabel, getGuideCategoryLabel } from "@/lib/guideData";
 import LanguagePicker from "@/components/LanguagePicker";
+import Icon, { type IconName } from "@/components/Icon";
 
 const TOOLS = [
-  { href: "/tools", emoji: "🛠️", labelEn: "All Tools", labelKo: "모든 도구" },
-  { href: "/tools/address", emoji: "🏠", labelEn: "Address Converter", labelKo: "영문 주소 변환기" },
-  { href: "/tools/phrasebook", emoji: "💬", labelEn: "Phrasebook", labelKo: "상황별 한국어" },
-  { href: "/tools/forms", emoji: "📄", labelEn: "Form Decoder", labelKo: "서류 해석기" },
+  { href: "/tools", icon: "wrench", labelEn: "All Tools", labelKo: "모든 도구" },
+  { href: "/tools/address", icon: "house", labelEn: "Address Converter", labelKo: "영문 주소 변환기" },
+  { href: "/tools/phrasebook", icon: "chat", labelEn: "Phrasebook", labelKo: "상황별 한국어" },
+  { href: "/tools/forms", icon: "document", labelEn: "Form Decoder", labelKo: "서류 해석기" },
 ];
 
 // Column layout: col1 = getting-started + discover, col2 = living-here, col3 = wellbeing + tools (hardcoded below)
@@ -198,7 +199,7 @@ export default function SharedNavbar() {
                                           : "text-zinc-600 hover:bg-zinc-50 hover:text-zinc-900"
                                       }`}
                                     >
-                                      <span>{g.emoji}</span>
+                                      <Icon name={g.icon} size={18} />
                                       {getGuideLabel(g, locale)}
                                     </Link>
                                   ))}
@@ -231,7 +232,7 @@ export default function SharedNavbar() {
                                         : "text-zinc-600 hover:bg-zinc-50 hover:text-zinc-900"
                                     }`}
                                   >
-                                    <span>{g.emoji}</span>
+                                    <Icon name={g.icon} size={18} />
                                     {getGuideLabel(g, locale)}
                                   </Link>
                                 ))}
@@ -257,7 +258,7 @@ export default function SharedNavbar() {
                                     : "text-zinc-600 hover:bg-zinc-50 hover:text-zinc-900"
                                 }`}
                               >
-                                <span>{tool.emoji}</span>
+                                <Icon name={tool.icon as IconName} size={18} />
                                 {getToolLabel(tool)}
                               </Link>
                             ))}
@@ -342,7 +343,7 @@ export default function SharedNavbar() {
                         : "text-white/60 hover:text-white"
                     }`}
                   >
-                    {g.emoji} {getGuideLabel(g, locale)}
+                    <Icon name={g.icon} size={16} className="mr-1 inline-block align-[-3px]" />{getGuideLabel(g, locale)}
                   </Link>
                 );
               })}
@@ -361,7 +362,7 @@ export default function SharedNavbar() {
                         : "text-white/60 hover:text-white"
                     }`}
                   >
-                    {tool.emoji} {getToolLabel(tool)}
+                    <Icon name={tool.icon as IconName} size={16} className="mr-1 inline-block align-[-3px]" />{getToolLabel(tool)}
                   </Link>
                 );
               })}
@@ -417,7 +418,7 @@ export default function SharedNavbar() {
                                 : "text-zinc-600 font-medium"
                             }`}
                           >
-                            <span>{g.emoji}</span>
+                            <Icon name={g.icon} size={18} />
                             {getGuideLabel(g, locale)}
                           </Link>
                         );
@@ -440,7 +441,7 @@ export default function SharedNavbar() {
                       onClick={() => setMenuOpen(false)}
                       className="flex items-center gap-2.5 py-2.5 text-sm border-b border-zinc-50 text-zinc-600 font-medium"
                     >
-                      <span>{tool.emoji}</span>
+                      <Icon name={tool.icon as IconName} size={18} />
                       {getToolLabel(tool)}
                     </Link>
                   ))}

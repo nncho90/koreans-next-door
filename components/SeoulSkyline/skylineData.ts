@@ -1,3 +1,4 @@
+import type { IconName } from "@/components/Icon";
 export type BuildingShape =
   | "namsan"
   | "skyscraper"
@@ -38,7 +39,7 @@ export interface BuildingConfig {
   labelEn: string;
   labelKo: string;
   descEn: string;
-  emoji: string;
+  icon: IconName;
   shape: BuildingShape;
   /** horizontal center as % of scene width */
   xPct: number;
@@ -53,7 +54,7 @@ export const BUILDINGS: BuildingConfig[] = [
     labelEn: "Mental Health",
     labelKo: "마음 건강",
     descEn: "English-speaking therapists, culture shock guides, and support communities.",
-    emoji: "💚",
+    icon: "care",
     shape: "pagoda",
     xPct: 5,
     depth: 0.7,
@@ -64,7 +65,7 @@ export const BUILDINGS: BuildingConfig[] = [
     labelEn: "Housing",
     labelKo: "집 구하기",
     descEn: "Jeonse, wolse, lease red flags — navigate Seoul's rental market safely.",
-    emoji: "🔑",
+    icon: "key",
     shape: "hanok",
     xPct: 13,
     depth: 0.6,
@@ -75,7 +76,7 @@ export const BUILDINGS: BuildingConfig[] = [
     labelEn: "Settle In",
     labelKo: "정착하기",
     descEn: "First week checklist: ARC registration, bank account, phone, transit card.",
-    emoji: "🏠",
+    icon: "house",
     shape: "namsan",
     xPct: 21,
     depth: 0.3,
@@ -86,7 +87,7 @@ export const BUILDINGS: BuildingConfig[] = [
     labelEn: "Healthcare",
     labelKo: "의료 안내",
     descEn: "English-speaking doctors and how Korea's clinic system actually works.",
-    emoji: "🏥",
+    icon: "medical",
     shape: "hospital",
     xPct: 30,
     depth: 0.6,
@@ -97,7 +98,7 @@ export const BUILDINGS: BuildingConfig[] = [
     labelEn: "Working in Korea",
     labelKo: "일하기",
     descEn: "Employment contracts, labor rights, and workplace culture.",
-    emoji: "💼",
+    icon: "briefcase",
     shape: "office",
     xPct: 38,
     depth: 0.5,
@@ -108,7 +109,7 @@ export const BUILDINGS: BuildingConfig[] = [
     labelEn: "In a Pinch",
     labelKo: "급할 때",
     descEn: "Emergency numbers, unwritten rules, and a real neighbor to call.",
-    emoji: "🆘",
+    icon: "lifebuoy",
     shape: "subway",
     xPct: 45,
     depth: 0.7,
@@ -119,7 +120,7 @@ export const BUILDINGS: BuildingConfig[] = [
     labelEn: "Money & Banking",
     labelKo: "금융",
     descEn: "Open a bank account, transfer money home, file taxes, and more.",
-    emoji: "💰",
+    icon: "coins",
     shape: "skyscraper",
     xPct: 52,
     depth: 0.2,
@@ -130,7 +131,7 @@ export const BUILDINGS: BuildingConfig[] = [
     labelEn: "Form Decoder",
     labelKo: "서류 해독기",
     descEn: "Korean bureaucratic forms decoded and explained in plain English.",
-    emoji: "📝",
+    icon: "pencil",
     shape: "document-office",
     xPct: 60,
     depth: 0.6,
@@ -141,7 +142,7 @@ export const BUILDINGS: BuildingConfig[] = [
     labelEn: "Phrasebook",
     labelKo: "한국어 회화",
     descEn: "200+ phrases for situations that actually happen. Tap to show your phone.",
-    emoji: "📖",
+    icon: "book",
     shape: "bookshop",
     xPct: 68,
     depth: 0.7,
@@ -152,7 +153,7 @@ export const BUILDINGS: BuildingConfig[] = [
     labelEn: "Visa & Immigration",
     labelKo: "비자 & 체류",
     descEn: "Find your visa type, navigate ARC application, and immigration office tips.",
-    emoji: "📋",
+    icon: "clipboard",
     shape: "government",
     xPct: 77,
     depth: 0.5,
@@ -163,7 +164,7 @@ export const BUILDINGS: BuildingConfig[] = [
     labelEn: "Explore Seoul",
     labelKo: "서울 탐험",
     descEn: "The best food, neighborhoods, and what each season feels like.",
-    emoji: "🗺️",
+    icon: "map",
     shape: "gate",
     xPct: 86,
     depth: 0.3,
@@ -174,7 +175,7 @@ export const BUILDINGS: BuildingConfig[] = [
     labelEn: "Daily Life",
     labelKo: "일상생활",
     descEn: "Recycling rules, delivery apps, phone plans, and getting around Seoul.",
-    emoji: "☀️",
+    icon: "sun",
     shape: "convenience",
     xPct: 94,
     depth: 0.7,

@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useLocale } from "@/lib/i18n";
 import type { PastEvent } from "@/app/api/luma/past/route";
+import Icon from "@/components/Icon";
 
 const KAKAO_URL = "https://open.kakao.com/o/gWb1KOci";
 const LUMA_URL = "https://lu.ma/koreansnextdoor";
@@ -129,8 +130,8 @@ function EventsSkeleton() {
 function UpcomingEmpty({ t }: { t: ReturnType<typeof useLocale>["t"] }) {
   return (
     <div className="rounded-2xl border border-zinc-200 bg-white p-10 text-center">
-      <div className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-full bg-[#fff4c2] text-2xl">
-        📅
+      <div className="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-full bg-[#fff4c2]">
+        <Icon name="calendar" size={30} />
       </div>
       <h3 className="mb-2 text-xl font-bold text-[#1a1a1a]">
         {t.upcoming.emptyHeading}

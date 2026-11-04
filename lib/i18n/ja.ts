@@ -39,17 +39,17 @@ export const ja: Dictionary = {
     ],
     pillars: [
       {
-        icon: "🏙️",
+        icon: "houses",
         title: "ただの隣人",
         body: "正式な団体でも旅行会社でもありません。시광교회から集まった友人たちのグループで、見知らぬ街を親しみやすい場所に変えるのはおもてなしだと信じています。",
       },
       {
-        icon: "🌍",
+        icon: "globe",
         title: "誰でも大歓迎",
         body: "中心メンバーは教会の仲間ですが、集まり自体は宗教活動ではありません。どんな信仰も背景も関係なく、心から歓迎します。",
       },
       {
-        icon: "💛",
+        icon: "heart",
         title: "裏の目的なし",
         body: "私たちも異国で過ごした経験があるから、温かく迎えてくれる隣人がどれほど心強いか知っています。あなたにとってそんな隣人になりたいんです。",
       },
@@ -63,7 +63,7 @@ export const ja: Dictionary = {
     partnerLabel: "パートナー",
     cards: [
       {
-        emoji: "🥢",
+        icon: "bowl",
         type: "韓国の祝日と文化",
         title: "祝日はみんなで",
         description:
@@ -71,7 +71,7 @@ export const ja: Dictionary = {
         highlights: ["ソルラルのトックク・パーティー", "Weave Suitesとのチュソク・ソンピョン・パーティー", "ソウル郊外への日帰り旅行"],
       },
       {
-        emoji: "🗣️",
+        icon: "chat",
         type: "語学と勉強",
         title: "気楽に練習",
         description:
@@ -79,7 +79,7 @@ export const ja: Dictionary = {
         highlights: ["土曜のゲームナイト", "水曜の勉強会"],
       },
       {
-        emoji: "🍽️",
+        icon: "plate",
         type: "日常の集まりと遊び",
         title: "ふだんはこんな感じ",
         description:
@@ -272,7 +272,7 @@ export const ja: Dictionary = {
   contact: {
     heading: "隣人になりませんか",
     subheading:
-      "ゲストとして来て、隣人として残ってください。インスタグラムをフォローするか、カカオトークのオープンチャットに参加して、最新情報をチェックしてみてください。",
+      "異国の地でも、みんなが我が家のように過ごせるように、そばで一緒に歩きます。インスタグラムをフォローするか、カカオトークのオープンチャットに参加して、最新情報をチェックしてみてください。",
     instagram: "インスタグラム",
     kakao: "カカオトーク・オープンチャット",
     stepsHeading: "参加するとこうなります",

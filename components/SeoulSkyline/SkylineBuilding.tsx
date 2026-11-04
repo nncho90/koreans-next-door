@@ -6,6 +6,7 @@ import { useLocale } from "@/lib/i18n";
 import { guideGroups, getGuideLabel, getGuideDesc } from "@/lib/guideData";
 import { BuildingConfig, DIMS } from "./skylineData";
 import BuildingSVG from "./BuildingSVG";
+import Icon from "@/components/Icon";
 
 interface Props {
   building: BuildingConfig;
@@ -133,7 +134,7 @@ export default function SkylineBuilding({
 
         {/* Always-visible label for touch devices, where hover never fires */}
         <span className="absolute -top-7 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-white/10 px-2.5 py-1 text-[10px] font-semibold text-white/85 backdrop-blur-sm [@media(hover:hover)]:hidden">
-          {building.emoji} {localizedLabel}
+          <Icon name={building.icon} size={12} className="mr-1 inline-block align-[-2px]" />{localizedLabel}
         </span>
       </Link>
 
@@ -168,7 +169,7 @@ export default function SkylineBuilding({
             role="tooltip"
           >
             <div className="bg-white rounded-2xl p-4 shadow-2xl">
-              <span className="text-2xl block mb-1.5">{building.emoji}</span>
+              <span className="mb-1.5 block"><Icon name={building.icon} size={32} /></span>
               <p className="font-bold text-[#1a1a1a] text-sm leading-tight">
                 {localizedLabel}
               </p>

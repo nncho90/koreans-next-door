@@ -1,3 +1,4 @@
+import type { IconName } from "@/components/Icon";
 export type Locale = "en" | "ko" | "ja" | "zh-CN" | "zh-TW" | "pt" | "es";
 
 export interface Dictionary {
@@ -19,7 +20,7 @@ export interface Dictionary {
     hiNeighbors: string;
     worries: string[];
     pillars: {
-      icon: string;
+      icon: IconName;
       title: string;
       body: string;
     }[];
@@ -30,7 +31,7 @@ export interface Dictionary {
     subheading: string;
     partnerLabel: string;
     cards: {
-      emoji: string;
+      icon: IconName;
       type: string;
       title: string;
       description: string;

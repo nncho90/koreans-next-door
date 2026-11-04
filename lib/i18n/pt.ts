@@ -39,17 +39,17 @@ export const pt: Dictionary = {
     ],
     pillars: [
       {
-        icon: "🏙️",
+        icon: "houses",
         title: "Só vizinhos",
         body: "A gente não é uma organização formal nem agência de turismo. É um grupo de amigos da Sigwang Church que acredita que hospitalidade transforma uma cidade estranha num lar.",
       },
       {
-        icon: "🌍",
+        icon: "globe",
         title: "Aberto a todos",
         body: "Nosso núcleo é da igreja, mas nossos encontros não são religiosos. Gente de qualquer fé, origem ou jeito de viver é bem-vinda aqui.",
       },
       {
-        icon: "💛",
+        icon: "heart",
         title: "Sem agendas ocultas",
         body: "A gente já morou longe de casa também, então sabe o quanto um vizinho acolhedor faz diferença. Só queremos ser esses vizinhos pra você.",
       },
@@ -63,7 +63,7 @@ export const pt: Dictionary = {
     partnerLabel: "Em parceria com",
     cards: [
       {
-        emoji: "🥢",
+        icon: "bowl",
         type: "Feriados e cultura coreana",
         title: "Feriados, juntos",
         description:
@@ -71,7 +71,7 @@ export const pt: Dictionary = {
         highlights: ["Festa de tteokguk no Seollal", "Festa de songpyeon no Chuseok com o Weave Suites", "Passeios fora de Seul"],
       },
       {
-        emoji: "🗣️",
+        icon: "chat",
         type: "Idiomas e estudo",
         title: "Praticar sem pressão",
         description:
@@ -79,7 +79,7 @@ export const pt: Dictionary = {
         highlights: ["Noite de jogos de sábado", "Sessões de estudo às quartas"],
       },
       {
-        emoji: "🍽️",
+        icon: "plate",
         type: "Encontros e brincadeiras",
         title: "O dia a dia",
         description:
@@ -272,7 +272,7 @@ export const pt: Dictionary = {
   contact: {
     heading: "Junte-se ao bairro",
     subheading:
-      "Vem como convidado, fica como vizinho. Segue a gente no Instagram ou entra no nosso grupo do KakaoTalk pra ficar por dentro de tudo.",
+      "A gente caminha do seu lado pra que todo mundo se sinta em casa numa terra estrangeira. Segue a gente no Instagram ou entra no nosso grupo do KakaoTalk pra ficar por dentro de tudo.",
     instagram: "Instagram",
     kakao: "KakaoTalk Open Chat",
     stepsHeading: "O que acontece quando você entra",

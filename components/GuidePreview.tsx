@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useLocale } from "@/lib/i18n";
 import { guideGroups, guideCategories, getGuideLabel, getGuideDesc, getGuideCategoryLabel } from "@/lib/guideData";
+import Icon, { type IconName } from "@/components/Icon";
 
 export default function GuidePreview() {
   const { locale, t } = useLocale();
@@ -40,7 +41,7 @@ export default function GuidePreview() {
                       href={g.href}
                       className="group flex flex-col bg-zinc-900 p-6 transition-colors duration-200 hover:bg-zinc-800"
                     >
-                      <div className="mb-4 text-3xl">{g.emoji}</div>
+                      <div className="mb-4"><Icon name={g.icon} size={44} /></div>
                       <h3 className="mb-1.5 text-sm font-bold text-white leading-snug">
                         {getGuideLabel(g, locale)}
                       </h3>
@@ -66,16 +67,16 @@ export default function GuidePreview() {
           </p>
           <div className="grid gap-px bg-zinc-800 sm:grid-cols-3 rounded-2xl overflow-hidden">
             {[
-              { href: "/tools/address", emoji: "🏠", label: gs.toolAddressLabel, desc: gs.toolAddressDesc },
-              { href: "/tools/phrasebook", emoji: "💬", label: gs.toolPhrasebookLabel, desc: gs.toolPhrasebookDesc },
-              { href: "/tools/forms", emoji: "📄", label: gs.toolFormDecoderLabel, desc: gs.toolFormDecoderDesc },
+              { href: "/tools/address", icon: "house", label: gs.toolAddressLabel, desc: gs.toolAddressDesc },
+              { href: "/tools/phrasebook", icon: "chat", label: gs.toolPhrasebookLabel, desc: gs.toolPhrasebookDesc },
+              { href: "/tools/forms", icon: "document", label: gs.toolFormDecoderLabel, desc: gs.toolFormDecoderDesc },
             ].map((tool) => (
               <Link
                 key={tool.href}
                 href={tool.href}
                 className="group flex flex-col bg-zinc-900 p-6 transition-colors duration-200 hover:bg-zinc-800"
               >
-                <div className="mb-4 text-3xl">{tool.emoji}</div>
+                <div className="mb-4"><Icon name={tool.icon as IconName} size={44} /></div>
                 <h3 className="mb-1.5 text-sm font-bold text-white">{tool.label}</h3>
                 <p className="mb-4 flex-1 text-xs leading-relaxed text-zinc-500">{tool.desc}</p>
                 <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-zinc-600 transition-colors group-hover:text-[#ffd966]">

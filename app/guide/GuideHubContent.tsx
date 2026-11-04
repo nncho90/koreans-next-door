@@ -5,6 +5,7 @@ import { LocaleProvider, useLocale } from "@/lib/i18n";
 import SharedNavbar from "@/components/SharedNavbar";
 import SharedFooter from "@/components/SharedFooter";
 import { guideGroups, guideCategories, getGuideLabel, getGuideDesc, getGuideCategoryLabel } from "@/lib/guideData";
+import Icon, { type IconName } from "@/components/Icon";
 
 // Column counts chosen so items always fill complete rows (no zinc-200 slabs
 // showing through the gap-px grid) at every breakpoint. Mobile base is always
@@ -62,7 +63,7 @@ function GuideHubInner() {
                         href={g.href}
                         className="group flex flex-col bg-white p-4 transition-colors duration-200 hover:bg-zinc-50 sm:p-6"
                       >
-                        <div className="mb-2 text-3xl sm:mb-4">{g.emoji}</div>
+                        <div className="mb-2 sm:mb-4"><Icon name={g.icon} size={44} /></div>
                         <h2 className="text-sm font-bold text-zinc-950 leading-snug sm:mb-1.5">
                           {getGuideLabel(g, locale)}
                         </h2>
@@ -90,16 +91,16 @@ function GuideHubInner() {
               </p>
               <div className="grid gap-px bg-zinc-200 grid-cols-2 sm:grid-cols-3 rounded-2xl overflow-hidden">
                 {[
-                  { href: "/tools/address", emoji: "🏠", label: gs.toolAddressLabel, desc: gs.toolAddressDesc },
-                  { href: "/tools/phrasebook", emoji: "💬", label: gs.toolPhrasebookLabel, desc: gs.toolPhrasebookDesc },
-                  { href: "/tools/forms", emoji: "📄", label: gs.toolFormDecoderLabel, desc: gs.toolFormDecoderDesc },
+                  { href: "/tools/address", icon: "house", label: gs.toolAddressLabel, desc: gs.toolAddressDesc },
+                  { href: "/tools/phrasebook", icon: "chat", label: gs.toolPhrasebookLabel, desc: gs.toolPhrasebookDesc },
+                  { href: "/tools/forms", icon: "document", label: gs.toolFormDecoderLabel, desc: gs.toolFormDecoderDesc },
                 ].map((tool) => (
                   <Link
                     key={tool.href}
                     href={tool.href}
                     className="group flex flex-col bg-white p-4 transition-colors duration-200 hover:bg-zinc-50 sm:p-6"
                   >
-                    <div className="mb-2 text-3xl sm:mb-4">{tool.emoji}</div>
+                    <div className="mb-2 sm:mb-4"><Icon name={tool.icon as IconName} size={44} /></div>
                     <h2 className="text-sm font-bold text-zinc-950 sm:mb-1.5">{tool.label}</h2>
                     <p className="mb-4 hidden flex-1 text-xs leading-relaxed text-zinc-500 sm:block">{tool.desc}</p>
                     <div className="hidden items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-zinc-400 transition-colors group-hover:text-[#c9a800] sm:flex">

@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "Koreans Next Door — Come as a guest, stay as a neighbor.";
+export const alt = "Koreans Next Door: Walking alongside you so we can all feel at home in a foreign land.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -68,8 +68,13 @@ export default function OGImage() {
               marginBottom: 36,
             }}
           >
+            <svg width="22" height="22" viewBox="0 0 96 96" fill="none" stroke="#1a1a1a" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M24 42v42h48V42" fill="#ffffff" />
+              <path d="M14 48 48 18l34 30" />
+              <rect x="42" y="62" width="12" height="22" fill="#ffd966" />
+            </svg>
             <span style={{ fontSize: 18, color: "#1a1a1a", fontWeight: 700, letterSpacing: 1 }}>
-              🏠  Seoul, Korea
+              Seoul, Korea
             </span>
           </div>
 
@@ -108,7 +113,7 @@ export default function OGImage() {
               letterSpacing: 0,
             }}
           >
-            Come as a guest, stay as a neighbor.
+            Walking alongside you so we can all feel at home in a foreign land.
           </div>
         </div>
 

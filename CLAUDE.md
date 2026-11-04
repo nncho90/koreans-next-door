@@ -7,7 +7,7 @@ Koreans Next Door is a **community hospitality group** started by friends from S
 - **Not a formal organization** — a group of locals from church
 - **Not a religious program** — events are open to all faiths, backgrounds, walks of life
 - **No hidden agendas** — just genuine hospitality
-- Tagline: *"Come as a guest, stay as a neighbor."*
+- Tagline: "Walking alongside you so we can all feel at home in a foreign land." (KO: "낯선 곳에서도 모두가 집처럼 지낼 수 있게, 곁에서 함께 걸어요."). Replaced "Come as a guest, stay as a neighbor." on 2026-10-28; Nelson felt it read as AI.
 
 ## Core Values
 - Hospitality as the mechanism to make an unfamiliar city feel like home

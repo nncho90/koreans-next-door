@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useLocale } from "@/lib/i18n";
 import PhotoStack, { type StackPhoto } from "@/components/home/PhotoStack";
+import Icon from "@/components/Icon";
 
 /**
  * Photos for each category card. They are not translated, so they live here
@@ -62,7 +63,7 @@ export default function Events() {
                     aria-hidden="true"
                     className="pointer-events-none absolute left-3 top-3 z-10 flex h-10 w-10 items-center justify-center rounded-full bg-white/90 text-xl shadow-sm"
                   >
-                    {e.emoji}
+                    <Icon name={e.icon} size={26} />
                   </span>
                 </div>
                 <div className="flex flex-1 flex-col p-6">

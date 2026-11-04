@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, InstagramLogo, MapPin, CaretUpDown, CaretLeft, CaretRight } from "@phosphor-icons/react";
 import { useLocale } from "@/lib/i18n";
+import Icon from "@/components/Icon";
 
 const GlobeGL = dynamic(() => import("react-globe.gl"), { ssr: false });
 
@@ -226,7 +227,7 @@ function AddPinModal({ onClose, onPinAdded }: { onClose: () => void; onPinAdded:
 
         {status === "success" ? (
           <div className="py-8 text-center">
-            <p className="mb-2 text-2xl">🗺️</p>
+            <div className="mb-2 flex justify-center"><Icon name="map" size={36} /></div>
             <p className="font-semibold text-white">{t.globe.successTitle}</p>
             <p className="mt-1 text-sm text-white/40">{t.globe.successSubtitle}</p>
           </div>

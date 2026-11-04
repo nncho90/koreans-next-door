@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { X } from "@phosphor-icons/react";
 import { useLocale } from "@/lib/i18n";
 import type { PublicReview } from "@/lib/reviews";
+import Icon from "@/components/Icon";
 
 const MAX_TEXT = 800;
 const MIN_TEXT = 40;
@@ -146,7 +147,7 @@ export default function AddReviewModal({
 
         {done ? (
           <div className="py-8 text-center">
-            <p className="text-4xl">{status === "published" ? "📌" : "🕐"}</p>
+            <div className="flex justify-center"><Icon name={status === "published" ? "pin" : "clock"} size={52} /></div>
             <h2 className="mt-4 text-xl font-bold text-zinc-900">
               {status === "published" ? r.successTitle : r.pendingTitle}
             </h2>

@@ -39,17 +39,17 @@ export const es: Dictionary = {
     ],
     pillars: [
       {
-        icon: "🏙️",
+        icon: "houses",
         title: "Solo vecinos",
         body: "No somos una organización formal ni una agencia de turismo. Somos un grupo de amigos de Sigwang Church que cree que la hospitalidad puede convertir una ciudad extraña en un hogar.",
       },
       {
-        icon: "🌍",
+        icon: "globe",
         title: "Abierto a todos",
         body: "Nuestro núcleo es de la iglesia, pero nuestros encuentros no son religiosos. Gente de cualquier fe, origen o forma de vida es bienvenida aquí.",
       },
       {
-        icon: "💛",
+        icon: "heart",
         title: "Sin agendas ocultas",
         body: "Nosotros también hemos vivido lejos de casa, así que sabemos cuánto importa un vecino hospitalario. Solo queremos ser esos vecinos para ti.",
       },
@@ -63,7 +63,7 @@ export const es: Dictionary = {
     partnerLabel: "En colaboración con",
     cards: [
       {
-        emoji: "🥢",
+        icon: "bowl",
         type: "Fiestas y cultura coreana",
         title: "Las fiestas, juntos",
         description:
@@ -71,7 +71,7 @@ export const es: Dictionary = {
         highlights: ["Fiesta de tteokguk en Seollal", "Fiesta de songpyeon en Chuseok con Weave Suites", "Excursiones fuera de Seúl"],
       },
       {
-        emoji: "🗣️",
+        icon: "chat",
         type: "Idiomas y estudio",
         title: "Practicar sin presión",
         description:
@@ -79,7 +79,7 @@ export const es: Dictionary = {
         highlights: ["Noche de juegos del sábado", "Sesiones de estudio los miércoles"],
       },
       {
-        emoji: "🍽️",
+        icon: "plate",
         type: "Planes y juegos",
         title: "Lo de todos los días",
         description:
@@ -272,7 +272,7 @@ export const es: Dictionary = {
   contact: {
     heading: "Únete al barrio",
     subheading:
-      "Ven como invitado, quédate como vecino. Síguenos en Instagram o únete a nuestro grupo de KakaoTalk para no perderte nada.",
+      "Caminamos a tu lado para que todos nos sintamos en casa en una tierra extranjera. Síguenos en Instagram o únete a nuestro grupo de KakaoTalk para no perderte nada.",
     instagram: "Instagram",
     kakao: "KakaoTalk Open Chat",
     stepsHeading: "Qué pasa cuando te unes",

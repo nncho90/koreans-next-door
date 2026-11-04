@@ -39,17 +39,17 @@ export const ko: Dictionary = {
     ],
     pillars: [
       {
-        icon: "\u{1F3D8}\uFE0F",
+        icon: "houses",
         title: "그냥 이웃",
         body: "정식 단체나 여행사가 아니에요. 시광교회에서 모인 친구들이, 낯선 도시를 집처럼 느끼게 하는 건 따뜻한 환대라고 믿고 있어요.",
       },
       {
-        icon: "\u{1F30D}",
+        icon: "globe",
         title: "누구든 환영해요",
         body: "핵심 멤버는 교회 사람들이지만, 모임 자체는 종교 활동이 아니에요. 어떤 믿음이든 어떤 배경이든, 모두 진심으로 환영해요.",
       },
       {
-        icon: "\u{1F49B}",
+        icon: "heart",
         title: "숨겨진 의도 없어요",
         body: "저희도 낯선 곳에서 지내봐서, 따뜻하게 맞아준 이웃이 얼마나 큰 힘이 되는지 알아요. 여러분께 그런 이웃이 되고 싶어요.",
       },
@@ -63,7 +63,7 @@ export const ko: Dictionary = {
     partnerLabel: "함께하는 파트너",
     cards: [
       {
-        emoji: "🥢",
+        icon: "bowl",
         type: "한국 명절 & 문화",
         title: "명절은 같이",
         description:
@@ -71,7 +71,7 @@ export const ko: Dictionary = {
         highlights: ["설날 떡국 파티", "위브 스위트와 함께한 추석 송편 파티", "서울 밖 나들이"],
       },
       {
-        emoji: "🗣️",
+        icon: "chat",
         type: "언어 & 스터디",
         title: "부담 없이 연습해요",
         description:
@@ -79,7 +79,7 @@ export const ko: Dictionary = {
         highlights: ["토요일 게임 나이트", "수요일 스터디 세션"],
       },
       {
-        emoji: "🍽️",
+        icon: "plate",
         type: "일상 모임 & 놀이",
         title: "평소엔 이런 거 해요",
         description:
@@ -272,7 +272,7 @@ export const ko: Dictionary = {
   contact: {
     heading: "이웃이 되어보세요",
     subheading:
-      "처음엔 손님으로, 나중엔 이웃으로. 인스타그램 팔로우하거나 카카오톡 오픈채팅 참여하고 소식 받아보세요.",
+      "낯선 곳에서도 모두가 집처럼 지낼 수 있게, 곁에서 함께 걸어요. 인스타그램 팔로우하거나 카카오톡 오픈채팅 참여하고 소식 받아보세요.",
     instagram: "인스타그램",
     kakao: "카카오톡 오픈채팅",
     stepsHeading: "참여하면 이렇게 돼요",

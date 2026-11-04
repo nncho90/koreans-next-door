@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     default: "Koreans Next Door — Seoul Expat Community",
   },
   description:
-    "A community of locals walking alongside internationals in Seoul. Come as a guest, stay as a neighbor.",
+    "Walking alongside you so we can all feel at home in a foreign land. A community of locals and internationals in Seoul.",
   keywords: [
     "Seoul expat community",
     "internationals in Seoul",
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Koreans Next Door",
     description:
-      "Come as a guest, stay as a neighbor. A hospitality community in Seoul.",
+      "Walking alongside you so we can all feel at home in a foreign land. A hospitality community in Seoul.",
     siteName: "Koreans Next Door",
     url: "https://koreansnextdoor.com",
     type: "website",
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Koreans Next Door — Seoul Expat Community",
     description:
-      "Come as a guest, stay as a neighbor. A hospitality community in Seoul for internationals.",
+      "Walking alongside you so we can all feel at home in a foreign land. A hospitality community in Seoul for internationals.",
   },
   alternates: {
     canonical: "https://koreansnextdoor.com",
@@ -105,7 +105,7 @@ export default function RootLayout({
               "name": "Koreans Next Door",
               "url": "https://koreansnextdoor.com",
               "logo": "https://koreansnextdoor.com/logo.png",
-              "description": "A community of locals walking alongside internationals in Seoul. Come as a guest, stay as a neighbor.",
+              "description": "Walking alongside you so we can all feel at home in a foreign land. A community of locals and internationals in Seoul.",
               "areaServed": { "@type": "City", "name": "Seoul", "addressCountry": "KR" },
               "sameAs": ["https://www.instagram.com/koreansnextdoor"]
             })

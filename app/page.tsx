@@ -3,11 +3,11 @@ import HomeContent from "./HomeContent";
 
 export const metadata: Metadata = {
   title: "Koreans Next Door — Seoul Expat Community",
-  description: "A community of locals walking alongside internationals in Seoul. Come as a guest, stay as a neighbor.",
+  description: "Walking alongside you so we can all feel at home in a foreign land. A community of locals and internationals in Seoul.",
   keywords: ["Seoul expat community", "internationals in Seoul", "meet people Seoul", "Seoul English speakers", "Korea foreigner community"],
   openGraph: {
     title: "Koreans Next Door — Seoul Expat Community",
-    description: "Come as a guest, stay as a neighbor. A hospitality community for internationals in Seoul.",
+    description: "Walking alongside you so we can all feel at home in a foreign land. A hospitality community for internationals in Seoul.",
     url: "https://koreansnextdoor.com",
   },
 };

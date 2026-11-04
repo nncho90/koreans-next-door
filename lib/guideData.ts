@@ -1,3 +1,4 @@
+import type { IconName } from "@/components/Icon";
 import type { Locale } from "@/lib/i18n/types";
 
 export type GuideCategory = "getting-started" | "living-here" | "wellbeing" | "discover";
@@ -15,7 +16,7 @@ export interface GuideGroup {
   dotColor: string;
   arrowColor: string;
   category: GuideCategory;
-  emoji: string;
+  icon: IconName;
 }
 
 export const guideCategories: {
@@ -63,7 +64,7 @@ export const guideGroups: GuideGroup[] = [
     dotColor: "bg-[#ffd966]",
     arrowColor: "text-[#ffd966]",
     category: "getting-started",
-    emoji: "🏠",
+    icon: "house",
   },
   {
     href: "/guide/visa",
@@ -98,7 +99,7 @@ export const guideGroups: GuideGroup[] = [
     dotColor: "bg-[#ffd966]",
     arrowColor: "text-zinc-300",
     category: "getting-started",
-    emoji: "📋",
+    icon: "clipboard",
   },
 
   // ── Living Here ───────────────────────────────────────────────────────
@@ -135,7 +136,7 @@ export const guideGroups: GuideGroup[] = [
     dotColor: "bg-zinc-300",
     arrowColor: "text-zinc-300",
     category: "living-here",
-    emoji: "🔑",
+    icon: "key",
   },
   {
     href: "/guide/money",
@@ -170,7 +171,7 @@ export const guideGroups: GuideGroup[] = [
     dotColor: "bg-[#ffd966]",
     arrowColor: "text-[#ffd966]",
     category: "living-here",
-    emoji: "💰",
+    icon: "coins",
   },
   {
     href: "/guide/daily",
@@ -205,7 +206,7 @@ export const guideGroups: GuideGroup[] = [
     dotColor: "bg-[#ffd966]",
     arrowColor: "text-zinc-300",
     category: "living-here",
-    emoji: "☀️",
+    icon: "sun",
   },
   {
     href: "/guide/work",
@@ -240,7 +241,7 @@ export const guideGroups: GuideGroup[] = [
     dotColor: "bg-zinc-300",
     arrowColor: "text-zinc-300",
     category: "living-here",
-    emoji: "💼",
+    icon: "briefcase",
   },
 
   // ── Wellbeing ─────────────────────────────────────────────────────────
@@ -277,7 +278,7 @@ export const guideGroups: GuideGroup[] = [
     dotColor: "bg-[#ffd966]",
     arrowColor: "text-[#ffd966]",
     category: "wellbeing",
-    emoji: "🏥",
+    icon: "medical",
   },
   {
     href: "/guide/mental-health",
@@ -312,7 +313,7 @@ export const guideGroups: GuideGroup[] = [
     dotColor: "bg-[#ffd966]",
     arrowColor: "text-zinc-300",
     category: "wellbeing",
-    emoji: "💚",
+    icon: "care",
   },
   {
     href: "/guide/pinch",
@@ -347,7 +348,7 @@ export const guideGroups: GuideGroup[] = [
     dotColor: "bg-zinc-300",
     arrowColor: "text-zinc-300",
     category: "wellbeing",
-    emoji: "🆘",
+    icon: "lifebuoy",
   },
 
   // ── Discover ──────────────────────────────────────────────────────────
@@ -384,7 +385,7 @@ export const guideGroups: GuideGroup[] = [
     dotColor: "bg-[#ffd966]",
     arrowColor: "text-zinc-300",
     category: "discover",
-    emoji: "🗺️",
+    icon: "map",
   },
   {
     href: "/vegan",
@@ -419,7 +420,7 @@ export const guideGroups: GuideGroup[] = [
     dotColor: "bg-zinc-300",
     arrowColor: "text-zinc-300",
     category: "discover",
-    emoji: "🌱",
+    icon: "sprout",
   },
 ];
 

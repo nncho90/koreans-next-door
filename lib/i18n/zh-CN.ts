@@ -39,17 +39,17 @@ export const zhCN: Dictionary = {
     ],
     pillars: [
       {
-        icon: "🏙️",
+        icon: "houses",
         title: "就是邻居",
         body: "不是正式组织，也不是旅行社。是一群来自시광교회的朋友，相信温暖的招待能让陌生城市变成温馨家园。",
       },
       {
-        icon: "🌍",
+        icon: "globe",
         title: "欢迎所有人",
         body: "核心成员来自教会，但我们的活动不是宗教性质的。不管你的信仰或背景是什么，都真心欢迎你。",
       },
       {
-        icon: "💛",
+        icon: "heart",
         title: "没有隐藏议程",
         body: "我们自己也在异乡生活过，知道被温暖接待的邻居有多重要。我们只想成为那样的邻居。",
       },
@@ -63,7 +63,7 @@ export const zhCN: Dictionary = {
     partnerLabel: "合作伙伴",
     cards: [
       {
-        emoji: "🥢",
+        icon: "bowl",
         type: "韩国节日与文化",
         title: "节日一起过",
         description:
@@ -71,7 +71,7 @@ export const zhCN: Dictionary = {
         highlights: ["春节年糕汤派对", "与 Weave Suites 合办的中秋松饼派对", "首尔周边一日游"],
       },
       {
-        emoji: "🗣️",
+        icon: "chat",
         type: "语言与学习",
         title: "轻松练习，没有压力",
         description:
@@ -79,7 +79,7 @@ export const zhCN: Dictionary = {
         highlights: ["周六游戏之夜", "周三学习会"],
       },
       {
-        emoji: "🍽️",
+        icon: "plate",
         type: "日常聚会与玩乐",
         title: "平时就是这些",
         description:
@@ -272,7 +272,7 @@ export const zhCN: Dictionary = {
   contact: {
     heading: "加入这个街区",
     subheading:
-      "以客人的身份来，以邻居的身份留下。关注我们的Instagram，或者加入KakaoTalk群聊，第一时间获取最新消息。",
+      "陪你一起走，让我们在异乡都能有家的感觉。关注我们的Instagram，或者加入KakaoTalk群聊，第一时间获取最新消息。",
     instagram: "Instagram",
     kakao: "KakaoTalk群聊",
     stepsHeading: "加入之后会怎样",

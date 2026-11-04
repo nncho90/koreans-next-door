@@ -5,11 +5,12 @@ import { LocaleProvider, useLocale } from "@/lib/i18n";
 import SharedNavbar from "@/components/SharedNavbar";
 import SharedFooter from "@/components/SharedFooter";
 import ToolFaqSection, { type ToolFaqItem } from "@/components/tools/ToolFaqSection";
+import Icon, { type IconName } from "@/components/Icon";
 
 const TOOLS = [
   {
     href: "/tools/address",
-    emoji: "🏠",
+    icon: "house",
     titleEn: "Address Converter",
     titleKo: "영문 주소 변환기",
     descEn: "Signing a lease or filling in a delivery form? Turn your Korean address into English mailing format.",
@@ -21,7 +22,7 @@ const TOOLS = [
   },
   {
     href: "/tools/phrasebook",
-    emoji: "💬",
+    icon: "chat",
     titleEn: "Phrasebook",
     titleKo: "상황별 한국어",
     descEn: "In a cafe, taxi, or shop? Grab a ready-made Korean phrase you can say or show on your phone.",
@@ -33,7 +34,7 @@ const TOOLS = [
   },
   {
     href: "/tools/forms",
-    emoji: "📄",
+    icon: "document",
     titleEn: "Form Decoder",
     titleKo: "서류 해석기",
     descEn: "Stuck on a Korean form you cannot read? See what each field is asking in plain English.",
@@ -101,7 +102,7 @@ function ToolsInner() {
                   href={tool.href}
                   className="group flex flex-col bg-white p-6 transition-colors duration-200 hover:bg-zinc-50"
                 >
-                  <div className="text-4xl">{tool.emoji}</div>
+                  <div><Icon name={tool.icon as IconName} size={52} /></div>
                   <h2 className="mt-6 text-xl font-bold text-zinc-950">
                     {isKo ? tool.titleKo : tool.titleEn}
                   </h2>

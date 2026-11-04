@@ -4,6 +4,7 @@ import { useRef, useEffect, useState } from "react";
 import Image from "next/image";
 import { motion, useScroll, useTransform, useReducedMotion, MotionValue } from "framer-motion";
 import { useLocale } from "@/lib/i18n";
+import Icon from "@/components/Icon";
 
 const NEIGHBORS_BG = "/hero-2.jpeg";
 
@@ -181,7 +182,7 @@ export default function MissionStory() {
             <div className="flex flex-col gap-8">
               {t.mission.pillars.map((p) => (
                 <div key={p.title} className="flex flex-col gap-2">
-                  <span className="text-3xl">{p.icon}</span>
+                  <Icon name={p.icon} size={48} className="[--icon-fill:#ffffff]" />
                   <h3 className="text-lg font-bold text-[#1a1a1a]">{p.title}</h3>
                   <p className="text-base leading-relaxed text-[#1a1a1a]/70">{p.body}</p>
                 </div>
@@ -273,7 +274,7 @@ export default function MissionStory() {
                 className="flex flex-col gap-3"
                 style={{ opacity: pillarOpacities[i] }}
               >
-                <span className="text-3xl">{p.icon}</span>
+                <Icon name={p.icon} size={48} className="[--icon-fill:#ffffff]" />
                 <h3 className="text-lg font-bold text-[#1a1a1a]">{p.title}</h3>
                 <p className="text-base leading-relaxed text-[#1a1a1a]/70">
                   {p.body}
