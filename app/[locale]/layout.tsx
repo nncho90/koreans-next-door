@@ -78,9 +78,6 @@ export const metadata: Metadata = {
   },
   // No root canonical: each indexable page sets its own, so feedback, admin and
   // 404 pages no longer claim to be the home page.
-  verification: {
-    google: "pbbY6hEU_Fa1oS75bHQHc31veLFATBTPk9eccrVy8Tk",
-  },
   other: {
     "geo.region": "KR-11",
     "geo.placename": "Seoul, South Korea",
