@@ -1,6 +1,9 @@
 import { NextResponse } from "next/server";
 import { isSnowWeatherCode } from "@/lib/particles/seasonDetection";
 
+// Cached on the CDN for 10 minutes, so visitors don't each start a function.
+export const revalidate = 600;
+
 const OPEN_METEO_URL =
   "https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.978&current=weather_code&timezone=Asia/Seoul";
 

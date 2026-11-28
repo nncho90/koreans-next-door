@@ -1,9 +1,14 @@
 import { ImageResponse } from "next/og";
+import { LOCALES } from "@/lib/i18n/routing";
 
-export const runtime = "edge";
 export const alt = "Koreans Next Door Tools | Address Converter, Phrasebook, Form Decoder";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
+
+// Built once per locale at deploy time instead of drawn on every request.
+export function generateStaticParams() {
+  return LOCALES.map((locale) => ({ locale }));
+}
 
 export default function OGImage() {
   return new ImageResponse(
@@ -20,7 +25,7 @@ export default function OGImage() {
           <div style={{ fontSize: 26, color: "rgba(255,255,255,0.50)", fontWeight: 400, maxWidth: 760 }}>Address conversion, phrasebook, and form decoder pages designed to rank and to be used directly.</div>
           <div style={{ marginTop: 40, fontSize: 16, color: "rgba(255,255,255,0.25)", letterSpacing: 2, fontWeight: 600 }}>KOREANS NEXT DOOR</div>
         </div>
-        <div style={{ position: "absolute", right: 72, top: "50%", transform: "translateY(-50%)", display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: 18, opacity: 0.18 }}>
+        <div style={{ position: "absolute", right: 72, top: "50%", transform: "translateY(-50%)", display: "flex", flexWrap: "wrap", width: 250, gap: 18, opacity: 0.18 }}>
           {["🏠", "💬", "📄", "🛠️"].map((label) => (
             <div key={label} style={{ width: 116, height: 116, borderRadius: 28, border: "2px solid rgba(255,217,102,0.5)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 52, color: "#ffd966" }}>
               {label}
