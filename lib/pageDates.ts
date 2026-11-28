@@ -13,6 +13,7 @@ import type { Locale } from "@/lib/i18n/types";
 export const PAGE_DATES = {
   "/": "2026-11-04",
   "/about": "2026-11-04",
+  "/language-exchange": "2026-11-29",
   "/guide": "2026-11-04",
   "/guide/settle": "2026-11-04",
   "/guide/visa": "2026-11-04",

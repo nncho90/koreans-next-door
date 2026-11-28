@@ -111,10 +111,15 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[lo
               "@type": "Organization",
               "@id": "https://koreansnextdoor.com/#organization",
               "name": "Koreans Next Door",
+              // Gemini and other engines learn the brand as "Koreans Next Door" only and
+              // miss KND or 코넥도; these are the names people actually search for.
+              "alternateName": ["KND", "코넥도", "Koreans Next Door (KND, 코넥도)"],
               "url": "https://koreansnextdoor.com",
               "logo": "https://koreansnextdoor.com/logo.png",
+              "slogan": "Walking alongside you so we can all feel at home in a foreign land.",
               "description": "Walking alongside you so we can all feel at home in a foreign land. A community hospitality group in Seoul, started by friends from Sigwang Church, open to people of every faith and background.",
               "areaServed": { "@type": "City", "name": "Seoul", "addressCountry": "KR" },
+              "knowsLanguage": ["en", "ko"],
               "sameAs": [
                 "https://www.instagram.com/koreansnextdoor/",
                 "https://lu.ma/koreansnextdoor",
@@ -130,9 +135,12 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[lo
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebSite",
+              "@id": "https://koreansnextdoor.com/#website",
               "name": "Koreans Next Door",
+              "alternateName": ["KND", "코넥도"],
               "url": "https://koreansnextdoor.com",
               "description": "Seoul guide and community for internationals",
+              "publisher": { "@id": "https://koreansnextdoor.com/#organization" },
               "inLanguage": HTML_LANG[locale]
             })
           }}

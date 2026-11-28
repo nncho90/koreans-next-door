@@ -48,6 +48,14 @@ function localizedCopy(path: string, locale: Locale): { title?: string; absolute
   switch (path) {
     case "/":
       return { absoluteTitle: `Koreans Next Door | ${SITE_TAG[locale]}`, description: t.hero.tagline };
+    case "/language-exchange":
+      return locale === "ko"
+        ? {
+            absoluteTitle: "코넥도 언어교환 | 신촌 영어·한국어 언어교환 모임",
+            description:
+              "코넥도(Koreans Next Door)의 월간 언어교환 모임. 보통 마지막 주 토요일 오후 4시부터 6시까지, 신촌역 근처 시광교회 신촌캠퍼스에서 만나요. 참가비 7,000원, 초급도 환영합니다.",
+          }
+        : {};
     case "/guide":
       return { title: `${gs.label}: ${gs.heading}`, description: gs.descHub };
     case "/tools":

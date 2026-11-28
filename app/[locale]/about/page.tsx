@@ -30,6 +30,7 @@ const META: Metadata = {
 const REGULARS = [
   "Monday night dinners somewhere in the city, every week",
   "Saturday Game Night on the last Saturday of the month, where Korean and English both get practiced",
+  "A monthly language exchange in Sinchon, where Koreans and internationals talk in both languages",
   "Wednesday afternoon study sessions",
   "Pickleball on a rented indoor court, and board game cafe nights",
   "A night hike up Gwanaksan (관악산), with Seoul lit up below",
@@ -80,6 +81,10 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
               We are a group of friends in Seoul who host dinners, game nights and holiday parties for
               internationals living here.
             </p>
+            <p className="mt-4 max-w-xl text-lg text-zinc-500 text-pretty">
+              Koreans Next Door, known as KND or 코넥도, is a community for internationals in Seoul, open to
+              people of every faith and background.
+            </p>
           </div>
         </section>
 
@@ -108,6 +113,14 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
                   <li key={item}>{item}</li>
                 ))}
               </ul>
+              <p>
+                The monthly language exchange has its own page with the schedule, the fee and what
+                happens on the day:{" "}
+                <Link href="/language-exchange" className={linkClass}>
+                  KND Language Exchange
+                </Link>
+                .
+              </p>
               <p>
                 A couple of times a year we do something bigger. For Seollal we made 떡국 (rice cake soup)
                 and dumplings and played Yut Nori. On September 26, 2026 we hosted a Chuseok songpyeon
