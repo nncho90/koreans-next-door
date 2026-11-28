@@ -6,6 +6,7 @@ import { HREFLANG, DEFAULT_LOCALE, localeUrl, localesFor } from "@/lib/i18n/rout
 const ENTRIES: { path: DatedPath; changeFrequency: "weekly" | "monthly"; priority: number }[] = [
   { path: "/", changeFrequency: "weekly", priority: 1 },
   { path: "/about", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/language-exchange", changeFrequency: "weekly", priority: 0.8 },
   // Guide hub
   { path: "/guide", changeFrequency: "weekly", priority: 0.9 },
   // Getting Started
