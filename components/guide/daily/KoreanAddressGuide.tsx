@@ -44,6 +44,7 @@ type AddressStrings = {
   country: string;
   converterTitle: string;
   inputLabel: string;
+  koreanResultLabel: string;
   placeholder: string;
   search: string;
   searching: string;
@@ -73,7 +74,8 @@ const STRINGS: Record<Locale, AddressStrings> = {
     number: "building no.",
     country: "country",
     converterTitle: "Korean to English address converter",
-    inputLabel: "Korean address",
+    inputLabel: "Korean or English address",
+    koreanResultLabel: "Korean address",
     placeholder: "서울 서대문구 독립문로 56",
     search: "Search",
     searching: "Searching",
@@ -101,7 +103,8 @@ const STRINGS: Record<Locale, AddressStrings> = {
     number: "건물번호",
     country: "국가",
     converterTitle: "한국어 주소 영문 변환기",
-    inputLabel: "한국어 주소",
+    inputLabel: "한국어 또는 영어 주소",
+    koreanResultLabel: "한글 주소",
     placeholder: "서울 서대문구 독립문로 56",
     search: "검색",
     searching: "검색 중",
@@ -129,7 +132,8 @@ const STRINGS: Record<Locale, AddressStrings> = {
     number: "建物番号",
     country: "国",
     converterTitle: "韓国語住所の英語変換",
-    inputLabel: "韓国語住所",
+    inputLabel: "韓国語または英語の住所",
+    koreanResultLabel: "韓国語の住所",
     placeholder: "서울 서대문구 독립문로 56",
     search: "検索",
     searching: "検索中",
@@ -157,7 +161,8 @@ const STRINGS: Record<Locale, AddressStrings> = {
     number: "建筑号",
     country: "国家",
     converterTitle: "韩文地址转英文",
-    inputLabel: "韩文地址",
+    inputLabel: "韩文或英文地址",
+    koreanResultLabel: "韩文地址",
     placeholder: "서울 서대문구 독립문로 56",
     search: "搜索",
     searching: "搜索中",
@@ -185,7 +190,8 @@ const STRINGS: Record<Locale, AddressStrings> = {
     number: "建物號碼",
     country: "國家",
     converterTitle: "韓文地址轉英文",
-    inputLabel: "韓文地址",
+    inputLabel: "韓文或英文地址",
+    koreanResultLabel: "韓文地址",
     placeholder: "서울 서대문구 독립문로 56",
     search: "搜尋",
     searching: "搜尋中",
@@ -213,7 +219,8 @@ const STRINGS: Record<Locale, AddressStrings> = {
     number: "nº do prédio",
     country: "país",
     converterTitle: "Conversor de endereço coreano para inglês",
-    inputLabel: "Endereço em coreano",
+    inputLabel: "Endereço em coreano ou inglês",
+    koreanResultLabel: "Endereço em coreano",
     placeholder: "서울 서대문구 독립문로 56",
     search: "Buscar",
     searching: "Buscando",
@@ -241,7 +248,8 @@ const STRINGS: Record<Locale, AddressStrings> = {
     number: "nº de edificio",
     country: "país",
     converterTitle: "Convertidor de dirección coreana a inglés",
-    inputLabel: "Dirección coreana",
+    inputLabel: "Dirección en coreano o inglés",
+    koreanResultLabel: "Dirección en coreano",
     placeholder: "서울 서대문구 독립문로 56",
     search: "Buscar",
     searching: "Buscando",
@@ -450,20 +458,25 @@ export default function KoreanAddressGuide({ toolLink = false }: { toolLink?: bo
                     key={`${result.englishAddress}-${result.postalCode}`}
                     className="rounded-xl border border-zinc-200 bg-zinc-50 p-4"
                   >
-                    <p className="text-sm font-bold leading-6 text-zinc-950">
-                      {formattedAddress}
-                    </p>
-                    <p className="mt-1 text-xs leading-5 text-zinc-500">
-                      {result.koreanAddress || result.lotAddress}
-                    </p>
-                    <button
-                      type="button"
-                      onClick={() => copyAddress(formattedAddress)}
-                      className="mt-3 inline-flex items-center gap-1.5 rounded-md border border-zinc-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-zinc-600 transition-colors hover:border-zinc-300 hover:text-zinc-950"
-                    >
-                      <Copy size={14} weight="bold" aria-hidden />
-                      {copied === formattedAddress ? s.copied : s.copy}
-                    </button>
+                    {[
+                      { label: s.englishLabel, text: formattedAddress },
+                      { label: s.koreanResultLabel, text: result.koreanAddress || result.lotAddress },
+                    ]
+                      .filter((row) => row.text)
+                      .map((row, i) => (
+                        <div key={row.label} className={i > 0 ? "mt-4 border-t border-zinc-200 pt-4" : ""}>
+                          <p className="text-xs font-semibold text-zinc-400">{row.label}</p>
+                          <p className="mt-1 text-sm font-bold leading-6 text-zinc-950">{row.text}</p>
+                          <button
+                            type="button"
+                            onClick={() => copyAddress(row.text)}
+                            className="mt-2 inline-flex items-center gap-1.5 rounded-md border border-zinc-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-zinc-600 transition-colors hover:border-zinc-300 hover:text-zinc-950"
+                          >
+                            <Copy size={14} weight="bold" aria-hidden />
+                            {copied === row.text ? s.copied : s.copy}
+                          </button>
+                        </div>
+                      ))}
                   </div>
                 );
               })}
