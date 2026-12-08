@@ -31,7 +31,6 @@ type AddressStrings = {
   number: string;
   country: string;
   converterTitle: string;
-  converterBody: string;
   inputLabel: string;
   placeholder: string;
   search: string;
@@ -62,7 +61,6 @@ const STRINGS: Record<Locale, AddressStrings> = {
     number: "building no.",
     country: "country",
     converterTitle: "Korean to English address converter",
-    converterBody: "This uses Korea's official Road Name Address English API when a Juso approval key is configured on the server.",
     inputLabel: "Korean address",
     placeholder: "서울 서대문구 독립문로 56",
     search: "Search",
@@ -91,7 +89,6 @@ const STRINGS: Record<Locale, AddressStrings> = {
     number: "건물번호",
     country: "국가",
     converterTitle: "한국어 주소 영문 변환기",
-    converterBody: "서버에 Juso 승인키가 설정되어 있으면 공식 도로명주소 영문 API로 조회합니다.",
     inputLabel: "한국어 주소",
     placeholder: "서울 서대문구 독립문로 56",
     search: "검색",
@@ -120,7 +117,6 @@ const STRINGS: Record<Locale, AddressStrings> = {
     number: "建物番号",
     country: "国",
     converterTitle: "韓国語住所の英語変換",
-    converterBody: "サーバーにJuso承認キーが設定されている場合、公式の道路名住所英語APIで検索します。",
     inputLabel: "韓国語住所",
     placeholder: "서울 서대문구 독립문로 56",
     search: "検索",
@@ -149,7 +145,6 @@ const STRINGS: Record<Locale, AddressStrings> = {
     number: "建筑号",
     country: "国家",
     converterTitle: "韩文地址转英文",
-    converterBody: "服务器配置 Juso 授权密钥后，会使用韩国官方道路名地址英文 API 查询。",
     inputLabel: "韩文地址",
     placeholder: "서울 서대문구 독립문로 56",
     search: "搜索",
@@ -178,7 +173,6 @@ const STRINGS: Record<Locale, AddressStrings> = {
     number: "建物號碼",
     country: "國家",
     converterTitle: "韓文地址轉英文",
-    converterBody: "伺服器設定 Juso 授權金鑰後，會使用韓國官方道路名地址英文 API 查詢。",
     inputLabel: "韓文地址",
     placeholder: "서울 서대문구 독립문로 56",
     search: "搜尋",
@@ -207,7 +201,6 @@ const STRINGS: Record<Locale, AddressStrings> = {
     number: "nº do prédio",
     country: "país",
     converterTitle: "Conversor de endereço coreano para inglês",
-    converterBody: "Quando uma chave Juso estiver configurada no servidor, isto usa a API oficial coreana de endereços em inglês.",
     inputLabel: "Endereço em coreano",
     placeholder: "서울 서대문구 독립문로 56",
     search: "Buscar",
@@ -236,7 +229,6 @@ const STRINGS: Record<Locale, AddressStrings> = {
     number: "nº de edificio",
     country: "país",
     converterTitle: "Convertidor de dirección coreana a inglés",
-    converterBody: "Cuando el servidor tenga una clave Juso configurada, usa la API oficial coreana de direcciones en inglés.",
     inputLabel: "Dirección coreana",
     placeholder: "서울 서대문구 독립문로 56",
     search: "Buscar",
@@ -371,9 +363,6 @@ export default function KoreanAddressGuide() {
             <h3 className="text-lg font-bold text-zinc-950">
               {s.converterTitle}
             </h3>
-            <p className="mt-2 text-sm leading-6 text-zinc-500">
-              {s.converterBody}
-            </p>
 
             <form className="mt-5 space-y-3" onSubmit={submitSearch}>
               <label
