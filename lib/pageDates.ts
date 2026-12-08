@@ -42,7 +42,7 @@ export const PAGE_DATES = {
   "/guide/updates/2026": "2026-11-04",
   "/tools": "2026-11-04",
   "/tools/phrasebook": "2026-05-02",
-  "/tools/address": "2026-05-02",
+  "/tools/address": "2026-12-08",
   "/tools/forms": "2026-05-19",
   "/vegan": "2026-04-01",
 } as const;

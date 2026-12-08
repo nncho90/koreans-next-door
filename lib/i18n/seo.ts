@@ -4,6 +4,7 @@ import type { Locale } from "./types";
 import { getDictionary } from "./dictionaries";
 import { loc } from "./guideLocale";
 import { guideGroups } from "@/lib/guideData";
+import { addressToolCopy } from "@/lib/addressToolCopy";
 import {
   DEFAULT_LOCALE,
   HTML_LANG,
@@ -62,8 +63,10 @@ function localizedCopy(path: string, locale: Locale): { title?: string; absolute
       return { title: gs.toolsHubLabel, description: gs.toolsHubDesc };
     case "/tools/phrasebook":
       return { title: gs.toolPhrasebookLabel, description: gs.toolPhrasebookDesc };
-    case "/tools/address":
-      return { title: gs.toolAddressLabel, description: gs.toolAddressDesc };
+    case "/tools/address": {
+      const c = addressToolCopy(locale);
+      return { title: c.title, description: c.description };
+    }
     case "/tools/forms":
       return { title: gs.toolFormDecoderLabel, description: gs.toolFormDecoderDesc };
   }
@@ -137,6 +140,7 @@ function crumbName(path: string, locale: Locale, englishName: string): string {
   if (locale === DEFAULT_LOCALE || !hasLocaleVersion(path, locale)) return englishName;
   const copy = localizedCopy(path, locale);
   if (path === "/guide") return getDictionary(locale).guideSection.label;
+  if (path === "/tools/address") return getDictionary(locale).guideSection.toolAddressLabel;
   return guideLabel(path, locale) ?? copy.title ?? englishName;
 }
 

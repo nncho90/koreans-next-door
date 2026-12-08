@@ -90,7 +90,7 @@ export const ROUTE_LOCALES: Record<string, readonly Locale[]> = {
   "/guide/explore": EN_KO,
   "/tools": EN_KO,
   "/tools/phrasebook": EN_KO,
-  "/tools/address": ["en", "ko", "pt", "es"],
+  "/tools/address": ALL,
   "/tools/forms": EN_KO,
   "/vegan": EN_KO,
 };

@@ -78,11 +78,16 @@ export async function GET(req: NextRequest) {
       }))
       .filter((item) => item.englishAddress);
 
-    return NextResponse.json({
-      items,
-      totalCount: Number(common?.totalCount ?? items.length),
-      source: "Korea Road Name Address English API",
-    });
+    // Addresses rarely change: let the CDN answer repeat searches so busy
+    // days don't spend function CPU (Hobby plan cap).
+    return NextResponse.json(
+      {
+        items,
+        totalCount: Number(common?.totalCount ?? items.length),
+        source: "Korea Road Name Address English API",
+      },
+      { headers: { "Cache-Control": "public, s-maxage=86400, stale-while-revalidate=604800" } }
+    );
   } catch {
     return NextResponse.json(
       { error: "Address lookup failed.", items: [] },

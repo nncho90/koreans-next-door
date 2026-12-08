@@ -116,7 +116,7 @@ function DailyContent({ faqs }: { faqs: FAQItem[] }) {
         <EssentialApps />
         <PhonePlans />
         <DeliveryGuide />
-        <KoreanAddressGuide />
+        <KoreanAddressGuide toolLink />
         <DriversLicense />
         <GuideFAQ faqs={faqs} locale={locale} />
       </main>

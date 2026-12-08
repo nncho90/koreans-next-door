@@ -6,6 +6,18 @@ import { Copy, MagnifyingGlass } from "@phosphor-icons/react";
 import { motion } from "framer-motion";
 import { useLocale } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n/types";
+import LocaleLink from "@/components/LocaleLink";
+
+/** Link text from the guide section to the standalone tool page. */
+const TOOL_LINK: Record<Locale, string> = {
+  en: "Open the full Korean address converter, with apartment and form tips",
+  ko: "영문주소 변환기 전체 페이지 열기 (동·호수, 해외직구 입력법 포함)",
+  ja: "韓国住所の英語変換ページを開く（棟・号室、フォームの書き方つき）",
+  "zh-CN": "打开完整的韩国地址英文转换器（含栋号室号和表格填写方法）",
+  "zh-TW": "打開完整的韓國地址英文轉換器（含棟號室號和表單填寫方法）",
+  pt: "Abrir o conversor completo, com dicas de apartamento e formulários",
+  es: "Abrir el convertidor completo, con consejos de apartamento y formularios",
+};
 
 type AddressResult = {
   englishAddress: string;
@@ -244,7 +256,7 @@ const STRINGS: Record<Locale, AddressStrings> = {
 
 const SAMPLE_KOREAN_ADDRESS = "서울시 서대문구 독립문로 56";
 const SAMPLE_ENGLISH_ADDRESS =
-  "56, Dongnimmun-ro, Seodaemun-gu, Seoul, Republic of Korea, 03745";
+  "56 Dongnimmun-ro, Seodaemun-gu, Seoul, Republic of Korea, 03745";
 
 const COLORS = {
   label: "bg-orange-50 text-zinc-950",
@@ -297,7 +309,7 @@ function formatEnglishAddress(result: AddressResult) {
   return fullParts.join(", ");
 }
 
-export default function KoreanAddressGuide() {
+export default function KoreanAddressGuide({ toolLink = false }: { toolLink?: boolean }) {
   const { locale } = useLocale();
   const s = STRINGS[locale] ?? STRINGS.en;
   const [query, setQuery] = useState(SAMPLE_KOREAN_ADDRESS);
@@ -350,7 +362,17 @@ export default function KoreanAddressGuide() {
         <h2 className="mb-3 text-3xl font-bold text-zinc-950 md:text-4xl">
           {s.heading}
         </h2>
-        <p className="mb-10 max-w-2xl text-zinc-500">{s.sub}</p>
+        <p className={`${toolLink ? "mb-4" : "mb-10"} max-w-2xl text-zinc-500`}>{s.sub}</p>
+        {toolLink && (
+          <p className="mb-10">
+            <LocaleLink
+              href="/tools/address"
+              className="text-sm font-semibold text-zinc-950 underline underline-offset-4 hover:text-zinc-600"
+            >
+              {TOOL_LINK[locale] ?? TOOL_LINK.en} →
+            </LocaleLink>
+          </p>
+        )}
 
         <div className="flex flex-col gap-6">
           <motion.article
@@ -498,8 +520,7 @@ export default function KoreanAddressGuide() {
                   <Part color="label">Road-name address</Part>{" "}
                   <Part color="number">
                     56
-                  </Part>
-                  ,{" "}
+                  </Part>{" "}
                   <Part color="road">
                     Dongnimmun-ro
                   </Part>
