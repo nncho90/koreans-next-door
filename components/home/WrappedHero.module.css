@@ -1,0 +1,28 @@
+/* Each row holds four copies of its photos, so sliding by a quarter loops cleanly. */
+.row {
+  display: flex;
+  width: max-content;
+  min-height: 0;
+  animation: drift 70s linear infinite;
+}
+.reverse {
+  animation-direction: reverse;
+  animation-duration: 85s;
+}
+.photo {
+  position: relative;
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  margin-right: 0.5rem;
+  flex: none;
+}
+@keyframes drift {
+  to {
+    transform: translateX(-25%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .row {
+    animation: none;
+  }
+}

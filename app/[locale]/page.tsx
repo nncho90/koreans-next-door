@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import HomeContent from "./HomeContent";
 import { resolvePageLocale, pageMetadata } from "@/lib/i18n/seo";
 import { fetchLumaEvents } from "@/lib/luma";
+import { wrappedIsOn } from "@/lib/wrappedCopy";
 import type { PastEvent } from "@/app/api/luma/past/route";
 
 const PATH = "/";
@@ -107,7 +108,7 @@ export default async function Page({ params }: PageProps<"/[locale]">) {
           }}
         />
       )}
-      <HomeContent upcoming={upcoming} past={past} />
+      <HomeContent upcoming={upcoming} past={past} showWrapped={wrappedIsOn()} />
     </>
   );
 }
