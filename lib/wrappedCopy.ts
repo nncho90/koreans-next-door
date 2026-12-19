@@ -15,7 +15,7 @@ export function wrappedIsOn() {
 }
 
 // Same totals as the Wrapped page itself (data/facts.json and build.py there).
-export const WRAPPED_STATS = { events: "90+", people: "340", countries: "31" };
+export const WRAPPED_STATS = { events: "90+", people: "344", countries: "31" };
 
 type WrappedCopy = {
   kicker: string;
