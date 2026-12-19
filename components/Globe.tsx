@@ -2,7 +2,7 @@
 
 import { useEffect, useState, useRef, useCallback, useMemo } from "react";
 import dynamic from "next/dynamic";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, useInView } from "framer-motion";
 import { X, InstagramLogo, MapPin, CaretUpDown, CaretLeft, CaretRight } from "@phosphor-icons/react";
 import { useLocale } from "@/lib/i18n";
 import Icon from "@/components/Icon";
@@ -46,6 +46,31 @@ const members: MemberPin[] = [
     note: "KND quietly made a new city feel like home.",
   },
 ];
+
+function isMemberPin(value: unknown): value is MemberPin {
+  if (!value || typeof value !== "object") return false;
+  const v = value as Record<string, unknown>;
+  return (
+    typeof v.lat === "number" &&
+    typeof v.lng === "number" &&
+    typeof v.name === "string" &&
+    typeof v.city === "string" &&
+    typeof v.note === "string" &&
+    (v.country === undefined || typeof v.country === "string") &&
+    (v.instagram === undefined || typeof v.instagram === "string")
+  );
+}
+
+/** Holds the globe's space and only mounts it (and its three.js download) near the viewport. */
+function NearViewport({ children }: { children: React.ReactNode }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const near = useInView(ref, { once: true, margin: "800px 0px" });
+  return (
+    <div ref={ref} className="flex min-h-[460px] justify-center">
+      {near ? children : null}
+    </div>
+  );
+}
 
 interface NominatimResult {
   lat: string;
@@ -326,7 +351,10 @@ export default function Globe() {
   useEffect(() => {
     fetch("/api/pins")
       .then(r => r.json())
-      .then((pins: MemberPin[]) => setDynamicPins(pins))
+      .then((pins: unknown) => {
+        // Never trust the stored shape: one bad entry used to be able to crash the page.
+        if (Array.isArray(pins)) setDynamicPins(pins.filter(isMemberPin));
+      })
       .catch(() => {});
   }, []);
 
@@ -422,7 +450,7 @@ export default function Globe() {
         ) : (
           <div className="grid grid-cols-1 items-center gap-8 md:grid-cols-[3fr_2fr]">
             {/* Globe */}
-            <div className="flex justify-center">
+            <NearViewport>
               <GlobeGL
                 ref={globeRef}
                 width={460}
@@ -447,7 +475,7 @@ export default function Globe() {
                 enablePointerInteraction={false}
                 onGlobeReady={handleGlobeReady}
               />
-            </div>
+            </NearViewport>
 
             {/* Auto-cycling profile card */}
             <div className="flex flex-col gap-6">

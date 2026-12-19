@@ -1,4 +1,4 @@
-import { createHash } from "crypto";
+import { createHash, randomBytes } from "crypto";
 import { put, del, list } from "@vercel/blob";
 
 /**
@@ -8,6 +8,12 @@ import { put, del, list } from "@vercel/blob";
  * keep a whole array in a single JSON file and rewrite it with del() + put(),
  * which loses data when two people post at once. One file per review means a
  * write only ever touches that review.
+ *
+ * A review file holds private fields (ipHash, user agent, screening notes,
+ * text that was never published) and the store is public-read, so the file
+ * name carries a random suffix: `reviews/<id>.<suffix>.json`. Review ids are
+ * public, the suffix is not. Files written before this were `reviews/<id>.json`
+ * and move to a suffixed name the next time they are written.
  */
 
 export type ReviewStatus = "published" | "pending" | "removed";
@@ -105,27 +111,41 @@ export async function readPublishedReviews(): Promise<PublicReview[]> {
   return all.filter((r) => r.status === "published").map(toPublic);
 }
 
+function legacyPath(id: string): string {
+  return `${PREFIX}${id}.json`;
+}
+
+async function findReviewBlob(id: string) {
+  const { blobs } = await list({ prefix: `${PREFIX}${id}.`, limit: 10 });
+  return blobs.find((b) => b.pathname.endsWith(".json")) ?? null;
+}
+
 export async function writeReview(review: Review): Promise<void> {
-  await put(`${PREFIX}${review.id}.json`, JSON.stringify(review), {
+  const existing = await findReviewBlob(review.id).catch(() => null);
+  const isLegacy = existing?.pathname === legacyPath(review.id);
+  const pathname =
+    existing && !isLegacy
+      ? existing.pathname
+      : `${PREFIX}${review.id}.${randomBytes(16).toString("hex")}.json`;
+
+  await put(pathname, JSON.stringify(review), {
     access: "public",
     contentType: "application/json",
     addRandomSuffix: false,
     allowOverwrite: true,
   });
+  if (existing && isLegacy) await del(existing.url).catch(() => undefined);
 }
 
 export async function readReview(id: string): Promise<Review | null> {
-  const { blobs } = await list({ prefix: `${PREFIX}${id}.json`, limit: 1 });
-  if (blobs.length === 0) return null;
-  return readBlobJson<Review>(blobs[0].url);
+  const blob = await findReviewBlob(id);
+  return blob ? readBlobJson<Review>(blob.url) : null;
 }
 
 export async function deleteReview(review: Review): Promise<void> {
-  const targets = [`${PREFIX}${review.id}.json`];
-  if (review.photoUrl) targets.push(review.photoUrl);
-  await Promise.all(
-    targets.map((t) => del(t).catch(() => undefined))
-  );
+  const blob = await findReviewBlob(review.id).catch(() => null);
+  const targets = [blob?.url, review.photoUrl].filter((t): t is string => Boolean(t));
+  await Promise.all(targets.map((t) => del(t).catch(() => undefined)));
 }
 
 export async function storePhoto(id: string, bytes: Buffer, contentType: string) {

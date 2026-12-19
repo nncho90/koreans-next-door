@@ -107,7 +107,7 @@ export default function Hero() {
           <span className="sr-only">: a Seoul community for foreigners, with guides to living in Korea</span>
           </h1>
 
-          <p className="mb-9 max-w-md text-xl font-medium text-white/90 md:text-2xl drop-shadow-sm">
+          <p className="mb-9 max-w-md text-xl font-medium text-white/90 [text-wrap:balance] md:text-2xl drop-shadow-sm">
             {t.hero.tagline}
           </p>
 

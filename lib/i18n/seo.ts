@@ -70,6 +70,13 @@ function localizedCopy(path: string, locale: Locale): { title?: string; absolute
     case "/tools/forms":
       return { title: gs.toolFormDecoderLabel, description: gs.toolFormDecoderDesc };
   }
+  if (path === "/chat" && locale === "ko") {
+    return {
+      title: "카카오톡 오픈채팅 안내",
+      description:
+        "Koreans Next Door 카카오톡 오픈채팅 안내예요. 들어오면 자기소개부터 남기고, 무엇을 공유해도 되는지와 누구에게 물어보면 되는지 확인하세요.",
+    };
+  }
   const group = guideGroups.find((g) => g.href === path);
   if (group) {
     const record = group as unknown as Record<string, unknown>;

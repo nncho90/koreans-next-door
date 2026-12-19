@@ -76,6 +76,7 @@ export const ROUTE_LOCALES: Record<string, readonly Locale[]> = {
   "/about": EN_ONLY,
   // Written in English and Korean by hand in app/[locale]/language-exchange/page.tsx.
   "/language-exchange": EN_KO,
+  "/chat": EN_KO,
   "/guide": ALL,
   "/guide/settle": ALL,
   "/guide/visa": EN_KO,

@@ -14,6 +14,11 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Korean breaks between words, never inside one. */
+:lang(ko) {
+  word-break: keep-all;
+}
+
 @keyframes float {
   0%, 100% { transform: translateY(0px); }
   50%       { transform: translateY(-8px); }

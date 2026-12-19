@@ -5,7 +5,7 @@ import type { ReactNode } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import type { Locale, Dictionary } from "./types";
 import { en } from "./en";
-import { DEFAULT_LOCALE, isLocale, splitLocale, switchLocalePath } from "./routing";
+import { DEFAULT_LOCALE, hasLocaleVersion, isLocale, splitLocale, switchLocalePath } from "./routing";
 
 const STORAGE_KEY = "knd-locale";
 const SESSION_KEY = "knd-locale-restored";
@@ -54,7 +54,12 @@ export function LocaleProvider({
       // Only follow the stored choice from an English (unprefixed) URL: a
       // prefixed link someone shared means that language on purpose.
       if (locale !== DEFAULT_LOCALE) return;
-      const target = switchLocalePath(splitLocale(pathname).path, stored);
+      // A page with no version in the stored language stays in English.
+      // switchLocalePath would fall back to a parent page, which sent people
+      // who opened /chat from KakaoTalk to the Korean home page.
+      const path = splitLocale(pathname).path;
+      if (!hasLocaleVersion(path, stored)) return;
+      const target = switchLocalePath(path, stored);
       if (target !== pathname) router.replace(target + window.location.search + window.location.hash);
     } catch {
       // storage blocked: stay on the requested URL

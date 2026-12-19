@@ -1,6 +1,11 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
-import { DEFAULT_LOCALE, isLocale } from "@/lib/i18n/routing";
+import { DEFAULT_LOCALE, SITE_URL, isLocale } from "@/lib/i18n/routing";
+
+// The project's default Vercel address serves the same pages as the real
+// domain and had been indexed as a duplicate. Preview deployments use other
+// hostnames and are left alone.
+const DUPLICATE_HOST = "koreans-next-door.vercel.app";
 
 /**
  * Locale subpaths without a visible /en prefix.
@@ -14,7 +19,12 @@ import { DEFAULT_LOCALE, isLocale } from "@/lib/i18n/routing";
  * first-time visitors always get the URL they asked for.
  */
 export function proxy(request: NextRequest) {
-  const { pathname } = request.nextUrl;
+  const { pathname, search } = request.nextUrl;
+
+  if (request.headers.get("host") === DUPLICATE_HOST) {
+    return NextResponse.redirect(`${SITE_URL}${pathname}${search}`, 308);
+  }
+
   const first = pathname.split("/")[1] ?? "";
 
   if (first === DEFAULT_LOCALE) {

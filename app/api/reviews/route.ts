@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { randomUUID } from "crypto";
+import { clientIp, sameOrigin } from "@/lib/apiGuard";
 import { screenReview } from "@/lib/moderation";
 import {
   LIMITS,
@@ -16,29 +17,6 @@ import {
 } from "@/lib/reviews";
 
 export const dynamic = "force-dynamic";
-
-const ALLOWED_HOSTS = [
-  "koreansnextdoor.com",
-  "www.koreansnextdoor.com",
-  "localhost:3000",
-  "localhost:3111",
-];
-
-function sameOrigin(req: Request): boolean {
-  const origin = req.headers.get("origin") ?? req.headers.get("referer");
-  if (!origin) return false;
-  try {
-    const host = new URL(origin).host;
-    return ALLOWED_HOSTS.includes(host) || host.endsWith(".vercel.app");
-  } catch {
-    return false;
-  }
-}
-
-function clientIp(req: Request): string {
-  const fwd = req.headers.get("x-forwarded-for");
-  return fwd?.split(",")[0]?.trim() || req.headers.get("x-real-ip") || "unknown";
-}
 
 function bad(error: string, status = 400) {
   return NextResponse.json({ error }, { status });

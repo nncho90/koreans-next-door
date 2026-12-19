@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import ChatContent from "./ChatContent";
-import { resolvePageLocale } from "@/lib/i18n/seo";
+import { resolvePageLocale, pageMetadata } from "@/lib/i18n/seo";
 
-export const metadata: Metadata = {
+const PATH = "/chat";
+
+const META: Metadata = {
   title: "KakaoTalk Group Chat",
   description:
     "How the Koreans Next Door KakaoTalk group chat works: introduce yourself first, then read the ground rules on what to share and who to ask.",
@@ -15,7 +17,12 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://koreansnextdoor.com/chat" },
 };
 
+export async function generateMetadata({ params }: PageProps<"/[locale]/chat">): Promise<Metadata> {
+  const locale = await resolvePageLocale(params, PATH);
+  return pageMetadata(PATH, locale, META);
+}
+
 export default async function Page({ params }: PageProps<"/[locale]/chat">) {
-  await resolvePageLocale(params, "/chat");
+  await resolvePageLocale(params, PATH);
   return <ChatContent />;
 }

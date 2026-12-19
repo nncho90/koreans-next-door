@@ -83,22 +83,10 @@ export default function SharedNavbar() {
     pathname.startsWith("/tools/") ||
     pathname === "/vegan";
 
-  const lightHero =
-    pathname === "/guide" ||
-    pathname === "/guide/explore" ||
-    pathname === "/guide/pinch" ||
-    pathname === "/guide/health" ||
-    pathname === "/guide/housing" ||
-    pathname === "/guide/visa" ||
-    pathname === "/guide/money" ||
-    pathname === "/guide/daily" ||
-    pathname === "/guide/work" ||
-    pathname === "/guide/mental-health" ||
-    pathname === "/tools" ||
-    pathname === "/tools/address" ||
-    pathname === "/tools/phrasebook" ||
-    pathname === "/tools/forms" ||
-    pathname === "/vegan";
+  // Only these pages open on a photo or dark band; every other page starts on a
+  // light background, where white nav text would be invisible.
+  const darkHero = pathname === "/" || pathname === "/guide/settle";
+  const lightHero = !darkHero;
 
   const dark = scrolled || lightHero;
 

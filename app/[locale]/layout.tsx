@@ -17,7 +17,8 @@ const geist = Geist({
 const notoSansKR = Noto_Sans_KR({
   variable: "--font-noto-sans-kr",
   subsets: ["latin"],
-  weight: ["400", "500", "700", "900"],
+  // Variable font: one file set covers every weight. Listing four fixed weights
+  // quadrupled the @font-face rules in the render-blocking CSS.
   display: "swap",
 });
 
@@ -87,8 +88,9 @@ export const metadata: Metadata = {
   },
 };
 
-// Every locale is prerendered; any other first segment is a 404.
-export const dynamicParams = false;
+// Every locale is prerendered. Other first segments are rejected by the
+// isLocale check below (dynamicParams stays on so the [...rest] catch-all can
+// render the site's own not-found page for unknown URLs).
 
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }));
