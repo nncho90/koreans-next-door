@@ -8,14 +8,14 @@ import type { Locale } from "./i18n/types";
  */
 const WRAPPED_ENDS = Date.parse("2027-02-01T00:00:00+09:00");
 
-export const WRAPPED_URL = "https://knd-wrapped.vercel.app/";
+export const WRAPPED_URL = "https://wrapped.koreansnextdoor.com/";
 
 export function wrappedIsOn() {
   return Date.now() < WRAPPED_ENDS;
 }
 
 // Same totals as the Wrapped page itself (data/facts.json and build.py there).
-export const WRAPPED_STATS = { events: "120+", people: "362", countries: "32" };
+export const WRAPPED_STATS = { events: "120+", people: "362", countries: "34" };
 
 type WrappedCopy = {
   kicker: string;
